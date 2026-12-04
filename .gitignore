@@ -1,0 +1,32 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Training data
+data/raw/*
+data/processed/*
+data/instructions/*
+
+# Model checkpoints
+checkpoints/*
+*.pt
+*.pth
+*.safetensors
+
+# Experiment logs
+runs/
+experiments/logs/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
