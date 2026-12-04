@@ -30,3 +30,6 @@ experiments/logs/
 
 # IDE
 .vscode/
+
+# Original corpus backup
+data/raw_backup/

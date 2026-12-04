@@ -1,0 +1,8 @@
+
+{
+    "dataset_version": "0.1.0",
+    "strategy": "document_level",
+    "train": [2199, 1727, 1497, 21],
+    "val": [31],
+    "test": [1656]
+}

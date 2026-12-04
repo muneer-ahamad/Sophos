@@ -1,0 +1,51 @@
+
+{
+    "dataset_name": "Sophos Corpus",
+    "version": "0.1.0",
+    "language": "en",
+    "books": [
+        {
+            "id": 2199,
+            "title": "The Iliad",
+            "author": "Homer",
+            "category": "mythology",
+            "filename": "gutenberg_2199.txt"
+        },
+        {
+            "id": 1727,
+            "title": "The Odyssey",
+            "author": "Homer",
+            "translator": "S. H. Butcher and Andrew Lang",
+            "category": "mythology",
+            "filename": "gutenberg_1727.txt"
+        },
+        {
+            "id": 1497,
+            "title": "The Republic",
+            "author": "Plato",
+            "category": "philosophy",
+            "filename": "gutenberg_1497.txt"
+        },
+        {
+            "id": 1656,
+            "title": "Apology",
+            "author": "Plato",
+            "category": "philosophy",
+            "filename": "gutenberg_1656.txt"
+        },
+        {
+            "id": 31,
+            "title": "Symposium",
+            "author": "Plato",
+            "category": "philosophy",
+            "filename": "gutenberg_31.txt"
+        },
+        {
+            "id": 21,
+            "title": "Aesop's Fables",
+            "author": "Aesop",
+            "category": "fables",
+            "filename": "gutenberg_21.txt"
+        }
+    ]
+}
