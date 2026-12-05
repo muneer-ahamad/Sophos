@@ -33,3 +33,4 @@ experiments/logs/
 
 # Original corpus backup
 data/raw_backup/
+data/tokenized/

@@ -1,0 +1,17 @@
+
+{
+    "model_name": "Sophos-Bigram",
+    "model_version": "0.1.0",
+    "seed": 42,
+    "batch_size": 32,
+    "block_size": 64,
+    "max_iters": 5000,
+    "eval_interval": 500,
+    "eval_iters": 100,
+    "learning_rate": 0.01,
+    "weight_decay": 0.01,
+    "device": "cpu",
+    "num_threads": 4,
+    "generation_tokens": 500,
+    "temperature": 1.0
+}
