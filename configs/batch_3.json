@@ -1,0 +1,74 @@
+
+{
+    "dataset_version": "0.2.0",
+    "source": "Project Gutenberg",
+    "books": [
+        {
+            "id": "aristotle_nicomachean_ethics",
+            "work_id": "aristotle_nicomachean_ethics",
+            "gutenberg_id": 8438,
+            "title": "The Nicomachean ethics of Aristotle",
+            "author": "Aristotle",
+            "translator": null,
+            "category": "philosophy",
+            "filename": "aristotle_nicomachean_ethics.txt",
+            "is_collection": false
+        },
+        {
+            "id": "aristotle_politics",
+            "work_id": "aristotle_politics",
+            "gutenberg_id": 6762,
+            "title": "Politics: A Treatise on Government",
+            "author": "Aristotle",
+            "translator": "William Ellis",
+            "category": "philosophy",
+            "filename": "aristotle_politics.txt",
+            "is_collection": false
+        },
+        {
+            "id": "aristotle_poetics",
+            "work_id": "aristotle_poetics",
+            "gutenberg_id": 1974,
+            "title": "The Poetics of Aristotle",
+            "author": "Aristotle",
+            "translator": "S. H. Butcher",
+            "category": "philosophy",
+            "filename": "aristotle_poetics.txt",
+            "is_collection": false
+        },
+        {
+            "id": "euripides_medea",
+            "work_id": "euripides_medea",
+            "gutenberg_id": 35451,
+            "title": "Medea of Euripides",
+            "author": "Euripides",
+            "translator": "Gilbert Murray",
+            "category": "drama",
+            "filename": "euripides_medea.txt",
+            "is_collection": false
+        },
+        {
+            "id": "euripides_bacchae",
+            "work_id": "euripides_bacchae",
+            "gutenberg_id": 35173,
+            "title": "The Bacchae of Euripides",
+            "author": "Euripides",
+            "translator": "Gilbert Murray",
+            "category": "drama",
+            "filename": "euripides_bacchae.txt",
+            "is_collection": false
+        },
+        {
+            "id": "aristophanes_comedies_vol2",
+            "work_id": "aristophanes_eleven_comedies",
+            "gutenberg_id": 8689,
+            "title": "The Eleven Comedies, Volume 2",
+            "author": "Aristophanes",
+            "translator": null,
+            "category": "drama",
+            "filename": "aristophanes_comedies_vol2.txt",
+            "volume": 2,
+            "is_collection": true
+        }
+    ]
+}

@@ -1,0 +1,186 @@
+{
+    "dataset_version": "0.2.0",
+    "source": "Project Gutenberg",
+    "books": [
+        {
+            "id": "hesiod_homerica_collection",
+            "work_id": "hesiod_homerica_collection",
+            "gutenberg_id": 348,
+            "title": "Hesiod, the Homeric Hymns, and Homerica",
+            "author": "Hesiod and others",
+            "translator": "Hugh G. Evelyn-White",
+            "category": "mythology",
+            "filename": "hesiod_homerica_collection.txt",
+            "is_collection": true
+        },
+        {
+            "id": "apollonius_argonautica",
+            "work_id": "apollonius_argonautica",
+            "gutenberg_id": 13977,
+            "title": "The Argonautica",
+            "author": "Apollonius of Rhodes",
+            "translator": "R. C. Seaton",
+            "category": "mythology",
+            "filename": "apollonius_argonautica.txt",
+            "is_collection": false
+        },
+        {
+            "id": "plato_phaedo",
+            "work_id": "plato_phaedo",
+            "gutenberg_id": 1658,
+            "title": "Phaedo",
+            "author": "Plato",
+            "translator": "Benjamin Jowett",
+            "category": "philosophy",
+            "filename": "plato_phaedo.txt",
+            "is_collection": false
+        },
+        {
+            "id": "plato_phaedrus",
+            "work_id": "plato_phaedrus",
+            "gutenberg_id": 1636,
+            "title": "Phaedrus",
+            "author": "Plato",
+            "translator": "Benjamin Jowett",
+            "category": "philosophy",
+            "filename": "plato_phaedrus.txt",
+            "is_collection": false
+        },
+        {
+            "id": "plato_crito",
+            "work_id": "plato_crito",
+            "gutenberg_id": 1657,
+            "title": "Crito",
+            "author": "Plato",
+            "translator": "Benjamin Jowett",
+            "category": "philosophy",
+            "filename": "plato_crito.txt",
+            "is_collection": false
+        },
+        {
+            "id": "herodotus_histories_vol1",
+            "work_id": "herodotus_histories",
+            "gutenberg_id": 2707,
+            "title": "The History of Herodotus",
+            "author": "Herodotus",
+            "translator": "G. C. Macaulay",
+            "category": "history",
+            "filename": "herodotus_histories_vol1.txt",
+            "volume": 1,
+            "is_collection": false
+        },
+        {
+            "id": "thucydides_peloponnesian_war",
+            "work_id": "thucydides_peloponnesian_war",
+            "gutenberg_id": 7142,
+            "title": "The History of the Peloponnesian War",
+            "author": "Thucydides",
+            "translator": "Richard Crawley",
+            "category": "history",
+            "filename": "thucydides_peloponnesian_war.txt",
+            "is_collection": false
+        },
+        {
+            "id": "sophocles_oedipus_trilogy",
+            "work_id": "sophocles_oedipus_trilogy",
+            "gutenberg_id": 31,
+            "title": "Plays of Sophocles",
+            "author": "Sophocles",
+            "translator": "Francis Storr",
+            "category": "drama",
+            "filename": "sophocles_oedipus_trilogy.txt",
+            "is_collection": true
+        },
+        {
+            "id": "plutarch_lives_vol1",
+            "work_id": "plutarch_parallel_lives",
+            "gutenberg_id": 14033,
+            "title": "Plutarch's Lives, Volume 1 (of 4)",
+            "author": "Plutarch",
+            "translator": "George Long and Aubrey Stewart",
+            "category": "biography",
+            "filename": "plutarch_lives_vol1.txt",
+            "volume": 1,
+            "is_collection": true
+        },
+        {
+            "id": "plutarch_selected_essays_vol1",
+            "work_id": "plutarch_moralia",
+            "gutenberg_id": 62618,
+            "title": "Selected Essays of Plutarch, Vol. I.",
+            "author": "Plutarch",
+            "translator": "T. G. Tucker",
+            "category": "philosophy",
+            "filename": "plutarch_selected_essays_vol1.txt",
+            "volume": 1,
+            "is_collection": true
+        },
+        {
+            "id": "aristotle_nicomachean_ethics",
+            "work_id": "aristotle_nicomachean_ethics",
+            "gutenberg_id": 8438,
+            "title": "The Nicomachean ethics of Aristotle",
+            "author": "Aristotle",
+            "translator": null,
+            "category": "philosophy",
+            "filename": "aristotle_nicomachean_ethics.txt",
+            "is_collection": false
+        },
+        {
+            "id": "aristotle_politics",
+            "work_id": "aristotle_politics",
+            "gutenberg_id": 6762,
+            "title": "Politics: A Treatise on Government",
+            "author": "Aristotle",
+            "translator": "William Ellis",
+            "category": "philosophy",
+            "filename": "aristotle_politics.txt",
+            "is_collection": false
+        },
+        {
+            "id": "aristotle_poetics",
+            "work_id": "aristotle_poetics",
+            "gutenberg_id": 1974,
+            "title": "The Poetics of Aristotle",
+            "author": "Aristotle",
+            "translator": "S. H. Butcher",
+            "category": "philosophy",
+            "filename": "aristotle_poetics.txt",
+            "is_collection": false
+        },
+        {
+            "id": "euripides_medea",
+            "work_id": "euripides_medea",
+            "gutenberg_id": 35451,
+            "title": "Medea of Euripides",
+            "author": "Euripides",
+            "translator": "Gilbert Murray",
+            "category": "drama",
+            "filename": "euripides_medea.txt",
+            "is_collection": false
+        },
+        {
+            "id": "euripides_bacchae",
+            "work_id": "euripides_bacchae",
+            "gutenberg_id": 35173,
+            "title": "The Bacchae of Euripides",
+            "author": "Euripides",
+            "translator": "Gilbert Murray",
+            "category": "drama",
+            "filename": "euripides_bacchae.txt",
+            "is_collection": false
+        },
+        {
+            "id": "aristophanes_comedies_vol2",
+            "work_id": "aristophanes_eleven_comedies",
+            "gutenberg_id": 8689,
+            "title": "The Eleven Comedies, Volume 2",
+            "author": "Aristophanes",
+            "translator": null,
+            "category": "drama",
+            "filename": "aristophanes_comedies_vol2.txt",
+            "volume": 2,
+            "is_collection": true
+        }
+    ]
+}
