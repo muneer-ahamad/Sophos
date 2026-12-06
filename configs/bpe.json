@@ -1,0 +1,10 @@
+
+{
+    "tokenizer_name": "Sophos-BPE",
+    "tokenizer_version": "0.1.0",
+    "vocab_size": 2048,
+    "min_frequency": 2,
+    "dataset_version": "0.1.0",
+    "training_file": "data/processed/train.txt",
+    "output_file": "artifacts/tokenizers/bpe_tokenizer.json"
+}
