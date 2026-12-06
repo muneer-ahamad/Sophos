@@ -1,0 +1,270 @@
+{
+    "total_documents": 6,
+    "total_characters": 3032604,
+    "total_words": 563160,
+    "unique_characters": 92,
+    "unique_words": 17292,
+    "lexical_word_count": 566269,
+    "type_token_ratio": 0.03053672371258183,
+    "average_characters_per_word": 5.384977626251865,
+    "character_level_token_count": 3032604,
+    "character_level_vocabulary_size": 92,
+    "estimated_subword_tokens": {
+        "lower_estimate": 606520,
+        "upper_estimate": 1010868
+    },
+    "author_distribution": {
+        "Aesop": 11855,
+        "Homer": 293181,
+        "Plato": 258124
+    },
+    "category_distribution": {
+        "fables": 11855,
+        "mythology": 293181,
+        "philosophy": 258124
+    },
+    "most_frequent_characters": [
+        {
+            "character": " ",
+            "count": 513588
+        },
+        {
+            "character": "e",
+            "count": 300969
+        },
+        {
+            "character": "t",
+            "count": 210127
+        },
+        {
+            "character": "a",
+            "count": 183975
+        },
+        {
+            "character": "o",
+            "count": 183489
+        },
+        {
+            "character": "h",
+            "count": 172301
+        },
+        {
+            "character": "n",
+            "count": 162340
+        },
+        {
+            "character": "s",
+            "count": 152879
+        },
+        {
+            "character": "i",
+            "count": 147854
+        },
+        {
+            "character": "r",
+            "count": 133356
+        },
+        {
+            "character": "d",
+            "count": 100359
+        },
+        {
+            "character": "l",
+            "count": 90948
+        },
+        {
+            "character": "u",
+            "count": 66205
+        },
+        {
+            "character": "\n",
+            "count": 59135
+        },
+        {
+            "character": "m",
+            "count": 58239
+        },
+        {
+            "character": "f",
+            "count": 56678
+        },
+        {
+            "character": "w",
+            "count": 54577
+        },
+        {
+            "character": "c",
+            "count": 48938
+        },
+        {
+            "character": "y",
+            "count": 46064
+        },
+        {
+            "character": "g",
+            "count": 43921
+        },
+        {
+            "character": ",",
+            "count": 43275
+        },
+        {
+            "character": "p",
+            "count": 34339
+        },
+        {
+            "character": "b",
+            "count": 32284
+        },
+        {
+            "character": "v",
+            "count": 21633
+        },
+        {
+            "character": ".",
+            "count": 17952
+        },
+        {
+            "character": "k",
+            "count": 14557
+        },
+        {
+            "character": "I",
+            "count": 7500
+        },
+        {
+            "character": "A",
+            "count": 7392
+        },
+        {
+            "character": "T",
+            "count": 6712
+        },
+        {
+            "character": ";",
+            "count": 5747
+        }
+    ],
+    "most_frequent_words": [
+        {
+            "word": "the",
+            "count": 38053
+        },
+        {
+            "word": "and",
+            "count": 26129
+        },
+        {
+            "word": "of",
+            "count": 22482
+        },
+        {
+            "word": "to",
+            "count": 14196
+        },
+        {
+            "word": "in",
+            "count": 10084
+        },
+        {
+            "word": "he",
+            "count": 8923
+        },
+        {
+            "word": "a",
+            "count": 8653
+        },
+        {
+            "word": "is",
+            "count": 7325
+        },
+        {
+            "word": "that",
+            "count": 7148
+        },
+        {
+            "word": "his",
+            "count": 5961
+        },
+        {
+            "word": "i",
+            "count": 5783
+        },
+        {
+            "word": "for",
+            "count": 4774
+        },
+        {
+            "word": "be",
+            "count": 4607
+        },
+        {
+            "word": "as",
+            "count": 4541
+        },
+        {
+            "word": "not",
+            "count": 4388
+        },
+        {
+            "word": "with",
+            "count": 4324
+        },
+        {
+            "word": "him",
+            "count": 4242
+        },
+        {
+            "word": "they",
+            "count": 4196
+        },
+        {
+            "word": "but",
+            "count": 4177
+        },
+        {
+            "word": "you",
+            "count": 4062
+        },
+        {
+            "word": "are",
+            "count": 3384
+        },
+        {
+            "word": "which",
+            "count": 3330
+        },
+        {
+            "word": "them",
+            "count": 3261
+        },
+        {
+            "word": "or",
+            "count": 3204
+        },
+        {
+            "word": "will",
+            "count": 3111
+        },
+        {
+            "word": "have",
+            "count": 3044
+        },
+        {
+            "word": "all",
+            "count": 3038
+        },
+        {
+            "word": "was",
+            "count": 2987
+        },
+        {
+            "word": "it",
+            "count": 2942
+        },
+        {
+            "word": "by",
+            "count": 2886
+        }
+    ]
+}

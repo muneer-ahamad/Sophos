@@ -1,0 +1,8 @@
+{
+    "iterations": 500,
+    "initial_loss": 4.482473373413086,
+    "final_loss": 0.02467804215848446,
+    "final_accuracy": 0.9921875,
+    "elapsed_seconds": 16.016856300004292,
+    "passed": true
+}

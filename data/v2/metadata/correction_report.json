@@ -1,0 +1,14 @@
+{
+    "document": "plato_symposium.txt",
+    "original_sha256": "56a091f25df587932b0a1042413d38566e7c8e7a588db53e3a9f1f00f1c59677",
+    "corrected_sha256": "c4a1a4cfb278846207b6978ad46286ff9b51ab692be49812ca1f0cbd647569dd",
+    "original_words": 25818,
+    "corrected_words": 25729,
+    "corrections": {
+        "broken_words_repaired": 87,
+        "stray_bars_removed": 1,
+        "carets_removed": 2,
+        "remaining_scan_markers": 0
+    },
+    "changed": true
+}

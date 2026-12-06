@@ -1,0 +1,1065 @@
+===========================================================================
+plato_republic.txt
+Total lines: 24285
+===========================================================================
+
+DOCUMENT START:
+
+     1: THE REPUBLIC
+     2: 
+     3: By Plato
+     4: 
+     5: INTRODUCTION AND ANALYSIS.
+     6: 
+     7: The Republic of Plato is the longest of his works with the exception
+     8: of the Laws, and is certainly the greatest of them. There are nearer
+     9: approaches to modern metaphysics in the Philebus and in the Sophist; the
+    10: Politicus or Statesman is more ideal; the form and institutions of
+    11: the State are more clearly drawn out in the Laws; as works of art, the
+    12: Symposium and the Protagoras are of higher excellence. But no other
+    13: Dialogue of Plato has the same largeness of view and the same perfection
+    14: of style; no other shows an equal knowledge of the world, or contains
+    15: more of those thoughts which are new as well as old, and not of one age
+    16: only but of all. Nowhere in Plato is there a deeper irony or a greater
+    17: wealth of humour or imagery, or more dramatic power. Nor in any other of
+    18: his writings is the attempt made to interweave life and speculation, or
+    19: to connect politics with philosophy. The Republic is the centre around
+    20: which the other Dialogues may be grouped; here philosophy reaches the
+    21: highest point (cp, especially in Books V, VI, VII) to which ancient
+    22: thinkers ever attained. Plato among the Greeks, like Bacon among the
+    23: moderns, was the first who conceived a method of knowledge, although
+    24: neither of them always distinguished the bare outline or form from
+    25: the substance of truth; and both of them had to be content with an
+
+POTENTIAL SECTION HEADINGS:
+
+
+--- Line 1 ---
+     1: THE REPUBLIC
+     2: 
+     3: By Plato
+     4: 
+     5: INTRODUCTION AND ANALYSIS.
+     6: 
+     7: The Republic of Plato is the longest of his works with the exception
+     8: of the Laws, and is certainly the greatest of them. There are nearer
+     9: approaches to modern metaphysics in the Philebus and in the Sophist; the
+
+--- Line 5 ---
+     3: By Plato
+     4: 
+     5: INTRODUCTION AND ANALYSIS.
+     6: 
+     7: The Republic of Plato is the longest of his works with the exception
+     8: of the Laws, and is certainly the greatest of them. There are nearer
+     9: approaches to modern metaphysics in the Philebus and in the Sophist; the
+    10: Politicus or Statesman is more ideal; the form and institutions of
+    11: the State are more clearly drawn out in the Laws; as works of art, the
+    12: Symposium and the Protagoras are of higher excellence. But no other
+    13: Dialogue of Plato has the same largeness of view and the same perfection
+
+--- Line 7 ---
+     5: INTRODUCTION AND ANALYSIS.
+     6: 
+     7: The Republic of Plato is the longest of his works with the exception
+     8: of the Laws, and is certainly the greatest of them. There are nearer
+     9: approaches to modern metaphysics in the Philebus and in the Sophist; the
+    10: Politicus or Statesman is more ideal; the form and institutions of
+    11: the State are more clearly drawn out in the Laws; as works of art, the
+    12: Symposium and the Protagoras are of higher excellence. But no other
+    13: Dialogue of Plato has the same largeness of view and the same perfection
+    14: of style; no other shows an equal knowledge of the world, or contains
+    15: more of those thoughts which are new as well as old, and not of one age
+
+--- Line 179 ---
+   177: by him; or, perhaps, from the composition of the work at different
+   178: times--are questions, like the similar question about the Iliad and
+   179: the Odyssey, which are worth asking, but which cannot have a distinct
+   180: answer. In the age of Plato there was no regular mode of publication,
+   181: and an author would have the less scruple in altering or adding to a
+   182: work which was known only to a few of his friends. There is no absurdity
+   183: in supposing that he may have laid his labours aside for a time, or
+   184: turned from one work to another; and such interruptions would be more
+   185: likely to occur in the case of a long than of a short writing. In all
+   186: attempts to determine the chronological order of the Platonic writings
+   187: on internal evidence, this uncertainty about any single Dialogue being
+
+--- Line 191 ---
+   189: to affect longer works, such as the Republic and the Laws, more than
+   190: shorter ones. But, on the other hand, the seeming discrepancies of
+   191: the Republic may only arise out of the discordant elements which the
+   192: philosopher has attempted to unite in a single whole, perhaps without
+   193: being himself able to recognise the inconsistency which is obvious to
+   194: us. For there is a judgment of after ages which few great writers have
+   195: ever been able to anticipate for themselves. They do not perceive the
+   196: want of connexion in their own writings, or the gaps in their systems
+   197: which are visible enough to those who come after them. In the beginnings
+   198: of literature and philosophy, amid the first efforts of thought and
+   199: language, more inconsistencies occur than now, when the paths of
+
+--- Line 324 ---
+   322: The principal characters in the Republic are Cephalus, Polemarchus,
+   323: Thrasymachus, Socrates, Glaucon, and Adeimantus. Cephalus appears in the
+   324: introduction only, Polemarchus drops at the end of the first argument,
+   325: and Thrasymachus is reduced to silence at the close of the first book.
+   326: The main discussion is carried on by Socrates, Glaucon, and Adeimantus.
+   327: Among the company are Lysias (the orator) and Euthydemus, the sons of
+   328: Cephalus and brothers of Polemarchus, an unknown Charmantides--these are
+   329: mute auditors; also there is Cleitophon, who once interrupts, where, as
+   330: in the Dialogue which bears his name, he appears as the friend and ally
+   331: of Thrasymachus.
+   332: 
+
+--- Line 527 ---
+   525: which embodies in the concrete what has been already described, or is
+   526: about to be described, in the abstract. Thus the figure of the cave in
+   527: Book VII is a recapitulation of the divisions of knowledge in Book VI.
+   528: The composite animal in Book IX is an allegory of the parts of the
+   529: soul. The noble captain and the ship and the true pilot in Book VI are
+   530: a figure of the relation of the people to the philosophers in the
+   531: State which has been described. Other figures, such as the dog, or
+   532: the marriage of the portionless maiden, or the drones and wasps in the
+   533: eighth and ninth books, also form links of connexion in long passages,
+   534: or are used to recall previous discussions.
+   535: 
+
+--- Line 566 ---
+   564: may be read.
+   565: 
+   566: BOOK I. The Republic opens with a truly Greek scene--a festival in
+   567: honour of the goddess Bendis which is held in the Piraeus; to this is
+   568: added the promise of an equestrian torch-race in the evening. The whole
+   569: work is supposed to be recited by Socrates on the day after the festival
+   570: to a small party, consisting of Critias, Timaeus, Hermocrates, and
+   571: another; this we learn from the first words of the Timaeus.
+   572: 
+   573: When the rhetorical advantage of reciting the Dialogue has been gained,
+   574: the attention is not distracted by any reference to the audience; nor
+
+--- Line 893 ---
+   891: ideas, and to widen their application to human life.
+   892: 
+   893: BOOK II. Thrasymachus is pacified, but the intrepid Glaucon insists on
+   894: continuing the argument. He is not satisfied with the indirect manner
+   895: in which, at the end of the last book, Socrates had disposed of the
+   896: question 'Whether the just or the unjust is the happier.' He begins
+   897: by dividing goods into three classes:--first, goods desirable in
+   898: themselves; secondly, goods desirable in themselves and for their
+   899: results; thirdly, goods desirable for their results only. He then asks
+   900: Socrates in which of the three classes he would place justice. In the
+   901: second class, replies Socrates, among goods desirable for themselves and
+
+--- Line 1321 ---
+  1319: Republic, Division of Labour. The last subject, and also the origin of
+  1320: Retail Trade, is treated with admirable lucidity in the second book of
+  1321: the Republic. But Plato never combined his economic ideas into a system,
+  1322: and never seems to have recognized that Trade is one of the great motive
+  1323: powers of the State and of the world. He would make retail traders
+  1324: only of the inferior sort of citizens (Rep., Laws), though he remarks,
+  1325: quaintly enough (Laws), that 'if only the best men and the best women
+  1326: everywhere were compelled to keep taverns for a time or to carry on
+  1327: retail trade, etc., then we should knew how pleasant and agreeable all
+  1328: these things are.'
+  1329: 
+
+--- Line 1439 ---
+  1437: Scandaleuse' of the gods.
+  1438: 
+  1439: BOOK III. There is another motive in purifying religion, which is to
+  1440: banish fear; for no man can be courageous who is afraid of death, or who
+  1441: believes the tales which are repeated by the poets concerning the world
+  1442: below. They must be gently requested not to abuse hell; they may be
+  1443: reminded that their stories are both untrue and discouraging. Nor must
+  1444: they be angry if we expunge obnoxious passages, such as the depressing
+  1445: words of Achilles--'I would rather be a serving-man than rule over
+  1446: all the dead;' and the verses which tell of the squalid mansions, the
+  1447: senseless shadows, the flitting soul mourning over lost strength and
+
+--- Line 2032 ---
+  2030: should not escape notice.
+  2031: 
+  2032: BOOK IV. Adeimantus said: 'Suppose a person to argue, Socrates, that you
+  2033: make your citizens miserable, and this by their own free-will; they are
+  2034: the lords of the city, and yet instead of having, like other men, lands
+  2035: and houses and money of their own, they live as mercenaries and are
+  2036: always mounting guard.' You may add, I replied, that they receive no
+  2037: pay but only their food, and have no money to spend on a journey or a
+  2038: mistress. 'Well, and what answer do you give?' My answer is, that
+  2039: our guardians may or may not be the happiest of men,--I should not be
+  2040: surprised to find in the long-run that they were,--but this is not the
+
+--- Line 2472 ---
+  2470: as we know, was first made by him, and has been retained by Aristotle
+  2471: and succeeding ethical writers. The chief difficulty in this early
+  2472: analysis of the mind is to define exactly the place of the irascible
+  2473: faculty (Greek), which may be variously described under the terms
+  2474: righteous indignation, spirit, passion. It is the foundation of courage,
+  2475: which includes in Plato moral courage, the courage of enduring pain, and
+  2476: of surmounting intellectual difficulties, as well as of meeting dangers
+  2477: in war. Though irrational, it inclines to side with the rational: it
+  2478: cannot be aroused by punishment when justly inflicted: it sometimes
+  2479: takes the form of an enthusiasm which sustains a man in the performance
+  2480: of great actions. It is the 'lion heart' with which the reason makes
+
+--- Line 2540 ---
+  2538: elementary relations of the sciences to one another.
+  2539: 
+  2540: BOOK V. I was going to enumerate the four forms of vice or decline in
+  2541: states, when Polemarchus--he was sitting a little farther from me
+  2542: than Adeimantus--taking him by the coat and leaning towards him, said
+  2543: something in an undertone, of which I only caught the words, 'Shall we
+  2544: let him off?' 'Certainly not,' said Adeimantus, raising his voice. Whom,
+  2545: I said, are you not going to let off? 'You,' he said. Why? 'Because
+  2546: we think that you are not dealing fairly with us in omitting women and
+  2547: children, of whom you have slily disposed under the general formula
+  2548: that friends have all things in common.' And was I not right? 'Yes,'
+
+--- Line 2929 ---
+  2927: are probably to be regarded as later than the Republic.
+  2928: 
+  2929: BOOK VI. Having determined that the many have no knowledge of true
+  2930: being, and have no clear patterns in their minds of justice, beauty,
+  2931: truth, and that philosophers have such patterns, we have now to ask
+  2932: whether they or the many shall be rulers in our State. But who can doubt
+  2933: that philosophers should be chosen, if they have the other qualities
+  2934: which are required in a ruler? For they are lovers of the knowledge of
+  2935: the eternal and of all truth; they are haters of falsehood; their meaner
+  2936: desires are absorbed in the interests of knowledge; they are spectators
+  2937: of all time and all existence; and in the magnificence of their
+
+--- Line 3604 ---
+  3602: passage in his extant writings.
+  3603: 
+  3604: BOOK VII. And now I will describe in a figure the enlightenment or
+  3605: unenlightenment of our nature:--Imagine human beings living in an
+  3606: underground den which is open towards the light; they have been there
+  3607: from childhood, having their necks and legs chained, and can only see
+  3608: into the den. At a distance there is a fire, and between the fire and
+  3609: the prisoners a raised way, and a low wall is built along the way, like
+  3610: the screen over which marionette players show their puppets. Behind the
+  3611: wall appear moving figures, who hold in their hands various works of
+  3612: art, and among them images of men and animals, wood and stone, and some
+
+--- Line 4223 ---
+  4221: be believed in the second generation.)
+  4222: 
+  4223: BOOK VIII. And so we have arrived at the conclusion, that in the perfect
+  4224: State wives and children are to be in common; and the education and
+  4225: pursuits of men and women, both in war and peace, are to be common, and
+  4226: kings are to be philosophers and warriors, and the soldiers of the State
+  4227: are to live together, having all things in common; and they are to be
+  4228: warrior athletes, receiving no pay but only their food, from the other
+  4229: citizens. Now let us return to the point at which we digressed. 'That is
+  4230: easily done,' he replied: 'You were speaking of the State which you had
+  4231: constructed, and of the individual who answered to this, both of whom
+
+--- Line 4948 ---
+  4946: respective ages of parents, i.e. on other numbers.
+  4947: 
+  4948: BOOK IX. Last of all comes the tyrannical man, about whom we have to
+  4949: enquire, Whence is he, and how does he live--in happiness or in misery?
+  4950: There is, however, a previous question of the nature and number of
+  4951: the appetites, which I should like to consider first. Some of them
+  4952: are unlawful, and yet admit of being chastened and weakened in various
+  4953: degrees by the power of reason and law. 'What appetites do you mean?' I
+  4954: mean those which are awake when the reasoning powers are asleep, which
+  4955: get up and walk about naked without any self-respect or shame; and there
+  4956: is no conceivable folly or crime, however cruel or unnatural, of which,
+
+--- Line 5332 ---
+  5330: politics is to be realized in the individual.
+  5331: 
+  5332: BOOK X. Many things pleased me in the order of our State, but there
+  5333: was nothing which I liked better than the regulation about poetry. The
+  5334: division of the soul throws a new light on our exclusion of imitation.
+  5335: I do not mind telling you in confidence that all poetry is an outrage on
+  5336: the understanding, unless the hearers have that balm of knowledge which
+  5337: heals error. I have loved Homer ever since I was a boy, and even now
+  5338: he appears to me to be the great master of tragic poetry. But much as
+  5339: I love the man, I love truth more, and therefore I must speak out: and
+  5340: first of all, will you explain what is imitation, for really I do not
+
+--- Line 6189 ---
+  6187: and the education of after-life; (4) we may note further some essential
+  6188: differences between ancient and modern politics which are suggested by
+  6189: the Republic; (5) we may compare the Politicus and the Laws; (6) we may
+  6190: observe the influence exercised by Plato on his imitators; and (7)
+  6191: take occasion to consider the nature and value of political, and (8) of
+  6192: religious ideals.
+  6193: 
+  6194: 1. Plato expressly says that he is intending to found an Hellenic State
+  6195: (Book V). Many of his regulations are characteristically Spartan; such
+  6196: as the prohibition of gold and silver, the common meals of the men, the
+  6197: military training of the youth, the gymnastic exercises of the women.
+
+--- Line 6228 ---
+  6226: Many traditions were preserved at Sparta of the severity with which the
+  6227: magistrates had maintained the primitive rule of music and poetry; as in
+  6228: the Republic of Plato, the new-fangled poet was to be expelled. Hymns
+  6229: to the Gods, which are the only kind of music admitted into the ideal
+  6230: State, were the only kind which was permitted at Sparta. The Spartans,
+  6231: though an unpoetical race, were nevertheless lovers of poetry; they had
+  6232: been stirred by the Elegiac strains of Tyrtaeus, they had crowded around
+  6233: Hippias to hear his recitals of Homer; but in this they resembled the
+  6234: citizens of the timocratic rather than of the ideal State. The council
+  6235: of elder men also corresponds to the Spartan gerousia; and the freedom
+  6236: with which they are permitted to judge about matters of detail agrees
+
+--- Line 7128 ---
+  7126: use, and will hereafter be filled up by the divisions of knowledge.
+  7127: When mankind do not as yet know that the world is subject to law, the
+  7128: introduction of the mere conception of law or design or final cause, and
+  7129: the far-off anticipation of the harmony of knowledge, are great steps
+  7130: onward. Even the crude generalization of the unity of all things leads
+  7131: men to view the world with different eyes, and may easily affect their
+  7132: conception of human life and of politics, and also their own conduct and
+  7133: character (Tim). We can imagine how a great mind like that of Pericles
+  7134: might derive elevation from his intercourse with Anaxagoras (Phaedr.).
+  7135: To be struggling towards a higher but unattainable conception is a more
+  7136: favourable intellectual condition than to rest satisfied in a narrow
+
+--- Line 7745 ---
+  7743: many destructions of mankind and of the preservation of a remnant.
+  7744: The world began again after a deluge and was reconstructed out of the
+  7745: fragments of itself. Also they were acquainted with empires of unknown
+  7746: antiquity, like the Egyptian or Assyrian; but they had never seen them
+  7747: grow, and could not imagine, any more than we can, the state of man
+  7748: which preceded them. They were puzzled and awestricken by the Egyptian
+  7749: monuments, of which the forms, as Plato says, not in a figure, but
+  7750: literally, were ten thousand years old (Laws), and they contrasted the
+  7751: antiquity of Egypt with their own short memories.
+  7752: 
+  7753: The early legends of Hellas have no real connection with the later
+
+--- Line 7828 ---
+  7826: 
+  7827: (4) The Laws may be said to have more the nature of a sermon,
+  7828: the Republic of a poem; the one is more religious, the other more
+  7829: intellectual.
+  7830: 
+  7831: (5) Many theories of Plato, such as the doctrine of ideas, the
+  7832: government of the world by philosophers, are not found in the Laws;
+  7833: the immortality of the soul is first mentioned in xii; the person of
+  7834: Socrates has altogether disappeared. The community of women and children
+  7835: is renounced; the institution of common or public meals for women (Laws)
+  7836: is for the first time introduced (Ar. Pol.).
+
+--- Line 8452 ---
+  8450: 
+  8451: 
+  8452: THE REPUBLIC.
+  8453: 
+  8454: 
+  8455: 
+  8456: 
+  8457: PERSONS OF THE DIALOGUE.
+  8458: 
+  8459: Socrates, who is the narrator.
+  8460: 
+
+--- Line 8457 ---
+  8455: 
+  8456: 
+  8457: PERSONS OF THE DIALOGUE.
+  8458: 
+  8459: Socrates, who is the narrator.
+  8460: 
+  8461: Glaucon.
+  8462: 
+  8463: Adeimantus.
+  8464: 
+  8465: Polemarchus.
+
+--- Line 8483 ---
+  8481: 
+  8482: 
+  8483: BOOK I.
+  8484: 
+  8485: I went down yesterday to the Piraeus with Glaucon the son of Ariston,
+  8486: that I might offer up my prayers to the goddess (Bendis, the Thracian
+  8487: Artemis.); and also because I wanted to see in what manner they would
+  8488: celebrate the festival, which was a new thing. I was delighted with the
+  8489: procession of the inhabitants; but that of the Thracians was equally,
+  8490: if not more, beautiful. When we had finished our prayers and viewed the
+  8491: spectacle, we turned in the direction of the city; and at that instant
+
+--- Line 10178 ---
+ 10176: 
+ 10177: 
+ 10178: BOOK II.
+ 10179: 
+ 10180: With these words I was thinking that I had made an end of the
+ 10181: discussion; but the end, in truth, proved to be only a beginning. For
+ 10182: Glaucon, who is always the most pugnacious of men, was dissatisfied at
+ 10183: Thrasymachus' retirement; he wanted to have the battle out. So he said
+ 10184: to me: Socrates, do you wish really to persuade us, or only to seem to
+ 10185: have persuaded us, that to be just is always better than to be unjust?
+ 10186: 
+
+--- Line 11603 ---
+ 11601: 
+ 11602: 
+ 11603: BOOK III.
+ 11604: 
+ 11605: Such then, I said, are our principles of theology--some tales are to be
+ 11606: told, and others are not to be told to our disciples from their youth
+ 11607: upwards, if we mean them to honour the gods and their parents, and to
+ 11608: value friendship with one another.
+ 11609: 
+ 11610: Yes; and I think that our principles are right, he said.
+ 11611: 
+
+--- Line 13441 ---
+ 13439: 
+ 13440: 
+ 13441: BOOK IV.
+ 13442: 
+ 13443: Here Adeimantus interposed a question: How would you answer, Socrates,
+ 13444: said he, if a person were to say that you are making these people
+ 13445: miserable, and that they are the cause of their own unhappiness; the
+ 13446: city in fact belongs to them, but they are none the better for it;
+ 13447: whereas other men acquire lands, and build large and handsome houses,
+ 13448: and have everything handsome about them, offering sacrifices to the gods
+ 13449: on their own account, and practising hospitality; moreover, as you were
+
+--- Line 15032 ---
+ 15030: 
+ 15031: 
+ 15032: BOOK V.
+ 15033: 
+ 15034: Such is the good and true City or State, and the good and true man is
+ 15035: of the same pattern; and if this is right every other is wrong; and the
+ 15036: evil is one which affects not only the ordering of the State, but also
+ 15037: the regulation of the individual soul, and is exhibited in four forms.
+ 15038: 
+ 15039: What are they? he said.
+ 15040: 
+
+--- Line 16981 ---
+ 16979: 
+ 16980: 
+ 16981: BOOK VI.
+ 16982: 
+ 16983: And thus, Glaucon, after the argument has gone a weary way, the true and
+ 16984: the false philosophers have at length appeared in view.
+ 16985: 
+ 16986: I do not think, he said, that the way could have been shortened.
+ 16987: 
+ 16988: I suppose not, I said; and yet I believe that we might have had a better
+ 16989: view of both of them if the discussion could have been confined to this
+
+--- Line 18538 ---
+ 18536: 
+ 18537: 
+ 18538: BOOK VII.
+ 18539: 
+ 18540: And now, I said, let me show in a figure how far our nature is
+ 18541: enlightened or unenlightened:--Behold! human beings living in a
+ 18542: underground den, which has a mouth open towards the light and reaching
+ 18543: all along the den; here they have been from their childhood, and have
+ 18544: their legs and necks chained so that they cannot move, and can only
+ 18545: see before them, being prevented by the chains from turning round
+ 18546: their heads. Above and behind them a fire is blazing at a distance, and
+
+--- Line 20005 ---
+ 20003: 
+ 20004: 
+ 20005: BOOK VIII.
+ 20006: 
+ 20007: And so, Glaucon, we have arrived at the conclusion that in the perfect
+ 20008: State wives and children are to be in common; and that all education
+ 20009: and the pursuits of war and peace are also to be common, and the best
+ 20010: philosophers and the bravest warriors are to be their kings?
+ 20011: 
+ 20012: That, replied Glaucon, has been acknowledged.
+ 20013: 
+
+--- Line 21578 ---
+ 21576: 
+ 21577: 
+ 21578: BOOK IX.
+ 21579: 
+ 21580: Last of all comes the tyrannical man; about whom we have once more to
+ 21581: ask, how is he formed out of the democratical? and how does he live, in
+ 21582: happiness or in misery?
+ 21583: 
+ 21584: Yes, he said, he is the only one remaining.
+ 21585: 
+ 21586: There is, however, I said, a previous question which remains unanswered.
+
+--- Line 22896 ---
+ 22894: 
+ 22895: 
+ 22896: BOOK X.
+ 22897: 
+ 22898: Of the many excellences which I perceive in the order of our State,
+ 22899: there is none which upon reflection pleases me better than the rule
+ 22900: about poetry.
+ 22901: 
+ 22902: To what do you refer?
+ 22903: 
+ 22904: To the rejection of imitative poetry, which certainly ought not to be
+
+===========================================================================
+homer_odyssey.txt
+Total lines: 14949
+===========================================================================
+
+DOCUMENT START:
+
+     1: THE ODYSSEY OF HOMER
+     2: 
+     3: 
+     4: INTRODUCTION
+     5: 
+     6: COMPOSITION AND PLOT OF THE ODYSSEY.
+     7: 
+     8: The Odyssey is generally supposed to be somewhat the later
+     9: in date of the two most ancient Greek poems which are
+    10: concerned with the events and consequences of the Trojan
+    11: war. As to the actual history of that war, it may be said
+    12: that nothing is known. We may conjecture that some contest
+    13: between peoples of more or less kindred stocks, who
+    14: occupied the isles and the eastern and western shores of
+    15: the Aegean, left a strong impression on the popular fancy.
+    16: Round the memories of this contest would gather many older
+    17: legends, myths, and stories, not peculiarly Greek or even
+    18: 'Aryan,' which previously floated unattached, or were
+    19: connected with heroes whose fame was swallowed up by that
+    20: of a newer generation. It would be the work of minstrels,
+    21: priests, and poets, as the national spirit grew conscious
+    22: of itself, to shape all these materials into a definite
+    23: body of tradition. This is the rule of development--first
+    24: scattered stories, then the union of these into a NATIONAL
+    25: legend. The growth of later national legends, which we are
+
+POTENTIAL SECTION HEADINGS:
+
+
+--- Line 1 ---
+     1: THE ODYSSEY OF HOMER
+     2: 
+     3: 
+     4: INTRODUCTION
+     5: 
+     6: COMPOSITION AND PLOT OF THE ODYSSEY.
+     7: 
+     8: The Odyssey is generally supposed to be somewhat the later
+     9: in date of the two most ancient Greek poems which are
+
+--- Line 4 ---
+     2: 
+     3: 
+     4: INTRODUCTION
+     5: 
+     6: COMPOSITION AND PLOT OF THE ODYSSEY.
+     7: 
+     8: The Odyssey is generally supposed to be somewhat the later
+     9: in date of the two most ancient Greek poems which are
+    10: concerned with the events and consequences of the Trojan
+    11: war. As to the actual history of that war, it may be said
+    12: that nothing is known. We may conjecture that some contest
+
+--- Line 8 ---
+     6: COMPOSITION AND PLOT OF THE ODYSSEY.
+     7: 
+     8: The Odyssey is generally supposed to be somewhat the later
+     9: in date of the two most ancient Greek poems which are
+    10: concerned with the events and consequences of the Trojan
+    11: war. As to the actual history of that war, it may be said
+    12: that nothing is known. We may conjecture that some contest
+    13: between peoples of more or less kindred stocks, who
+    14: occupied the isles and the eastern and western shores of
+    15: the Aegean, left a strong impression on the popular fancy.
+    16: Round the memories of this contest would gather many older
+
+--- Line 237 ---
+   235: devoured by grief and home-sickness in the isle of Calypso.
+   236: When he had lain there for nigh eight years, the action of
+   237: the Odyssey begins, and occupies about six weeks.
+   238: 
+   239:   DAY 1 (Book i).
+   240: 
+   241: The ordained time has now arrived, when by the counsels of
+   242: the Gods, Odysseus is to be brought home to free his house,
+   243: to avenge himself on the wooers, and recover his kingdom.
+   244: The chief agent in his restoration is Pallas Athene; the
+   245: first book opens with her prayer to Zeus that Odysseus may
+
+--- Line 491 ---
+   489: Scandinavians, and Eskimo. The whole is surrounded with the
+   490: atmosphere of the kingly age of Greece, and the result is
+   491: the Odyssey, with that unity of plot and variety of
+   492: character which must have been given by one masterly
+   493: constructive genius. The date at which the poet of the
+   494: Odyssey lived may be approximately determined by his
+   495: consistent descriptions of a peculiar and definite
+   496: condition of society, which had ceased to exist in the
+   497: ninth century B.C., and of a stage of art in which
+   498: Phoenician and Assyrian influences predominated. (Die Kunst
+   499: bei Homer. Brunn.) As to the mode of composition, it would
+
+--- Line 510 ---
+   508: 
+   509: 
+   510: The Odyssey
+   511: 
+   512: 
+   513: 
+   514: Book I
+   515: 
+   516:   In a Council of the Gods, Poseidon absent, Pallas procureth
+   517:   an order for the restitution of Odysseus; and appearing to
+   518:   his son Telemachus, in human shape, adviseth him to
+
+--- Line 514 ---
+   512: 
+   513: 
+   514: Book I
+   515: 
+   516:   In a Council of the Gods, Poseidon absent, Pallas procureth
+   517:   an order for the restitution of Odysseus; and appearing to
+   518:   his son Telemachus, in human shape, adviseth him to
+   519:   complain of the Wooers before the Council of the people,
+   520:   and then go to Pylos and Sparta to inquire about his
+   521:   father.
+   522: 
+
+--- Line 1033 ---
+  1031: 
+  1032: 
+  1033: Book II
+  1034: 
+  1035:   Telemachus complains in vain, and borrowing a ship, goes
+  1036:   secretly to Pylos by night. And how he was there received.
+  1037: 
+  1038: Now so soon as early Dawn shone forth, the rosy-fingered,
+  1039: the dear son of Odysseus gat him up from his bed, and put
+  1040: on his raiment and cast his sharp sword about his shoulder,
+  1041: and beneath his smooth feet he bound his goodly sandals,
+
+--- Line 1547 ---
+  1545: 
+  1546: 
+  1547: Book III
+  1548: 
+  1549:   Nestor entertains Telemachus at Pylos and tells him how the
+  1550:   Greeks departed from Troy; and sends him for further
+  1551:   information to Sparta.
+  1552: 
+  1553: Now the sun arose and left the lovely mere, speeding to the
+  1554: brazen heaven, to give light to the immortals and to mortal
+  1555: men on the earth, the graingiver, and they reached Pylos,
+
+--- Line 2129 ---
+  2127: 
+  2128: 
+  2129: Book IV
+  2130: 
+  2131:   Telemachus' entertainment at Sparta, where Menelaus tells
+  2132:   him what befell many of the Greeks on their return; that
+  2133:   Odysseus was with Calypso in the isle Ogygia, as he was
+  2134:   told by Proteus.
+  2135: 
+  2136: And they came to Lacedaemon lying low among the caverned
+  2137: hills, and drave to the dwelling of renowned Menelaus. Him
+
+--- Line 3133 ---
+  3131: 
+  3132: 
+  3133: Book V
+  3134: 
+  3135:   The Gods in council command Calypso by Hermes to send away
+  3136:   Odysseus on a raft of trees; and Poseidon, returning from
+  3137:   Ethiopia and seeing him on the coast of Phaeacia, scattered
+  3138:   his raft; and how by the help of Ino he was thrown ashore,
+  3139:   and slept on a heap of dry leaves till the next day.
+  3140: 
+  3141: Now the Dawn arose from her couch, from the side of the
+
+--- Line 3709 ---
+  3707: 
+  3708: 
+  3709: Book VI
+  3710: 
+  3711:   Nausicaa, going to a river near that place to wash the
+  3712:   clothes of her father, mother, and brethren, while the
+  3713:   clothes were drying played with her maids at ball; and
+  3714:   Odysseus coming forth is fed and clothed, and led on his
+  3715:   way to the house of her father, King Alcinous.
+  3716: 
+  3717: So there he lay asleep, the steadfast goodly Odysseus,
+
+--- Line 4094 ---
+  4092: 
+  4093: 
+  4094: Book VII
+  4095: 
+  4096:   Odysseus being received at the house of the king Alcinous,
+  4097:   the queen after supper, taking notice of his garments,
+  4098:   gives him occasion to relate his passage thither on the
+  4099:   raft. Alcinous promises him a convoy for the morrow.
+  4100: 
+  4101: So he prayed there, the steadfast goodly Odysseus, while
+  4102: the two strong mules bare the princess to the town. And
+
+--- Line 4496 ---
+  4494: 
+  4495: 
+  4496: Book VIII
+  4497: 
+  4498:   The next day's entertainment of Odysseus, where he sees
+  4499:   them contend in wrestling and other exercises, and upon
+  4500:   provocation took up a greater stone than that which they
+  4501:   were throwing, and overthrew them all. Alcinous and the
+  4502:   lords give him presents. And how the king asked his name,
+  4503:   his country, and his adventures.
+  4504: 
+
+--- Line 5190 ---
+  5188: 
+  5189: 
+  5190: Book IX
+  5191: 
+  5192:   Odysseus relates, first, what befell him amongst the
+  5193:   Cicones at Ismarus; secondly, amongst the Lotophagi;
+  5194:   thirdly, how he was used by the Cyclops Polyphemus.
+  5195: 
+  5196: And Odysseus of many counsels answered him saying: 'King
+  5197: Alcinous, most notable of all the people, verily it is a
+  5198: good thing to list to a minstrel such as this one, like to
+
+--- Line 5624 ---
+  5622: and there he lay with his great neck bent round, and sleep,
+  5623: that conquers all men, overcame him. And the wine and the
+  5624: fragments of men's flesh issued forth from his mouth, and
+  5625: he vomited, being heavy with wine. Then I thrust in that
+  5626: stake under the deep ashes, until it should grow hot, and I
+  5627: spake to my companions comfortable words, lest any should
+  5628: hang back from me in fear. But when that bar of olive wood
+  5629: was just about to catch fire in the flame, green though it
+  5630: was, and began to glow terribly, even then I came nigh, and
+  5631: drew it from the coals, and my fellows gathered about me,
+  5632: and some god breathed great courage into us. For their part
+
+--- Line 5860 ---
+  5858: 
+  5859: 
+  5860: Book X
+  5861: 
+  5862:   Odysseus, his entertainment by Aeolus, of whom he received
+  5863:   a fair wind for the present, and all the rest of the winds
+  5864:   tied up in a bag; which his men untying, flew out, and
+  5865:   carried him back to Aeolus, who refused to receive him. His
+  5866:   adventure at Laestrygonia with Antiphates, where of twelve
+  5867:   ships he lost eleven, men and all. How he went thence to
+  5868:   the Isle of Aea, where half of his men were turned by Circe
+
+--- Line 6548 ---
+  6546: 
+  6547: 
+  6548: Book XI
+  6549: 
+  6550:   Odysseus, his descent into hell, and discourses with the
+  6551:   ghosts of the deceased heroes.
+  6552: 
+  6553: 'Now when we had gone down to the ship and to the sea,
+  6554: first of all we drew the ship unto the fair salt water and
+  6555: placed the mast and sails in the black ship, and took those
+  6556: sheep and put them therein, and ourselves too climbed on
+
+--- Line 7278 ---
+  7276: 
+  7277: 
+  7278: Book XII
+  7279: 
+  7280:   Odysseus, his passage by the Sirens, and by Scylla and
+  7281:   Charybdis. The sacrilege committed by his men in the isle
+  7282:   Thrinacia. The destruction of his ships and men. How he
+  7283:   swam on a plank nine days together, and came to Ogygia,
+  7284:   where he stayed seven years with Calypso.
+  7285: 
+  7286: 'Now after the ship had left the stream of the river
+
+--- Line 7802 ---
+  7800: 
+  7801: 
+  7802: Book XIII
+  7803: 
+  7804:   Odysseus, sleeping, is set ashore at Ithaca by the
+  7805:   Phaeacians, and waking knows it not. Pallas, in the form of
+  7806:   a shepherd, helps to hide his treasure. The ship that
+  7807:   conveyed him is turned into a rock, and Odysseus by Pallas
+  7808:   is instructed what to do, and transformed into an old
+  7809:   beggarman.
+  7810: 
+
+--- Line 8323 ---
+  8321: 
+  8322: 
+  8323: Book XIV
+  8324: 
+  8325:   Odysseus, in the form of a beggar, goes to Eumaeus, the
+  8326:   master of his swine, where he is well used and tells a
+  8327:   feigned story, and informs himself of the behaviour of the
+  8328:   wooers.
+  8329: 
+  8330: But Odysseus fared forth from the haven by the rough track,
+  8331: up the wooded country and through the heights, where Athene
+
+--- Line 8936 ---
+  8934: 
+  8935: 
+  8936: Book XV
+  8937: 
+  8938:   Pallas sends home Telemachus from Lacedaemon with the
+  8939:   presents given him by Menelaus. Telemachus landed, goes
+  8940:   first to Eumaeus.
+  8941: 
+  8942: Now Pallas Athene went to the wide land of Lacedaemon, to
+  8943: put the noble son of the great-hearted Odysseus in mind of
+  8944: his return, and to make him hasten his coming. And she
+
+--- Line 9600 ---
+  9598: 
+  9599: 
+  9600: Book XVI
+  9601: 
+  9602:   Telemachus sends Eumaeus to the city to tell his mother of
+  9603:   his return. And how, in the meantime, Odysseus discovers
+  9604:   himself to his son.
+  9605: 
+  9606: Now these twain, Odysseus and the goodly swineherd, within
+  9607: the hut had kindled a fire, and were making ready breakfast
+  9608: at the dawn, and had sent forth the herdsmen with the
+
+--- Line 10182 ---
+ 10180: 
+ 10181: 
+ 10182: Book XVII
+ 10183: 
+ 10184:   Telemachus relates to his mother what he had heard at Pylos
+ 10185:   and Sparta.
+ 10186: 
+ 10187: So soon as early Dawn shone forth, the rosy-fingered, then
+ 10188: Telemachus, the dear son of divine Odysseus, bound beneath
+ 10189: his feet his goodly sandals, and took up his mighty spear
+ 10190: that fitted his grasp, to make for the city; and he spake
+
+--- Line 10943 ---
+ 10941: 
+ 10942: 
+ 10943: Book XVIII
+ 10944: 
+ 10945:   The fighting at fists of Odysseus with Irus. His
+ 10946:   admonitions to Amphinomus. Penelope appears before the
+ 10947:   wooers, and draws presents from them.
+ 10948: 
+ 10949: Then up came a common beggar, who was wont to beg through
+ 10950: the town of Ithaca, one that was known among all men for
+ 10951: ravening greed, for his endless eating and drinking, yet he
+
+--- Line 11479 ---
+ 11477: 
+ 11478: 
+ 11479: Book XIX
+ 11480: 
+ 11481:   Telemachus removes the arms out of the hall. Odysseus
+ 11482:   disburseth with Penelope. And is known by his nurse, but
+ 11483:   concealed. And the hunting of the boar upon that occasion
+ 11484:   related.
+ 11485: 
+ 11486: Now the goodly Odysseus was left behind in the hall,
+ 11487: devising with Athene's aid the slaying of the wooers, and
+
+--- Line 11567 ---
+ 11565: Penelope sat her down, and next came white-armed handmaids
+ 11566: from the women's chamber, and began to take away the many
+ 11567: fragments of food, and the tables and the cups whence the
+ 11568: proud lords had been drinking, and they raked out the fire
+ 11569: from the braziers on to the floor, and piled many fresh
+ 11570: logs upon them, to give light and warmth.
+ 11571: 
+ 11572: Then Melantho began to revile Odysseus yet a second time,
+ 11573: saying: 'Stranger, wilt thou still be a plague to us here,
+ 11574: circling round the house in the night, and spying the
+ 11575: women? Nay, get thee forth, thou wretched thing, and be
+
+--- Line 12189 ---
+ 12187: 
+ 12188: 
+ 12189: Book XX
+ 12190: 
+ 12191:   Pallas and Odysseus consult of the killing of the wooers.
+ 12192: 
+ 12193: But the goodly Odysseus laid him down to sleep in the
+ 12194: vestibule of the house. He spread an undressed bull's hide
+ 12195: on the ground and above it many fleeces of sheep, that the
+ 12196: Achaeans were wont to slay in sacrifice, and Eurynome threw
+ 12197: a mantle over him where he lay. There Odysseus lay wakeful,
+
+--- Line 12693 ---
+ 12691: 
+ 12692: 
+ 12693: Book XXI
+ 12694: 
+ 12695:   Penelope bringeth forth her husband's bow, which the
+ 12696:   suitors could not bend, but was bent by Odysseus.
+ 12697: 
+ 12698: Now the goddess, grey-eyed Athene, put it into the heart of
+ 12699: the daughter of Icarius, wise Penelope, to set the bow and
+ 12700: the axes of grey iron, for the wooers in the halls of
+ 12701: Odysseus, to be the weapons of the contest, and the
+
+--- Line 13225 ---
+ 13223: 
+ 13224: 
+ 13225: Book XXII
+ 13226: 
+ 13227:   The killing of the wooers.
+ 13228: 
+ 13229: Then Odysseus of many counsels stripped him of his rags and
+ 13230: leaped on to the great threshold with his bow and quiver
+ 13231: full of arrows, and poured forth all the swift shafts there
+ 13232: before his feet, and spake among the wooers:
+ 13233: 
+
+--- Line 13838 ---
+ 13836: 
+ 13837: 
+ 13838: Book XXIII
+ 13839: 
+ 13840:   Odysseus maketh himself known to Penelope, tells his
+ 13841:   adventures briefly, and in the morning goes to Laertes
+ 13842:   and makes himself known to him.
+ 13843: 
+ 13844: Then the ancient woman went up into the upper chamber
+ 13845: laughing aloud, to tell her mistress how her dear lord was
+ 13846: within, and her knees moved fast for joy, and her feet
+
+--- Line 14270 ---
+ 14268: 
+ 14269: 
+ 14270: Book XXIV
+ 14271: 
+ 14272:   The Ithacans bury the wooers, and sitting in council
+ 14273:   resolve on revenge. And coming near the house of Laertes,
+ 14274:   are met by Odysseus, and Laertes with Telemachus and
+ 14275:   servants, the whole number twelve, and are overcome,
+ 14276:   and submit.
+ 14277: 
+ 14278: Now Cyllenian Hermes called forth from the halls the souls
+
+===========================================================================
+hesiod_homerica_collection.txt
+Total lines: 8935
+===========================================================================
+
+DOCUMENT START:
+
+     1: Hesiod, The Homeric Hymns, and Homerica
+     2: 
+     3: by Homer and Hesiod
+     4: 
+     5: 
+     6: INTRODUCTION
+     7: 
+     8: General
+     9: 
+    10: The early Greek epic—that is, poetry as a natural and popular, and not
+    11: (as it became later) an artificial and academic literary form—passed
+    12: through the usual three phases, of development, of maturity, and of
+    13: decline.
+    14: 
+    15: No fragments which can be identified as belonging to the first period
+    16: survive to give us even a general idea of the history of the earliest
+    17: epic, and we are therefore thrown back upon the evidence of analogy
+    18: from other forms of literature and of inference from the two great
+    19: epics which have come down to us. So reconstructed, the earliest period
+    20: appears to us as a time of slow development in which the characteristic
+    21: epic metre, diction, and structure grew up slowly from crude elements
+    22: and were improved until the verge of maturity was reached.
+    23: 
+    24: The second period, which produced the _Iliad_ and the _Odyssey_, needs
+    25: no description here: but it is very important to observe the effect of
+
+POTENTIAL SECTION HEADINGS:
+
+
+--- Line 6 ---
+     4: 
+     5: 
+     6: INTRODUCTION
+     7: 
+     8: General
+     9: 
+    10: The early Greek epic—that is, poetry as a natural and popular, and not
+    11: (as it became later) an artificial and academic literary form—passed
+    12: through the usual three phases, of development, of maturity, and of
+    13: decline.
+    14: 
+
+--- Line 1094 ---
+  1092: is Kinkel’s _Epicorum Graecorum Fragmenta_ I (Leipzig, 1877) and the
+  1093: editions of Rzach noticed above. For recently discovered papyrus
+  1094: fragments see Wilamowitz, _Neue Bruchstücke d. Hesiod Katalog_
+  1095: (Sitzungsb. der k. preuss. Akad. fur Wissenschaft, 1900, pp. 839-851).
+  1096: A list of papyri belonging to lost Hesiodic works may here be added:
+  1097: all are the _Catalogues_.
+  1098: 
+  1099: 1) Berlin Papyri 7497 1201 (2nd cent.).—Frag. 7.
+  1100: 
+  1101: 2) _Oxyrhynchus Papyri_ 421 (2nd cent.).—Frag. 7.
+  1102: 
+
+--- Line 1244 ---
+  1242: not only is the text purged of the load of conjectures for which the
+  1243: frequent obscurities of the Hymns offer a special opening, but the
+  1244: Introduction and the Notes throughout are of the highest value. For a
+  1245: full discussion of the MSS. and textual problems, reference must be
+  1246: made to this edition, as also to Dr. T.W. Allen’s series of articles in
+  1247: the _Journal of Hellenic Studies_ vols. xv ff. Among translations those
+  1248: of J. Edgar (Edinburgh), 1891) and of Andrew Lang (London, 1899) may be
+  1249: mentioned.
+  1250: 
+  1251: _The Epic Cycle_.
+  1252: 
+
+--- Line 4086 ---
+  4084: 
+  4085: 
+  4086: THE SHIELD OF HERACLES
+  4087: 
+  4088: (ll. 1-27) Or like her who left home and country and came to Thebes,
+  4089: following warlike Amphitryon,—even Alcmena, the daughter of Electyron,
+  4090: gatherer of the people. She surpassed the tribe of womankind in beauty
+  4091: and in height; and in wisdom none vied with her of those whom mortal
+  4092: women bare of union with mortal men. Her face and her dark eyes wafted
+  4093: such charm as comes from golden Aphrodite. And she so honoured her
+  4094: husband in her heart as none of womankind did before her. Verily he had
+
+--- Line 4799 ---
+  4797: 
+  4798: 
+  4799: FRAGMENTS OF UNKNOWN POSITION
+  4800: 
+  4801: Fragment #1—Diogenes Laertius, viii. 1. 26: 2301 ‘So Urania bare Linus,
+  4802: a very lovely son: and him all men who are singers and harpers do
+  4803: bewail at feasts and dances, and as they begin and as they end they
+  4804: call on Linus....’
+  4805: 
+  4806: Clement of Alexandria, Strom. i. p. 121: ‘....who was skilled in all
+  4807: manner of wisdom.’
+
+--- Line 7432 ---
+  7430: 
+  7431: 
+  7432: FRAGMENTS OF THE EPIC CYCLE
+  7433: 
+  7434: 
+  7435: 
+  7436: 
+  7437: THE WAR OF THE TITANS
+  7438: 
+  7439: Fragment #1—Photius, Epitome of the Chrestomathy of Proclus: The Epic
+  7440: Cycle begins with the fabled union of Heaven and Earth, by which they

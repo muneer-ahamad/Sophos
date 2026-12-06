@@ -1,0 +1,13 @@
+{
+    "experiment": "sophos-gpt-character-v1",
+    "parameters": 213056,
+    "completed_iterations": 5000,
+    "session_iterations": 5000,
+    "session_tokens_processed": 10240000,
+    "session_seconds": 1533.7435692999861,
+    "optimization_seconds": 1426.1089543005219,
+    "tokens_per_second": 7180.377045611159,
+    "best_val_loss": 2.0520092844963074,
+    "best_val_perplexity": 7.78352472045503,
+    "last_gradient_norm": 1.1039193868637085
+}

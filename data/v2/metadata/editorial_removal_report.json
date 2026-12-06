@@ -1,0 +1,33 @@
+{
+    "dataset_version": "0.2.0",
+    "documents_corrected": 2,
+    "total_words_removed": 102029,
+    "documents": [
+        {
+            "filename": "plato_republic.txt",
+            "removed_start_line": 5,
+            "removed_end_line": 8451,
+            "original_words": 216206,
+            "removed_words": 97854,
+            "remaining_words": 118352,
+            "original_sha256": "79e470b48c13193f3172c89e5a9c77d1ee2746f3071ccc5f7844dde64142edf4",
+            "corrected_sha256": "d2f89516b518cf9cb98fe6d16c8e74311b7232bed955fa56afe5fb805333660f"
+        },
+        {
+            "filename": "homer_odyssey.txt",
+            "removed_start_line": 4,
+            "removed_end_line": 509,
+            "original_words": 140500,
+            "removed_words": 4175,
+            "remaining_words": 136325,
+            "original_sha256": "d2448972d85158756c18032472c1faaea3fba55c83b3b3fe3bb26906a6a03c2b",
+            "corrected_sha256": "fb7556a4bb77579ec5e40cde324ececdf2d1e8fd4f85bf52895619040f49e98e"
+        }
+    ],
+    "deferred": [
+        {
+            "filename": "hesiod_homerica_collection.txt",
+            "reason": "Unverified editorial end boundary"
+        }
+    ]
+}

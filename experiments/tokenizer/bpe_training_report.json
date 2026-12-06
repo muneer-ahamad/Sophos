@@ -1,0 +1,32 @@
+{
+    "tokenizer": "Sophos-BPE",
+    "version": "0.1.0",
+    "dataset_version": "0.1.0",
+    "vocab_size": 2048,
+    "learned_merges": 1788,
+    "training_seconds": 111.57866249996005,
+    "training_sha256": "1ead412c368f71c56966951a55d37229c7fbfc38a56a36de45a34cfb8314d789",
+    "tokenizer_sha256": "cb4b2e681a706429a124a2132bc716dd13287ff2cdce635c8e3485ffbb311065",
+    "splits": {
+        "train": {
+            "characters": 2808805,
+            "character_tokens": 2808805,
+            "bpe_tokens": 1296775,
+            "compression_ratio": 2.165992558462339,
+            "token_reduction_percent": 53.83178967568058,
+            "characters_per_token": 2.165992558462339,
+            "unknown_tokens": 0,
+            "encoding_seconds": 0.785332900006324
+        },
+        "val": {
+            "characters": 137536,
+            "character_tokens": 137536,
+            "bpe_tokens": 69018,
+            "compression_ratio": 1.9927555130545656,
+            "token_reduction_percent": 49.81822940902746,
+            "characters_per_token": 1.9927555130545656,
+            "unknown_tokens": 0,
+            "encoding_seconds": 0.05705239996314049
+        }
+    }
+}

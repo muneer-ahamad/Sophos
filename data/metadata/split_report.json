@@ -1,0 +1,75 @@
+{
+    "dataset_version": "0.1.0",
+    "strategy": "document_level",
+    "splits": {
+        "train": {
+            "documents": 4,
+            "titles": [
+                "The Iliad",
+                "The Odyssey",
+                "The Republic",
+                "Aesop's Fables"
+            ],
+            "document_ids": [
+                "2199",
+                "1727",
+                "1497",
+                "21"
+            ],
+            "characters": 2808805,
+            "words": 521242,
+            "unique_characters": 83,
+            "sha256": "1ead412c368f71c56966951a55d37229c7fbfc38a56a36de45a34cfb8314d789",
+            "text_file": "train.txt",
+            "jsonl_file": "train.jsonl",
+            "word_percentage": 92.56
+        },
+        "val": {
+            "documents": 1,
+            "titles": [
+                "Symposium"
+            ],
+            "document_ids": [
+                "31"
+            ],
+            "characters": 137536,
+            "words": 25822,
+            "unique_characters": 84,
+            "sha256": "251bdb983efe759fbec3c1c67e68157afa9612b71915332057fd676e04feda48",
+            "text_file": "val.txt",
+            "jsonl_file": "val.jsonl",
+            "word_percentage": 4.59
+        },
+        "test": {
+            "documents": 1,
+            "titles": [
+                "Apology"
+            ],
+            "document_ids": [
+                "1656"
+            ],
+            "characters": 86269,
+            "words": 16096,
+            "unique_characters": 65,
+            "sha256": "6bde5959a00cbc9a1fde90621b865510c5a7af72a25f644c3763c1d470e79b6e",
+            "text_file": "test.txt",
+            "jsonl_file": "test.jsonl",
+            "word_percentage": 2.86
+        }
+    },
+    "training_vocabulary_size": 83,
+    "unseen_characters": {
+        "val": [
+            ">",
+            "^",
+            "|",
+            "¬",
+            "—",
+            "‘",
+            "’",
+            "“",
+            "”"
+        ],
+        "test": []
+    }
+}

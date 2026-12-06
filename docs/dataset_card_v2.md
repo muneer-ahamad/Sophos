@@ -57,3 +57,23 @@ The proposed dataset size and category distribution are experimental targets.
 - [ ] Exploratory data analysis
 - [ ] Dataset splitting
 - [ ] Final validation
+
+## Editorial Cleaning Policy
+
+The Sophos v2 corpus uses a hybrid manual and automated cleaning pipeline.
+
+- Extensive introductory commentary is removed where reliable section boundaries are established.
+- Confirmed scanning artifacts are repaired using targeted rules.
+- Original literary passages, punctuation, poetry, dialogue and Greek transliteration are preserved.
+- Multi-work collections remain intact.
+- Raw documents and pre-correction backups are preserved.
+- Editorial corrections are recorded with word counts and SHA-256 fingerprints.
+
+### Known Limitations
+
+- Some scholarly introductions, footnotes and annotations remain.
+- The introductory section of the Hesiod and Homerica collection is retained because its end boundary has not been verified.
+- Chapter summaries may contain translator-authored material.
+- Source provenance and translation copyright verification remain pending.
+
+The dataset is not guaranteed to contain exclusively primary literary material.

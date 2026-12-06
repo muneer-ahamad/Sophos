@@ -1,0 +1,13 @@
+{
+    "experiment": "sophos-gpt-smoke-test",
+    "parameters": 213056,
+    "completed_iterations": 10,
+    "session_iterations": 0,
+    "session_tokens_processed": 0,
+    "session_seconds": 1.5031491999980062,
+    "optimization_seconds": 0.0,
+    "tokens_per_second": 0,
+    "best_val_loss": 3.8938043117523193,
+    "best_val_perplexity": 49.097313171851944,
+    "last_gradient_norm": null
+}

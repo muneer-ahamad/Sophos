@@ -1,0 +1,98 @@
+
+{
+    "dataset_version": "0.2.0",
+    "source": "Project Gutenberg",
+    "books": [
+        {
+            "id": "herodotus_histories_vol2",
+            "work_id": "herodotus_histories",
+            "gutenberg_id": 2456,
+            "title": "The History of Herodotus",
+            "author": "Herodotus",
+            "translator": "G. C. Macaulay",
+            "category": "history",
+            "filename": "herodotus_histories_vol2.txt",
+            "volume": 2,
+            "is_collection": false
+        },
+        {
+            "id": "xenophon_anabasis",
+            "work_id": "xenophon_anabasis",
+            "gutenberg_id": 1170,
+            "title": "Anabasis",
+            "author": "Xenophon",
+            "translator": "H. G. Dakyns",
+            "category": "history",
+            "filename": "xenophon_anabasis.txt",
+            "is_collection": false
+        },
+        {
+            "id": "epictetus_enchiridion",
+            "work_id": "epictetus_enchiridion",
+            "gutenberg_id": 45109,
+            "title": "The Enchiridion",
+            "author": "Epictetus",
+            "translator": "Thomas Wentworth Higginson",
+            "category": "philosophy",
+            "filename": "epictetus_enchiridion.txt",
+            "is_collection": false
+        },
+        {
+            "id": "marcus_aurelius_meditations",
+            "work_id": "marcus_aurelius_meditations",
+            "gutenberg_id": 2680,
+            "title": "Meditations",
+            "author": "Marcus Aurelius",
+            "translator": null,
+            "category": "philosophy",
+            "filename": "marcus_aurelius_meditations.txt",
+            "is_collection": false
+        },
+        {
+            "id": "aristophanes_comedies_vol1",
+            "work_id": "aristophanes_eleven_comedies",
+            "gutenberg_id": 8688,
+            "title": "The Eleven Comedies, Volume 1",
+            "author": "Aristophanes",
+            "translator": null,
+            "category": "drama",
+            "filename": "aristophanes_comedies_vol1.txt",
+            "volume": 1,
+            "is_collection": true
+        },
+        {
+            "id": "aeschylus_oresteia",
+            "work_id": "aeschylus_oresteia",
+            "gutenberg_id": 8604,
+            "title": "The House of Atreus",
+            "author": "Aeschylus",
+            "translator": "E. D. A. Morshead",
+            "category": "drama",
+            "filename": "aeschylus_oresteia.txt",
+            "is_collection": true
+        },
+        {
+            "id": "aeschylus_four_plays",
+            "work_id": "aeschylus_four_plays",
+            "gutenberg_id": 8714,
+            "title": "Four Plays of Aeschylus",
+            "author": "Aeschylus",
+            "translator": "E. D. A. Morshead",
+            "category": "drama",
+            "filename": "aeschylus_four_plays.txt",
+            "is_collection": true
+        },
+        {
+            "id": "plutarch_lives_vol2",
+            "work_id": "plutarch_parallel_lives",
+            "gutenberg_id": 14114,
+            "title": "Plutarch's Lives, Volume 2 (of 4)",
+            "author": "Plutarch",
+            "translator": "George Long and Aubrey Stewart",
+            "category": "biography",
+            "filename": "plutarch_lives_vol2.txt",
+            "volume": 2,
+            "is_collection": true
+        }
+    ]
+}

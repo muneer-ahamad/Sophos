@@ -1,0 +1,290 @@
+{
+    "dataset_version": "0.2.0",
+    "registered_documents": 30,
+    "available_documents": 30,
+    "missing_files": [],
+    "unregistered_files": [],
+    "total_bytes": 15102117,
+    "total_characters": 15069933,
+    "total_raw_words": 2630461,
+    "categories": {
+        "mythology": {
+            "documents": 4,
+            "bytes": 2537769,
+            "characters": 2533754,
+            "raw_words": 459317
+        },
+        "philosophy": {
+            "documents": 12,
+            "bytes": 4511896,
+            "characters": 4496484,
+            "raw_words": 784938
+        },
+        "fables": {
+            "documents": 1,
+            "bytes": 63392,
+            "characters": 63392,
+            "raw_words": 11855
+        },
+        "history": {
+            "documents": 4,
+            "bytes": 3547991,
+            "characters": 3545063,
+            "raw_words": 622499
+        },
+        "drama": {
+            "documents": 7,
+            "bytes": 2196149,
+            "characters": 2188163,
+            "raw_words": 365373
+        },
+        "biography": {
+            "documents": 2,
+            "bytes": 2244920,
+            "characters": 2243077,
+            "raw_words": 386479
+        }
+    },
+    "documents": [
+        {
+            "id": "homer_iliad",
+            "title": "The Iliad",
+            "category": "mythology",
+            "bytes": 824133,
+            "characters": 824133,
+            "raw_words": 152681
+        },
+        {
+            "id": "homer_odyssey",
+            "title": "The Odyssey",
+            "category": "mythology",
+            "bytes": 757890,
+            "characters": 757890,
+            "raw_words": 140500
+        },
+        {
+            "id": "plato_republic",
+            "title": "The Republic",
+            "category": "philosophy",
+            "bytes": 1219169,
+            "characters": 1219169,
+            "raw_words": 216206
+        },
+        {
+            "id": "plato_apology",
+            "title": "Apology",
+            "category": "philosophy",
+            "bytes": 87655,
+            "characters": 87655,
+            "raw_words": 16096
+        },
+        {
+            "id": "plato_symposium",
+            "title": "Symposium",
+            "category": "philosophy",
+            "bytes": 145787,
+            "characters": 143338,
+            "raw_words": 25822
+        },
+        {
+            "id": "aesop_fables",
+            "title": "Aesop's Fables",
+            "category": "fables",
+            "bytes": 63392,
+            "characters": 63392,
+            "raw_words": 11855
+        },
+        {
+            "id": "hesiod_homerica_collection",
+            "title": "Hesiod, the Homeric Hymns, and Homerica",
+            "category": "mythology",
+            "bytes": 547932,
+            "characters": 544065,
+            "raw_words": 93873
+        },
+        {
+            "id": "apollonius_argonautica",
+            "title": "The Argonautica",
+            "category": "mythology",
+            "bytes": 407814,
+            "characters": 407666,
+            "raw_words": 72263
+        },
+        {
+            "id": "plato_phaedo",
+            "title": "Phaedo",
+            "category": "philosophy",
+            "bytes": 257103,
+            "characters": 256999,
+            "raw_words": 45814
+        },
+        {
+            "id": "plato_phaedrus",
+            "title": "Phaedrus",
+            "category": "philosophy",
+            "bytes": 235362,
+            "characters": 235258,
+            "raw_words": 41174
+        },
+        {
+            "id": "plato_crito",
+            "title": "Crito",
+            "category": "philosophy",
+            "bytes": 56139,
+            "characters": 56035,
+            "raw_words": 9621
+        },
+        {
+            "id": "herodotus_histories_vol1",
+            "title": "The History of Herodotus",
+            "category": "history",
+            "bytes": 915805,
+            "characters": 914968,
+            "raw_words": 165495
+        },
+        {
+            "id": "thucydides_peloponnesian_war",
+            "title": "The History of the Peloponnesian War",
+            "category": "history",
+            "bytes": 1217310,
+            "characters": 1215682,
+            "raw_words": 207707
+        },
+        {
+            "id": "sophocles_oedipus_trilogy",
+            "title": "Plays of Sophocles",
+            "category": "drama",
+            "bytes": 245163,
+            "characters": 243485,
+            "raw_words": 40510
+        },
+        {
+            "id": "plutarch_lives_vol1",
+            "title": "Plutarch's Lives, Volume 1 (of 4)",
+            "category": "biography",
+            "bytes": 1084067,
+            "characters": 1083939,
+            "raw_words": 187416
+        },
+        {
+            "id": "plutarch_selected_essays_vol1",
+            "title": "Selected Essays of Plutarch, Vol. I.",
+            "category": "philosophy",
+            "bytes": 609206,
+            "characters": 601073,
+            "raw_words": 101104
+        },
+        {
+            "id": "aristotle_nicomachean_ethics",
+            "title": "The Nicomachean ethics of Aristotle",
+            "category": "philosophy",
+            "bytes": 671555,
+            "characters": 668447,
+            "raw_words": 116372
+        },
+        {
+            "id": "aristotle_politics",
+            "title": "Politics: A Treatise on Government",
+            "category": "philosophy",
+            "bytes": 604414,
+            "characters": 604310,
+            "raw_words": 105391
+        },
+        {
+            "id": "aristotle_poetics",
+            "title": "The Poetics of Aristotle",
+            "category": "philosophy",
+            "bytes": 108514,
+            "characters": 108410,
+            "raw_words": 18238
+        },
+        {
+            "id": "euripides_medea",
+            "title": "Medea of Euripides",
+            "category": "drama",
+            "bytes": 146270,
+            "characters": 146166,
+            "raw_words": 23858
+        },
+        {
+            "id": "euripides_bacchae",
+            "title": "The Bacchae of Euripides",
+            "category": "drama",
+            "bytes": 133380,
+            "characters": 133276,
+            "raw_words": 20169
+        },
+        {
+            "id": "aristophanes_comedies_vol2",
+            "title": "The Eleven Comedies, Volume 2",
+            "category": "drama",
+            "bytes": 635140,
+            "characters": 634853,
+            "raw_words": 107685
+        },
+        {
+            "id": "herodotus_histories_vol2",
+            "title": "The History of Herodotus",
+            "category": "history",
+            "bytes": 856296,
+            "characters": 855937,
+            "raw_words": 151385
+        },
+        {
+            "id": "xenophon_anabasis",
+            "title": "Anabasis",
+            "category": "history",
+            "bytes": 558580,
+            "characters": 558476,
+            "raw_words": 97912
+        },
+        {
+            "id": "epictetus_enchiridion",
+            "title": "The Enchiridion",
+            "category": "philosophy",
+            "bytes": 91688,
+            "characters": 91071,
+            "raw_words": 14108
+        },
+        {
+            "id": "marcus_aurelius_meditations",
+            "title": "Meditations",
+            "category": "philosophy",
+            "bytes": 425304,
+            "characters": 424719,
+            "raw_words": 74992
+        },
+        {
+            "id": "aristophanes_comedies_vol1",
+            "title": "The Eleven Comedies, Volume 1",
+            "category": "drama",
+            "bytes": 544652,
+            "characters": 544325,
+            "raw_words": 91562
+        },
+        {
+            "id": "aeschylus_oresteia",
+            "title": "The House of Atreus",
+            "category": "drama",
+            "bytes": 224101,
+            "characters": 221222,
+            "raw_words": 37800
+        },
+        {
+            "id": "aeschylus_four_plays",
+            "title": "Four Plays of Aeschylus",
+            "category": "drama",
+            "bytes": 267443,
+            "characters": 264836,
+            "raw_words": 43789
+        },
+        {
+            "id": "plutarch_lives_vol2",
+            "title": "Plutarch's Lives, Volume 2 (of 4)",
+            "category": "biography",
+            "bytes": 1160853,
+            "characters": 1159138,
+            "raw_words": 199063
+        }
+    ]
+}

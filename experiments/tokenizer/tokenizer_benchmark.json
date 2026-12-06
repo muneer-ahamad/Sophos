@@ -1,0 +1,87 @@
+{
+    "repeats": 5,
+    "splits": {
+        "train": {
+            "Character": {
+                "characters": 2808805,
+                "utf8_bytes": 2808805,
+                "tokens": 2808805,
+                "characters_per_token": 1.0,
+                "median_encoding_seconds": 0.44934430002467707,
+                "median_decoding_seconds": 0.47434360004263,
+                "encoding_characters_per_second": 6250897.140223535,
+                "decoding_characters_per_second": 5921456.513269218,
+                "unknown_tokens": 0,
+                "lossless_roundtrip": true,
+                "estimated_int64_tensor_mib": 21.429481506347656
+            },
+            "BPE Cold": {
+                "characters": 2808805,
+                "utf8_bytes": 2808805,
+                "tokens": 1296775,
+                "characters_per_token": 2.165992558462339,
+                "median_encoding_seconds": 0.8989812000072561,
+                "median_decoding_seconds": 0.2409388999803923,
+                "encoding_characters_per_second": 3124431.3006515917,
+                "decoding_characters_per_second": 11657748.085629102,
+                "unknown_tokens": 0,
+                "lossless_roundtrip": true,
+                "estimated_int64_tensor_mib": 9.893608093261719
+            },
+            "BPE Warm": {
+                "characters": 2808805,
+                "utf8_bytes": 2808805,
+                "tokens": 1296775,
+                "characters_per_token": 2.165992558462339,
+                "median_encoding_seconds": 0.6534353999886662,
+                "median_decoding_seconds": 0.2967499000369571,
+                "encoding_characters_per_second": 4298519.792543714,
+                "decoding_characters_per_second": 9465226.440346543,
+                "unknown_tokens": 0,
+                "lossless_roundtrip": true,
+                "estimated_int64_tensor_mib": 9.893608093261719
+            }
+        },
+        "val": {
+            "Character": {
+                "characters": 137536,
+                "utf8_bytes": 139985,
+                "tokens": 137536,
+                "characters_per_token": 1.0,
+                "median_encoding_seconds": 0.05165510001825169,
+                "median_decoding_seconds": 0.06467669998528436,
+                "encoding_characters_per_second": 2662583.1709047775,
+                "decoding_characters_per_second": 2126515.422575565,
+                "unknown_tokens": 1272,
+                "lossless_roundtrip": false,
+                "estimated_int64_tensor_mib": 1.04931640625
+            },
+            "BPE Cold": {
+                "characters": 137536,
+                "utf8_bytes": 139985,
+                "tokens": 69018,
+                "characters_per_token": 1.9927555130545656,
+                "median_encoding_seconds": 0.21434190002037212,
+                "median_decoding_seconds": 0.034998600021936,
+                "encoding_characters_per_second": 641666.4216699017,
+                "decoding_characters_per_second": 3929757.187824566,
+                "unknown_tokens": 0,
+                "lossless_roundtrip": true,
+                "estimated_int64_tensor_mib": 0.5265655517578125
+            },
+            "BPE Warm": {
+                "characters": 137536,
+                "utf8_bytes": 139985,
+                "tokens": 69018,
+                "characters_per_token": 1.9927555130545656,
+                "median_encoding_seconds": 0.08292100002290681,
+                "median_decoding_seconds": 0.03647290001390502,
+                "encoding_characters_per_second": 1658638.945044149,
+                "decoding_characters_per_second": 3770909.358662608,
+                "unknown_tokens": 0,
+                "lossless_roundtrip": true,
+                "estimated_int64_tensor_mib": 0.5265655517578125
+            }
+        }
+    }
+}

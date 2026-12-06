@@ -1,0 +1,868 @@
+===========================================================================
+SOPHOS - CORPUS V2 WARNING REVIEW
+===========================================================================
+Total warnings: 30
+
+---------------------------------------------------------------------------
+WARNING 1/30
+Document: plato_republic
+Title: The Republic
+Code: previous_contamination
+Message: Possible editorial contamination
+
+Line: 7989
+Position: 521828
+Context:
+ finds everywhere crime, impiety and
+falsehood. He compares the worst parts of the Gentile religions with
+the best elements of the faith of Christ. He shows not
+
+---------------------------------------------------------------------------
+WARNING 2/30
+Document: plutarch_selected_essays_vol1
+Title: Selected Essays of Plutarch, Vol. I.
+Code: production_credit
+Message: Possible residual boilerplate
+
+Line: 1131
+Position: 71588
+Context:
+f the body proceed from itself, the most and the finest are
+produced by the soul, so again is it with the soul. While it performs
+m
+
+---------------------------------------------------------------------------
+WARNING 3/30
+Document: aristotle_nicomachean_ethics
+Title: The Nicomachean ethics of Aristotle
+Code: production_credit
+Message: Possible residual boilerplate
+
+Line: 5383
+Position: 292158
+Context:
+owledge then is such as we have described it, the Knowledge
+produced by demonstrative reasoning must be drawn from premisses _true_
+
+---------------------------------------------------------------------------
+WARNING 4/30
+Document: aristotle_politics
+Title: Politics: A Treatise on Government
+Code: production_credit
+Message: Possible residual boilerplate
+
+Line: 6595
+Position: 428008
+Context:
+, for happiness consists in action, and many noble ends are
+produced by the actions of the just and wise. From what we have already
+
+---------------------------------------------------------------------------
+WARNING 5/30
+Document: homer_odyssey
+Title: The Odyssey
+Code: introduction_heading
+Message: Possible editorial contamination
+
+Line: 3
+Position: 22
+Context:
+THE ODYSSEY OF HOMER
+
+INTRODUCTION
+
+COMPOSITION AND PLOT OF THE ODYSSEY.
+
+The Odyssey is gener
+
+---------------------------------------------------------------------------
+WARNING 6/30
+Document: hesiod_homerica_collection
+Title: Hesiod, the Homeric Hymns, and Homerica
+Code: introduction_heading
+Message: Possible editorial contamination
+
+Line: 5
+Position: 62
+Context:
+siod, The Homeric Hymns, and Homerica
+
+by Homer and Hesiod
+
+INTRODUCTION
+
+General
+
+The early Greek epic—that is, poetry as a natural
+
+---------------------------------------------------------------------------
+WARNING 7/30
+Document: aristophanes_comedies_vol2
+Title: The Eleven Comedies, Volume 2
+Code: introduction_heading
+Message: Possible editorial contamination
+
+Line: 2437
+Position: 101722
+Context:
+oi]) it means 'three rulers,' 'three kinglets.'
+
+THE BIRDS
+
+INTRODUCTION
+
+The Birds' differs markedly from all the other Comedies of
+
+Line: 5590
+Position: 225720
+Context:
+381] Where Pisthetaerus is henceforth to reign.
+
+THE FROGS
+
+INTRODUCTION
+
+Like 'The Birds' this play rather avoids politics than oth
+
+Line: 8441
+Position: 334699
+Context:
+Athenian.
+
+THE THESMOPHORIAZUSAE
+
+or
+
+The Women's Festival
+
+INTRODUCTION
+
+Like the 'Lysistrata,' the 'Thesmophoriazusae, or Women's 
+
+---------------------------------------------------------------------------
+WARNING 8/30
+Document: aristophanes_comedies_vol1
+Title: The Eleven Comedies, Volume 1
+Code: introduction_heading
+Message: Possible editorial contamination
+
+Line: 11
+Position: 96
+Context:
+THE ELEVEN COMEDIES
+
+The First Of Two Volumes
+
+THE KNIGHTS
+
+INTRODUCTION
+
+This was the fourth play in order of time produced by Aris
+
+Line: 2411
+Position: 98719
+Context:
+e stage as pretty little _filles de
+joie_.
+
+THE ACHARNIANS
+
+INTRODUCTION
+
+This is the first of the series of three Comedies--'The Ac
+
+Line: 4396
+Position: 177703
+Context:
+always ascribing to himself most unlikely
+exploits.
+
+PEACE
+
+INTRODUCTION
+
+The 'Peace' was brought out four years after 'The Acharnia
+
+---------------------------------------------------------------------------
+WARNING 9/30
+Document: apollonius_argonautica
+Title: The Argonautica
+Code: footnote_marker
+Message: Possible editorial contamination
+
+Line: 381
+Position: 20482
+Context:
+crifice to him I should begin my venture for King Pelias."
+
+[Footnote 1: i.e. God of embarcation.]
+
+He spake, and was the first t
+
+Line: 410
+Position: 22314
+Context:
+ey placed the mast and the well-made
+sails and the stores.
+
+[Footnote 1: Or, reading [Greek: ektothen], "they strongly girded the
+
+Line: 430
+Position: 23419
+Context:
+nd Jason prayed, calling on Apollo the god of
+his fathers:
+
+[Footnote 1: i.e. God of the shore.]
+
+"Hear, O King, that dwellest in
+
+---------------------------------------------------------------------------
+WARNING 10/30
+Document: plutarch_lives_vol1
+Title: Plutarch's Lives, Volume 1 (of 4)
+Code: footnote_marker
+Message: Possible editorial contamination
+
+Line: 7
+Position: 84
+Context:
+ I
+
+AUBREY STEWART.
+
+PREFACE TO THE CIVIL WARS OF ROME.[A]
+
+[Footnote A: It has been thought desirable to give here Mr. Long's
+pr
+
+Line: 288
+Position: 18502
+Context:
+ than to read it in Philosophers' writings."
+
+GEORGE LONG.
+
+[Footnote A: Cotton's Translation.]
+
+CONTENTS.
+
+LIFE OF PLUTARCH     
+
+Line: 446
+Position: 26773
+Context:
+ that
+were his followers to learne philosophie of him."[A]
+
+[Footnote A: North's 'Plutarch,' 1631, p. 1194.]
+
+A list of all Pluta
+
+---------------------------------------------------------------------------
+WARNING 11/30
+Document: herodotus_histories_vol2
+Title: The History of Herodotus
+Code: footnote_marker
+Message: Possible editorial contamination
+
+Line: 8744
+Position: 523639
+Context:
+ed. Stein suggests {Thasion tas epeirotidas polis}, cp.
+ch. [Footnote 118; and if that be the true reading {ion} is probably a
+re
+
+---------------------------------------------------------------------------
+WARNING 12/30
+Document: aristophanes_comedies_vol1
+Title: The Eleven Comedies, Volume 1
+Code: footnote_marker
+Message: Possible editorial contamination
+
+Line: 6666
+Position: 267956
+Context:
+red drachmae.
+
+[384] For _cottabos_ see note above, p. 177. [Footnote 287. Transcriber.]
+
+[385] _Syrmaea_, a kind of purgative sy
+
+---------------------------------------------------------------------------
+WARNING 13/30
+Document: plutarch_lives_vol2
+Title: Plutarch's Lives, Volume 2 (of 4)
+Code: footnote_marker
+Message: Possible editorial contamination
+
+Line: 1157
+Position: 71754
+Context:
+ræ, a
+recompense which his villanies deserved.
+
+FOOTNOTES:
+
+[Footnote 1: Kallikratidas, the Lacedæmonian admiral, was defeated an
+
+Line: 1160
+Position: 71887
+Context:
+ain by the Athenians at the battle of Arginusæ, B.C. 406.]
+
+[Footnote 2: No one seems able to identify this battle. See Grote's
+H
+
+Line: 1163
+Position: 72014
+Context:
+
+History, Part II., ch. lxxvii., note, s.v. Epameinondas.]
+
+[Footnote 3: See Life of Titus Flamininus, p. 175, note.]
+
+[Footnote 
+
+---------------------------------------------------------------------------
+WARNING 14/30
+Document: homer_odyssey
+Title: The Odyssey
+Code: suspicious_character
+Message: Opening curly brace
+Character: '{'
+Occurrences: 81
+
+Line: 692
+Position: 33558
+Context:
+s he touched the lyre he lifted up his
+voice in sweet songs.{*}
+
+{* Or, according to the ordinary interpretation of [Gree
+
+Line: 694
+Position: 33563
+Context:
+touched the lyre he lifted up his
+voice in sweet songs.{*}
+
+{* Or, according to the ordinary interpretation of [Greek]:
+S
+
+Line: 727
+Position: 35343
+Context:
+ wine-dark sea,
+unto men of strange speech, even to Temesa, {*} in quest of
+copper, and my cargo is shining iron. And the
+
+---------------------------------------------------------------------------
+WARNING 15/30
+Document: homer_odyssey
+Title: The Odyssey
+Code: suspicious_character
+Message: Closing curly brace
+Character: '}'
+Occurrences: 81
+
+Line: 692
+Position: 33560
+Context:
+he touched the lyre he lifted up his
+voice in sweet songs.{*}
+
+{* Or, according to the ordinary interpretation of [Greek]
+
+Line: 695
+Position: 33680
+Context:
+]:
+So he touched the chords in prelude to his sweet singing.}
+
+But Telemachus spake unto grey-eyed Athene, holding his
+he
+
+Line: 727
+Position: 35345
+Context:
+ine-dark sea,
+unto men of strange speech, even to Temesa, {*} in quest of
+copper, and my cargo is shining iron. And there
+
+---------------------------------------------------------------------------
+WARNING 16/30
+Document: plato_symposium
+Title: Symposium
+Code: suspicious_character
+Message: Possible scanning artifact
+Character: '¬'
+Occurrences: 87
+
+Line: 5
+Position: 179
+Context:
+s on my
+way up to town from my home in Phaleron—one of my ac¬
+quaintances spotted me a long way off from behind and calle
+
+Line: 13
+Position: 671
+Context:
+question you about the erotic speeches. What were they? Some¬
+one else who had heard about the party from Phoenix the son
+
+Line: 20
+Position: 1122
+Context:
+oes seem as if there were nothing certain in what your infor¬
+mant told you, if you believe that this party which you are
+
+---------------------------------------------------------------------------
+WARNING 17/30
+Document: plato_symposium
+Title: Symposium
+Code: suspicious_character
+Message: Vertical bar
+Character: '|'
+Occurrences: 1
+
+Line: 136
+Position: 6521
+Context:
+kalos), which is distinct from good ( agathos ), also means
+| fair, fine, and noble; and everything outstanding in body, 
+
+---------------------------------------------------------------------------
+WARNING 18/30
+Document: plato_symposium
+Title: Symposium
+Code: suspicious_character
+Message: Caret
+Character: '^'
+Occurrences: 2
+
+Line: 496
+Position: 24146
+Context:
+bly and correctly, it proves to be noble, and if incorrectly^
+base. So, too, in the case of loving and Eros, for Eros as 
+
+Line: 2558
+Position: 125042
+Context:
+d you really have in mind to exchange “gold
+for bronze.’’ 2 ^ But, blessed one, do consider better: without your
+being aw
+
+---------------------------------------------------------------------------
+WARNING 19/30
+Document: hesiod_homerica_collection
+Title: Hesiod, the Homeric Hymns, and Homerica
+Code: suspicious_character
+Message: Opening curly brace
+Character: '{'
+Occurrences: 2
+
+Line: 145
+Position: 7889
+Context:
+to the pitiful attempts in the _Etymologicum Magnu_
+(_s.v._ {H}ESIODUS), to show how prejudiced and lacking even in
+plaus
+
+Line: 2056
+Position: 108664
+Context:
+cus (Oath)
+whom Eris (Strife) bare to trouble the forsworn. {[0-9]} (ll. 805-809)
+Look about you very carefully and throw
+
+---------------------------------------------------------------------------
+WARNING 20/30
+Document: hesiod_homerica_collection
+Title: Hesiod, the Homeric Hymns, and Homerica
+Code: suspicious_character
+Message: Closing curly brace
+Character: '}'
+Occurrences: 2
+
+Line: 145
+Position: 7891
+Context:
+ the pitiful attempts in the _Etymologicum Magnu_
+(_s.v._ {H}ESIODUS), to show how prejudiced and lacking even in
+plausib
+
+Line: 2056
+Position: 108670
+Context:
+ath)
+whom Eris (Strife) bare to trouble the forsworn. {[0-9]} (ll. 805-809)
+Look about you very carefully and throw out D
+
+---------------------------------------------------------------------------
+WARNING 21/30
+Document: herodotus_histories_vol1
+Title: The History of Herodotus
+Code: suspicious_character
+Message: Opening curly brace
+Character: '{'
+Occurrences: 679
+
+Line: 11
+Position: 110
+Context:
+ into English by G. C. Macaulay
+
+IN TWO VOLUMES
+
+VOLUME I.
+
+{e Herodotou diathesis en apasin epieikes, kai tois men agath
+
+Line: 14
+Position: 229
+Context:
+thois
+sunedomene, tois de kakois sunalgousa}.—Dion. Halic.
+
+{monos 'Erodotos 'Omerikhotatos egeneto}.—Longinus.
+
+THE HIST
+
+Line: 3790
+Position: 241476
+Context:
+swiftest
+of all mortal things.
+
+—————
+
+NOTES TO BOOK I
+
+1 [ {'Erodotou 'Alikarnesseos istories apodexis ede, os k.t.l.} T
+
+---------------------------------------------------------------------------
+WARNING 22/30
+Document: herodotus_histories_vol1
+Title: The History of Herodotus
+Code: suspicious_character
+Message: Closing curly brace
+Character: '}'
+Occurrences: 679
+
+Line: 12
+Position: 212
+Context:
+ kai tois men agathois
+sunedomene, tois de kakois sunalgousa}.—Dion. Halic.
+
+{monos 'Erodotos 'Omerikhotatos egeneto}.—Lo
+
+Line: 14
+Position: 268
+Context:
+ousa}.—Dion. Halic.
+
+{monos 'Erodotos 'Omerikhotatos egeneto}.—Longinus.
+
+THE HISTORY OF HERODOTUS
+
+BOOK I. THE FIRST BOO
+
+Line: 3790
+Position: 241534
+Context:
+[ {'Erodotou 'Alikarnesseos istories apodexis ede, os k.t.l.} The
+meaning of the word {istorie} passes gradually from "re
+
+---------------------------------------------------------------------------
+WARNING 23/30
+Document: aristotle_nicomachean_ethics
+Title: The Nicomachean ethics of Aristotle
+Code: suspicious_character
+Message: Vertical bar
+Character: '|'
+Occurrences: 5
+
+Line: 9563
+Position: 522337
+Context:
+he list ran thus—
+
+  [Greek:
+  to peras     to apeiron      |    to euthu
+  to perisson  to artion       |    to phos
+  t
+
+Line: 9564
+Position: 522382
+Context:
+o apeiron      |    to euthu
+  to perisson  to artion       |    to phos
+  to en        to plethos      |    to tetragono
+
+Line: 9565
+Position: 522426
+Context:
+to artion       |    to phos
+  to en        to plethos      |    to tetragonon
+  to dexion    to aristeron    |    to aer
+
+---------------------------------------------------------------------------
+WARNING 24/30
+Document: aristotle_nicomachean_ethics
+Title: The Nicomachean ethics of Aristotle
+Code: suspicious_character
+Message: Opening curly brace
+Character: '{'
+Occurrences: 3
+
+Line: 10619
+Position: 574036
+Context:
+e term [Greek: hygieinon] in the Topics,
+I. xiii. 10,
+
+     { [Greek: to men hygieias poiætikon], [Greek: hygieinon leget
+
+Line: 10620
+Position: 574106
+Context:
+to men hygieias poiætikon], [Greek: hygieinon legetai]
+     { [Greek: to de phylaktikon],
+     { [Greek: to de sæmantikon
+
+Line: 10621
+Position: 574141
+Context:
+ hygieinon legetai]
+     { [Greek: to de phylaktikon],
+     { [Greek: to de sæmantikon].
+
+Of course the same will apply t
+
+---------------------------------------------------------------------------
+WARNING 25/30
+Document: aristotle_poetics
+Title: The Poetics of Aristotle
+Code: suspicious_character
+Message: Opening curly brace
+Character: '{'
+Occurrences: 78
+
+Line: 104
+Position: 5689
+Context:
+nguage. The outlying villages, they say, are by
+them called {kappa omega mu alpha iota}, by the Athenians {delta eta
+mu i
+
+Line: 104
+Position: 5735
+Context:
+y
+them called {kappa omega mu alpha iota}, by the Athenians {delta eta
+mu iota}: and they assume that Comedians were so n
+
+Line: 105
+Position: 5810
+Context:
+ota}: and they assume that Comedians were so named not from {kappa
+omega mu 'alpha zeta epsilon iota nu}, 'to revel,' but
+
+---------------------------------------------------------------------------
+WARNING 26/30
+Document: aristotle_poetics
+Title: The Poetics of Aristotle
+Code: suspicious_character
+Message: Closing curly brace
+Character: '}'
+Occurrences: 77
+
+Line: 104
+Position: 5715
+Context:
+ges, they say, are by
+them called {kappa omega mu alpha iota}, by the Athenians {delta eta
+mu iota}: and they assume that
+
+Line: 105
+Position: 5753
+Context:
+pa omega mu alpha iota}, by the Athenians {delta eta
+mu iota}: and they assume that Comedians were so named not from {kap
+
+Line: 106
+Position: 5853
+Context:
+o named not from {kappa
+omega mu 'alpha zeta epsilon iota nu}, 'to revel,' but because they
+wandered from village to vill
+
+---------------------------------------------------------------------------
+WARNING 27/30
+Document: herodotus_histories_vol2
+Title: The History of Herodotus
+Code: suspicious_character
+Message: Opening curly brace
+Character: '{'
+Occurrences: 568
+
+Line: 11
+Position: 113
+Context:
+to English by G. C. Macaulay
+
+IN TWO VOLUMES
+
+VOL. II
+
+     {e Herodotou diathesis en apasin epieikes, kai tois men
+     
+
+Line: 2048
+Position: 128432
+Context:
+ go out from
+it under a truce.
+
+*****
+
+NOTES TO BOOK V
+
+1 [ {ie paion} (or {paian}), as the burden of a song of triumph.]
+
+Line: 2048
+Position: 128447
+Context:
+ under a truce.
+
+*****
+
+NOTES TO BOOK V
+
+1 [ {ie paion} (or {paian}), as the burden of a song of triumph.]
+
+2 [ {eggeneta
+
+---------------------------------------------------------------------------
+WARNING 28/30
+Document: herodotus_histories_vol2
+Title: The History of Herodotus
+Code: suspicious_character
+Message: Closing curly brace
+Character: '}'
+Occurrences: 568
+
+Line: 12
+Position: 220
+Context:
+tois men
+     agathois sunedomene, tois de kakois sunalgousa}.—Dion.
+     Halic.
+
+THE HISTORY OF HERODOTUS
+
+BOOK V. THE F
+
+Line: 2048
+Position: 128441
+Context:
+rom
+it under a truce.
+
+*****
+
+NOTES TO BOOK V
+
+1 [ {ie paion} (or {paian}), as the burden of a song of triumph.]
+
+2 [ {eg
+
+Line: 2048
+Position: 128453
+Context:
+ a truce.
+
+*****
+
+NOTES TO BOOK V
+
+1 [ {ie paion} (or {paian}), as the burden of a song of triumph.]
+
+2 [ {eggenetai}: ma
+
+---------------------------------------------------------------------------
+WARNING 29/30
+Document: xenophon_anabasis
+Title: Anabasis
+Code: suspicious_character
+Message: Opening curly brace
+Character: '{'
+Occurrences: 35
+
+Line: 216
+Position: 11889
+Context:
+n.
+
+ (7) The Lycaea, an Arcadian festival in honour of Zeus {Arcaios}, akin
+    to the Roman Lupercalia, which was origin
+
+Line: 3101
+Position: 189216
+Context:
+the worst of it in the skirmishing.
+
+ (5) The best MSS read {Skuthai}, Scythians; if this is correct, it is
+    only the 
+
+Line: 3145
+Position: 191989
+Context:
+d fell in (7).
+
+ (7) In the passage above I have translated {lokhoi} companies, and, as
+    usual, {lokhagoi} captains. T
+
+---------------------------------------------------------------------------
+WARNING 30/30
+Document: xenophon_anabasis
+Title: Anabasis
+Code: suspicious_character
+Message: Closing curly brace
+Character: '}'
+Occurrences: 35
+
+Line: 216
+Position: 11897
+Context:
+ The Lycaea, an Arcadian festival in honour of Zeus {Arcaios}, akin
+    to the Roman Lupercalia, which was originally a s
+
+Line: 3101
+Position: 189224
+Context:
+t of it in the skirmishing.
+
+ (5) The best MSS read {Skuthai}, Scythians; if this is correct, it is
+    only the technica
+
+Line: 3145
+Position: 191996
+Context:
+in (7).
+
+ (7) In the passage above I have translated {lokhoi} companies, and, as
+    usual, {lokhagoi} captains. The half
+
+===========================================================================
+WARNING SUMMARY
+===========================================================================
+suspicious_character                17
+footnote_marker                     5
+introduction_heading                4
+production_credit                   3
+previous_contamination              1

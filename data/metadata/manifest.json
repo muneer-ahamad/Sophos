@@ -1,0 +1,86 @@
+{
+    "dataset_name": "Sophos Corpus",
+    "version": "0.1.0",
+    "successful_books": 5,
+    "failed_books": [
+        {
+            "id": 1727,
+            "title": "The Odyssey",
+            "author": "Homer",
+            "category": "mythology",
+            "error": "503 Server Error: Service Unavailable for url: https://www.gutenberg.org/cache/epub/1727/pg1727.txt"
+        }
+    ],
+    "books": [
+        {
+            "id": 2199,
+            "title": "The Iliad",
+            "author": "Homer",
+            "category": "mythology",
+            "source": "Project Gutenberg",
+            "source_url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+            "catalog_url": "https://www.gutenberg.org/ebooks/2199",
+            "filename": "gutenberg_2199.txt",
+            "status": "already_exists",
+            "file_size_bytes": 835754,
+            "sha256": "4b7ccf54c14fd75ba65a985dd420fa24351b500af631fe2865d3bac5f19cfadc",
+            "recorded_at": "2026-12-04T09:33:44.514017+00:00"
+        },
+        {
+            "id": 1497,
+            "title": "The Republic",
+            "author": "Plato",
+            "category": "philosophy",
+            "source": "Project Gutenberg",
+            "source_url": "https://www.gutenberg.org/cache/epub/1497/pg1497.txt",
+            "catalog_url": "https://www.gutenberg.org/ebooks/1497",
+            "filename": "gutenberg_1497.txt",
+            "status": "already_exists",
+            "file_size_bytes": 1238987,
+            "sha256": "702c627eb93fb419b20108b2d534d9383f79f2349d65d0eaf4e2e39573eafb50",
+            "recorded_at": "2026-12-04T09:33:49.601415+00:00"
+        },
+        {
+            "id": 1656,
+            "title": "Apology",
+            "author": "Plato",
+            "category": "philosophy",
+            "source": "Project Gutenberg",
+            "source_url": "https://www.gutenberg.org/cache/epub/1656/pg1656.txt",
+            "catalog_url": "https://www.gutenberg.org/ebooks/1656",
+            "filename": "gutenberg_1656.txt",
+            "status": "already_exists",
+            "file_size_bytes": 99815,
+            "sha256": "f981bb5b3cdcbf26bb199dfdd0aa1192f6fc85d0ef52305fc0198472babed8ca",
+            "recorded_at": "2026-12-04T09:33:51.604529+00:00"
+        },
+        {
+            "id": 31,
+            "title": "Symposium",
+            "author": "Plato",
+            "category": "philosophy",
+            "source": "Project Gutenberg",
+            "source_url": "https://www.gutenberg.org/cache/epub/31/pg31.txt",
+            "catalog_url": "https://www.gutenberg.org/ebooks/31",
+            "filename": "gutenberg_31.txt",
+            "status": "already_exists",
+            "file_size_bytes": 145787,
+            "sha256": "ebe216e02d1ca6ae3a96f3b81d80326e35312dfad84dca714157474084b8beec",
+            "recorded_at": "2026-12-04T09:33:53.609298+00:00"
+        },
+        {
+            "id": 21,
+            "title": "Aesop's Fables",
+            "author": "Aesop",
+            "category": "fables",
+            "source": "Project Gutenberg",
+            "source_url": "https://www.gutenberg.org/cache/epub/21/pg21.txt",
+            "catalog_url": "https://www.gutenberg.org/ebooks/21",
+            "filename": "gutenberg_21.txt",
+            "status": "already_exists",
+            "file_size_bytes": 77338,
+            "sha256": "9ab44eb7d00ff46f1b9ca9ed2d56195d9e2baaa29e51a17a08c194a84e4efbd2",
+            "recorded_at": "2026-12-04T09:33:55.611420+00:00"
+        }
+    ]
+}

@@ -1,0 +1,667 @@
+{
+    "dataset_version": "0.2.0",
+    "validation_version": "1.0.0",
+    "corpus_sha256": "42682aa5e10c690c522378efb66c465c4397be8e5ca0d9df2116ccca522ebfdc",
+    "documents": 30,
+    "passed_documents": 18,
+    "warning_documents": 12,
+    "failed_documents": 0,
+    "total_errors": 0,
+    "total_warnings": 22,
+    "issue_distribution": {
+        "suspicious_character": 14,
+        "introduction_heading": 3,
+        "footnote_marker": 5
+    },
+    "processing_seconds": 5.637652299948968,
+    "document_results": [
+        {
+            "id": "homer_iliad",
+            "title": "The Iliad",
+            "issues": []
+        },
+        {
+            "id": "homer_odyssey",
+            "title": "The Odyssey",
+            "issues": [
+                {
+                    "severity": "warning",
+                    "code": "suspicious_character",
+                    "message": "Opening curly brace",
+                    "character": "{",
+                    "unicode": "U+007B",
+                    "count": 81,
+                    "examples": [
+                        {
+                            "position": 9649,
+                            "line": 191,
+                            "context": "s he touched the lyre he lifted up his\nvoice in sweet songs.{*}\n\n{* Or, according to the ordinary interpretation of [Gree"
+                        },
+                        {
+                            "position": 9654,
+                            "line": 193,
+                            "context": "touched the lyre he lifted up his\nvoice in sweet songs.{*}\n\n{* Or, according to the ordinary interpretation of [Greek]:\nS"
+                        },
+                        {
+                            "position": 11434,
+                            "line": 226,
+                            "context": " wine-dark sea,\nunto men of strange speech, even to Temesa, {*} in quest of\ncopper, and my cargo is shining iron. And the"
+                        }
+                    ]
+                },
+                {
+                    "severity": "warning",
+                    "code": "suspicious_character",
+                    "message": "Closing curly brace",
+                    "character": "}",
+                    "unicode": "U+007D",
+                    "count": 81,
+                    "examples": [
+                        {
+                            "position": 9651,
+                            "line": 191,
+                            "context": "he touched the lyre he lifted up his\nvoice in sweet songs.{*}\n\n{* Or, according to the ordinary interpretation of [Greek]"
+                        },
+                        {
+                            "position": 9771,
+                            "line": 194,
+                            "context": "]:\nSo he touched the chords in prelude to his sweet singing.}\n\nBut Telemachus spake unto grey-eyed Athene, holding his\nhe"
+                        },
+                        {
+                            "position": 11436,
+                            "line": 226,
+                            "context": "ine-dark sea,\nunto men of strange speech, even to Temesa, {*} in quest of\ncopper, and my cargo is shining iron. And there"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "plato_republic",
+            "title": "The Republic",
+            "issues": []
+        },
+        {
+            "id": "plato_apology",
+            "title": "Apology",
+            "issues": []
+        },
+        {
+            "id": "plato_symposium",
+            "title": "Symposium",
+            "issues": []
+        },
+        {
+            "id": "aesop_fables",
+            "title": "Aesop's Fables",
+            "issues": []
+        },
+        {
+            "id": "hesiod_homerica_collection",
+            "title": "Hesiod, the Homeric Hymns, and Homerica",
+            "issues": [
+                {
+                    "severity": "warning",
+                    "code": "introduction_heading",
+                    "message": "Possible editorial contamination",
+                    "examples": [
+                        {
+                            "position": 62,
+                            "line": 5,
+                            "context": "siod, The Homeric Hymns, and Homerica\n\nby Homer and Hesiod\n\nINTRODUCTION\n\nGeneral\n\nThe early Greek epic—that is, poetry as a natural"
+                        }
+                    ]
+                },
+                {
+                    "severity": "warning",
+                    "code": "suspicious_character",
+                    "message": "Opening curly brace",
+                    "character": "{",
+                    "unicode": "U+007B",
+                    "count": 2,
+                    "examples": [
+                        {
+                            "position": 7889,
+                            "line": 145,
+                            "context": "to the pitiful attempts in the _Etymologicum Magnu_\n(_s.v._ {H}ESIODUS), to show how prejudiced and lacking even in\nplaus"
+                        },
+                        {
+                            "position": 108664,
+                            "line": 2056,
+                            "context": "cus (Oath)\nwhom Eris (Strife) bare to trouble the forsworn. {[0-9]} (ll. 805-809)\nLook about you very carefully and throw"
+                        }
+                    ]
+                },
+                {
+                    "severity": "warning",
+                    "code": "suspicious_character",
+                    "message": "Closing curly brace",
+                    "character": "}",
+                    "unicode": "U+007D",
+                    "count": 2,
+                    "examples": [
+                        {
+                            "position": 7891,
+                            "line": 145,
+                            "context": " the pitiful attempts in the _Etymologicum Magnu_\n(_s.v._ {H}ESIODUS), to show how prejudiced and lacking even in\nplausib"
+                        },
+                        {
+                            "position": 108670,
+                            "line": 2056,
+                            "context": "ath)\nwhom Eris (Strife) bare to trouble the forsworn. {[0-9]} (ll. 805-809)\nLook about you very carefully and throw out D"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "apollonius_argonautica",
+            "title": "The Argonautica",
+            "issues": [
+                {
+                    "severity": "warning",
+                    "code": "footnote_marker",
+                    "message": "Possible editorial contamination",
+                    "examples": [
+                        {
+                            "position": 20482,
+                            "line": 381,
+                            "context": "crifice to him I should begin my venture for King Pelias.\"\n\n[Footnote 1: i.e. God of embarcation.]\n\nHe spake, and was the first t"
+                        },
+                        {
+                            "position": 22314,
+                            "line": 410,
+                            "context": "ey placed the mast and the well-made\nsails and the stores.\n\n[Footnote 1: Or, reading [Greek: ektothen], \"they strongly girded the"
+                        },
+                        {
+                            "position": 23419,
+                            "line": 430,
+                            "context": "nd Jason prayed, calling on Apollo the god of\nhis fathers:\n\n[Footnote 1: i.e. God of the shore.]\n\n\"Hear, O King, that dwellest in"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "plato_phaedo",
+            "title": "Phaedo",
+            "issues": []
+        },
+        {
+            "id": "plato_phaedrus",
+            "title": "Phaedrus",
+            "issues": []
+        },
+        {
+            "id": "plato_crito",
+            "title": "Crito",
+            "issues": []
+        },
+        {
+            "id": "herodotus_histories_vol1",
+            "title": "The History of Herodotus",
+            "issues": [
+                {
+                    "severity": "warning",
+                    "code": "suspicious_character",
+                    "message": "Opening curly brace",
+                    "character": "{",
+                    "unicode": "U+007B",
+                    "count": 679,
+                    "examples": [
+                        {
+                            "position": 110,
+                            "line": 11,
+                            "context": " into English by G. C. Macaulay\n\nIN TWO VOLUMES\n\nVOLUME I.\n\n{e Herodotou diathesis en apasin epieikes, kai tois men agath"
+                        },
+                        {
+                            "position": 229,
+                            "line": 14,
+                            "context": "thois\nsunedomene, tois de kakois sunalgousa}.—Dion. Halic.\n\n{monos 'Erodotos 'Omerikhotatos egeneto}.—Longinus.\n\nTHE HIST"
+                        },
+                        {
+                            "position": 241476,
+                            "line": 3790,
+                            "context": "swiftest\nof all mortal things.\n\n—————\n\nNOTES TO BOOK I\n\n1 [ {'Erodotou 'Alikarnesseos istories apodexis ede, os k.t.l.} T"
+                        }
+                    ]
+                },
+                {
+                    "severity": "warning",
+                    "code": "suspicious_character",
+                    "message": "Closing curly brace",
+                    "character": "}",
+                    "unicode": "U+007D",
+                    "count": 679,
+                    "examples": [
+                        {
+                            "position": 212,
+                            "line": 12,
+                            "context": " kai tois men agathois\nsunedomene, tois de kakois sunalgousa}.—Dion. Halic.\n\n{monos 'Erodotos 'Omerikhotatos egeneto}.—Lo"
+                        },
+                        {
+                            "position": 268,
+                            "line": 14,
+                            "context": "ousa}.—Dion. Halic.\n\n{monos 'Erodotos 'Omerikhotatos egeneto}.—Longinus.\n\nTHE HISTORY OF HERODOTUS\n\nBOOK I. THE FIRST BOO"
+                        },
+                        {
+                            "position": 241534,
+                            "line": 3790,
+                            "context": "[ {'Erodotou 'Alikarnesseos istories apodexis ede, os k.t.l.} The\nmeaning of the word {istorie} passes gradually from \"re"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "thucydides_peloponnesian_war",
+            "title": "The History of the Peloponnesian War",
+            "issues": []
+        },
+        {
+            "id": "sophocles_oedipus_trilogy",
+            "title": "Plays of Sophocles",
+            "issues": []
+        },
+        {
+            "id": "plutarch_lives_vol1",
+            "title": "Plutarch's Lives, Volume 1 (of 4)",
+            "issues": [
+                {
+                    "severity": "warning",
+                    "code": "footnote_marker",
+                    "message": "Possible editorial contamination",
+                    "examples": [
+                        {
+                            "position": 84,
+                            "line": 7,
+                            "context": " I\n\nAUBREY STEWART.\n\nPREFACE TO THE CIVIL WARS OF ROME.[A]\n\n[Footnote A: It has been thought desirable to give here Mr. Long's\npr"
+                        },
+                        {
+                            "position": 18502,
+                            "line": 288,
+                            "context": " than to read it in Philosophers' writings.\"\n\nGEORGE LONG.\n\n[Footnote A: Cotton's Translation.]\n\nCONTENTS.\n\nLIFE OF PLUTARCH     "
+                        },
+                        {
+                            "position": 26773,
+                            "line": 446,
+                            "context": " that\nwere his followers to learne philosophie of him.\"[A]\n\n[Footnote A: North's 'Plutarch,' 1631, p. 1194.]\n\nA list of all Pluta"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "plutarch_selected_essays_vol1",
+            "title": "Selected Essays of Plutarch, Vol. I.",
+            "issues": []
+        },
+        {
+            "id": "aristotle_nicomachean_ethics",
+            "title": "The Nicomachean ethics of Aristotle",
+            "issues": [
+                {
+                    "severity": "warning",
+                    "code": "suspicious_character",
+                    "message": "Vertical bar",
+                    "character": "|",
+                    "unicode": "U+007C",
+                    "count": 5,
+                    "examples": [
+                        {
+                            "position": 522337,
+                            "line": 9563,
+                            "context": "he list ran thus—\n\n  [Greek:\n  to peras     to apeiron      |    to euthu\n  to perisson  to artion       |    to phos\n  t"
+                        },
+                        {
+                            "position": 522382,
+                            "line": 9564,
+                            "context": "o apeiron      |    to euthu\n  to perisson  to artion       |    to phos\n  to en        to plethos      |    to tetragono"
+                        },
+                        {
+                            "position": 522426,
+                            "line": 9565,
+                            "context": "to artion       |    to phos\n  to en        to plethos      |    to tetragonon\n  to dexion    to aristeron    |    to aer"
+                        }
+                    ]
+                },
+                {
+                    "severity": "warning",
+                    "code": "suspicious_character",
+                    "message": "Opening curly brace",
+                    "character": "{",
+                    "unicode": "U+007B",
+                    "count": 3,
+                    "examples": [
+                        {
+                            "position": 574036,
+                            "line": 10619,
+                            "context": "e term [Greek: hygieinon] in the Topics,\nI. xiii. 10,\n\n     { [Greek: to men hygieias poiætikon], [Greek: hygieinon leget"
+                        },
+                        {
+                            "position": 574106,
+                            "line": 10620,
+                            "context": "to men hygieias poiætikon], [Greek: hygieinon legetai]\n     { [Greek: to de phylaktikon],\n     { [Greek: to de sæmantikon"
+                        },
+                        {
+                            "position": 574141,
+                            "line": 10621,
+                            "context": " hygieinon legetai]\n     { [Greek: to de phylaktikon],\n     { [Greek: to de sæmantikon].\n\nOf course the same will apply t"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "aristotle_politics",
+            "title": "Politics: A Treatise on Government",
+            "issues": []
+        },
+        {
+            "id": "aristotle_poetics",
+            "title": "The Poetics of Aristotle",
+            "issues": [
+                {
+                    "severity": "warning",
+                    "code": "suspicious_character",
+                    "message": "Opening curly brace",
+                    "character": "{",
+                    "unicode": "U+007B",
+                    "count": 78,
+                    "examples": [
+                        {
+                            "position": 5689,
+                            "line": 104,
+                            "context": "nguage. The outlying villages, they say, are by\nthem called {kappa omega mu alpha iota}, by the Athenians {delta eta\nmu i"
+                        },
+                        {
+                            "position": 5735,
+                            "line": 104,
+                            "context": "y\nthem called {kappa omega mu alpha iota}, by the Athenians {delta eta\nmu iota}: and they assume that Comedians were so n"
+                        },
+                        {
+                            "position": 5810,
+                            "line": 105,
+                            "context": "ota}: and they assume that Comedians were so named not from {kappa\nomega mu 'alpha zeta epsilon iota nu}, 'to revel,' but"
+                        }
+                    ]
+                },
+                {
+                    "severity": "warning",
+                    "code": "suspicious_character",
+                    "message": "Closing curly brace",
+                    "character": "}",
+                    "unicode": "U+007D",
+                    "count": 77,
+                    "examples": [
+                        {
+                            "position": 5715,
+                            "line": 104,
+                            "context": "ges, they say, are by\nthem called {kappa omega mu alpha iota}, by the Athenians {delta eta\nmu iota}: and they assume that"
+                        },
+                        {
+                            "position": 5753,
+                            "line": 105,
+                            "context": "pa omega mu alpha iota}, by the Athenians {delta eta\nmu iota}: and they assume that Comedians were so named not from {kap"
+                        },
+                        {
+                            "position": 5853,
+                            "line": 106,
+                            "context": "o named not from {kappa\nomega mu 'alpha zeta epsilon iota nu}, 'to revel,' but because they\nwandered from village to vill"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "euripides_medea",
+            "title": "Medea of Euripides",
+            "issues": []
+        },
+        {
+            "id": "euripides_bacchae",
+            "title": "The Bacchae of Euripides",
+            "issues": []
+        },
+        {
+            "id": "aristophanes_comedies_vol2",
+            "title": "The Eleven Comedies, Volume 2",
+            "issues": [
+                {
+                    "severity": "warning",
+                    "code": "introduction_heading",
+                    "message": "Possible editorial contamination",
+                    "examples": [
+                        {
+                            "position": 101722,
+                            "line": 2437,
+                            "context": "oi]) it means 'three rulers,' 'three kinglets.'\n\nTHE BIRDS\n\nINTRODUCTION\n\nThe Birds' differs markedly from all the other Comedies of"
+                        },
+                        {
+                            "position": 225720,
+                            "line": 5590,
+                            "context": "381] Where Pisthetaerus is henceforth to reign.\n\nTHE FROGS\n\nINTRODUCTION\n\nLike 'The Birds' this play rather avoids politics than oth"
+                        },
+                        {
+                            "position": 334699,
+                            "line": 8441,
+                            "context": "Athenian.\n\nTHE THESMOPHORIAZUSAE\n\nor\n\nThe Women's Festival\n\nINTRODUCTION\n\nLike the 'Lysistrata,' the 'Thesmophoriazusae, or Women's "
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "herodotus_histories_vol2",
+            "title": "The History of Herodotus",
+            "issues": [
+                {
+                    "severity": "warning",
+                    "code": "footnote_marker",
+                    "message": "Possible editorial contamination",
+                    "examples": [
+                        {
+                            "position": 523639,
+                            "line": 8744,
+                            "context": "ed. Stein suggests {Thasion tas epeirotidas polis}, cp.\nch. [Footnote 118; and if that be the true reading {ion} is probably a\nre"
+                        }
+                    ]
+                },
+                {
+                    "severity": "warning",
+                    "code": "suspicious_character",
+                    "message": "Opening curly brace",
+                    "character": "{",
+                    "unicode": "U+007B",
+                    "count": 568,
+                    "examples": [
+                        {
+                            "position": 113,
+                            "line": 11,
+                            "context": "to English by G. C. Macaulay\n\nIN TWO VOLUMES\n\nVOL. II\n\n     {e Herodotou diathesis en apasin epieikes, kai tois men\n     "
+                        },
+                        {
+                            "position": 128432,
+                            "line": 2048,
+                            "context": " go out from\nit under a truce.\n\n*****\n\nNOTES TO BOOK V\n\n1 [ {ie paion} (or {paian}), as the burden of a song of triumph.]"
+                        },
+                        {
+                            "position": 128447,
+                            "line": 2048,
+                            "context": " under a truce.\n\n*****\n\nNOTES TO BOOK V\n\n1 [ {ie paion} (or {paian}), as the burden of a song of triumph.]\n\n2 [ {eggeneta"
+                        }
+                    ]
+                },
+                {
+                    "severity": "warning",
+                    "code": "suspicious_character",
+                    "message": "Closing curly brace",
+                    "character": "}",
+                    "unicode": "U+007D",
+                    "count": 568,
+                    "examples": [
+                        {
+                            "position": 220,
+                            "line": 12,
+                            "context": "tois men\n     agathois sunedomene, tois de kakois sunalgousa}.—Dion.\n     Halic.\n\nTHE HISTORY OF HERODOTUS\n\nBOOK V. THE F"
+                        },
+                        {
+                            "position": 128441,
+                            "line": 2048,
+                            "context": "rom\nit under a truce.\n\n*****\n\nNOTES TO BOOK V\n\n1 [ {ie paion} (or {paian}), as the burden of a song of triumph.]\n\n2 [ {eg"
+                        },
+                        {
+                            "position": 128453,
+                            "line": 2048,
+                            "context": " a truce.\n\n*****\n\nNOTES TO BOOK V\n\n1 [ {ie paion} (or {paian}), as the burden of a song of triumph.]\n\n2 [ {eggenetai}: ma"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "xenophon_anabasis",
+            "title": "Anabasis",
+            "issues": [
+                {
+                    "severity": "warning",
+                    "code": "suspicious_character",
+                    "message": "Opening curly brace",
+                    "character": "{",
+                    "unicode": "U+007B",
+                    "count": 35,
+                    "examples": [
+                        {
+                            "position": 11889,
+                            "line": 216,
+                            "context": "n.\n\n (7) The Lycaea, an Arcadian festival in honour of Zeus {Arcaios}, akin\n    to the Roman Lupercalia, which was origin"
+                        },
+                        {
+                            "position": 189216,
+                            "line": 3101,
+                            "context": "the worst of it in the skirmishing.\n\n (5) The best MSS read {Skuthai}, Scythians; if this is correct, it is\n    only the "
+                        },
+                        {
+                            "position": 191989,
+                            "line": 3145,
+                            "context": "d fell in (7).\n\n (7) In the passage above I have translated {lokhoi} companies, and, as\n    usual, {lokhagoi} captains. T"
+                        }
+                    ]
+                },
+                {
+                    "severity": "warning",
+                    "code": "suspicious_character",
+                    "message": "Closing curly brace",
+                    "character": "}",
+                    "unicode": "U+007D",
+                    "count": 35,
+                    "examples": [
+                        {
+                            "position": 11897,
+                            "line": 216,
+                            "context": " The Lycaea, an Arcadian festival in honour of Zeus {Arcaios}, akin\n    to the Roman Lupercalia, which was originally a s"
+                        },
+                        {
+                            "position": 189224,
+                            "line": 3101,
+                            "context": "t of it in the skirmishing.\n\n (5) The best MSS read {Skuthai}, Scythians; if this is correct, it is\n    only the technica"
+                        },
+                        {
+                            "position": 191996,
+                            "line": 3145,
+                            "context": "in (7).\n\n (7) In the passage above I have translated {lokhoi} companies, and, as\n    usual, {lokhagoi} captains. The half"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "epictetus_enchiridion",
+            "title": "The Enchiridion",
+            "issues": []
+        },
+        {
+            "id": "marcus_aurelius_meditations",
+            "title": "Meditations",
+            "issues": []
+        },
+        {
+            "id": "aristophanes_comedies_vol1",
+            "title": "The Eleven Comedies, Volume 1",
+            "issues": [
+                {
+                    "severity": "warning",
+                    "code": "introduction_heading",
+                    "message": "Possible editorial contamination",
+                    "examples": [
+                        {
+                            "position": 96,
+                            "line": 11,
+                            "context": "THE ELEVEN COMEDIES\n\nThe First Of Two Volumes\n\nTHE KNIGHTS\n\nINTRODUCTION\n\nThis was the fourth play in order of time produced by Aris"
+                        },
+                        {
+                            "position": 98719,
+                            "line": 2411,
+                            "context": "e stage as pretty little _filles de\njoie_.\n\nTHE ACHARNIANS\n\nINTRODUCTION\n\nThis is the first of the series of three Comedies--'The Ac"
+                        },
+                        {
+                            "position": 177703,
+                            "line": 4396,
+                            "context": "always ascribing to himself most unlikely\nexploits.\n\nPEACE\n\nINTRODUCTION\n\nThe 'Peace' was brought out four years after 'The Acharnia"
+                        }
+                    ]
+                },
+                {
+                    "severity": "warning",
+                    "code": "footnote_marker",
+                    "message": "Possible editorial contamination",
+                    "examples": [
+                        {
+                            "position": 267956,
+                            "line": 6666,
+                            "context": "red drachmae.\n\n[384] For _cottabos_ see note above, p. 177. [Footnote 287. Transcriber.]\n\n[385] _Syrmaea_, a kind of purgative sy"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "aeschylus_oresteia",
+            "title": "The House of Atreus",
+            "issues": []
+        },
+        {
+            "id": "aeschylus_four_plays",
+            "title": "Four Plays of Aeschylus",
+            "issues": []
+        },
+        {
+            "id": "plutarch_lives_vol2",
+            "title": "Plutarch's Lives, Volume 2 (of 4)",
+            "issues": [
+                {
+                    "severity": "warning",
+                    "code": "footnote_marker",
+                    "message": "Possible editorial contamination",
+                    "examples": [
+                        {
+                            "position": 71754,
+                            "line": 1157,
+                            "context": "ræ, a\nrecompense which his villanies deserved.\n\nFOOTNOTES:\n\n[Footnote 1: Kallikratidas, the Lacedæmonian admiral, was defeated an"
+                        },
+                        {
+                            "position": 71887,
+                            "line": 1160,
+                            "context": "ain by the Athenians at the battle of Arginusæ, B.C. 406.]\n\n[Footnote 2: No one seems able to identify this battle. See Grote's\nH"
+                        },
+                        {
+                            "position": 72014,
+                            "line": 1163,
+                            "context": "\nHistory, Part II., ch. lxxvii., note, s.v. Epameinondas.]\n\n[Footnote 3: See Life of Titus Flamininus, p. 175, note.]\n\n[Footnote "
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

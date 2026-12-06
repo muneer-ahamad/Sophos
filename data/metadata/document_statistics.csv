@@ -1,0 +1,7 @@
+id,title,author,category,characters,words,unique_words,unique_characters,paragraphs,average_word_length,corpus_share_percent
+2199,The Iliad,Homer,mythology,809607,152681,7516,65,1162,4.115999064837905,27.11
+1727,The Odyssey,Homer,mythology,742864,140500,6781,81,1377,4.096660198575131,24.95
+1497,The Republic,Plato,philosophy,1194847,216206,10284,79,4717,4.332631956978157,38.39
+1656,Apology,Plato,philosophy,86269,16096,2235,65,114,4.141217841939663,2.86
+31,Symposium,Plato,philosophy,137536,25822,2880,84,434,4.114549402823019,4.59
+21,Aesop's Fables,Aesop,fables,61481,11855,2018,61,308,3.9266610597140454,2.11

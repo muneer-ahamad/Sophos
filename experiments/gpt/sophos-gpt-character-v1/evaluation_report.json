@@ -1,0 +1,27 @@
+{
+    "model": "Sophos-GPT",
+    "parameters": 213056,
+    "checkpoint_iteration": 5000,
+    "block_size": 128,
+    "stride": 64,
+    "splits": {
+        "train": {
+            "evaluated_tokens": 2808804,
+            "cross_entropy": 1.6870941620741593,
+            "perplexity": 5.403755431173814,
+            "bits_per_token": 2.433962381137111,
+            "accuracy": 0.49353853099041445,
+            "unknown_tokens": 0,
+            "elapsed_seconds": 88.22492379997857
+        },
+        "val": {
+            "evaluated_tokens": 137535,
+            "cross_entropy": 2.025945733167069,
+            "perplexity": 7.583279313182238,
+            "bits_per_token": 2.9228218623502857,
+            "accuracy": 0.4596648125931581,
+            "unknown_tokens": 1272,
+            "elapsed_seconds": 4.0818801000132225
+        }
+    }
+}

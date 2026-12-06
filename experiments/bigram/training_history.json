@@ -1,0 +1,85 @@
+{
+    "model_name": "Sophos-Bigram",
+    "parameters": 7569,
+    "training_seconds": 10.560830700036604,
+    "best_val_loss": 2.5324068665504456,
+    "history": [
+        {
+            "iteration": 0,
+            "train_loss": 4.9461076021194454,
+            "val_loss": 4.950461301803589,
+            "train_perplexity": 140.62652285897764,
+            "val_perplexity": 141.240103210236
+        },
+        {
+            "iteration": 500,
+            "train_loss": 2.48261109828949,
+            "val_loss": 2.5882878613471987,
+            "train_perplexity": 11.972484975178768,
+            "val_perplexity": 13.306968712426672
+        },
+        {
+            "iteration": 1000,
+            "train_loss": 2.4190734887123106,
+            "val_loss": 2.5381886625289916,
+            "train_perplexity": 11.235444724649556,
+            "val_perplexity": 12.656724595772646
+        },
+        {
+            "iteration": 1500,
+            "train_loss": 2.406319651603699,
+            "val_loss": 2.5336639857292176,
+            "train_perplexity": 11.09305960115384,
+            "val_perplexity": 12.599586371113883
+        },
+        {
+            "iteration": 2000,
+            "train_loss": 2.401291410923004,
+            "val_loss": 2.5324068665504456,
+            "train_perplexity": 11.037421026891945,
+            "val_perplexity": 12.583757141141096
+        },
+        {
+            "iteration": 2500,
+            "train_loss": 2.398526682853699,
+            "val_loss": 2.5328741765022276,
+            "train_perplexity": 11.006947703802808,
+            "val_perplexity": 12.58963903030959
+        },
+        {
+            "iteration": 3000,
+            "train_loss": 2.3969610857963564,
+            "val_loss": 2.5333585119247437,
+            "train_perplexity": 10.989728741362983,
+            "val_perplexity": 12.595738115330894
+        },
+        {
+            "iteration": 3500,
+            "train_loss": 2.395918405056,
+            "val_loss": 2.536156063079834,
+            "train_perplexity": 10.97827593471069,
+            "val_perplexity": 12.63102467200477
+        },
+        {
+            "iteration": 4000,
+            "train_loss": 2.395064902305603,
+            "val_loss": 2.5366408801078797,
+            "train_perplexity": 10.968909943523986,
+            "val_perplexity": 12.637149892533055
+        },
+        {
+            "iteration": 4500,
+            "train_loss": 2.3941660785675047,
+            "val_loss": 2.540075991153717,
+            "train_perplexity": 10.959055256362513,
+            "val_perplexity": 12.680634550270996
+        },
+        {
+            "iteration": 5000,
+            "train_loss": 2.393653347492218,
+            "val_loss": 2.5409054493904115,
+            "train_perplexity": 10.953437648460932,
+            "val_perplexity": 12.691156970395966
+        }
+    ]
+}

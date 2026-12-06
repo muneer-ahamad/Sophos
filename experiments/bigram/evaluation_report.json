@@ -1,0 +1,34 @@
+{
+    "model_name": "Sophos-Bigram",
+    "checkpoint_iteration": 2000,
+    "vocab_size": 87,
+    "parameters": 7569,
+    "evaluation_method": "Full adjacent-token evaluation",
+    "uniform_baseline_loss": 4.465908118654584,
+    "splits": {
+        "train": {
+            "evaluated_tokens": 2808804,
+            "cross_entropy": 2.403213362230864,
+            "perplexity": 11.058654811283537,
+            "bits_per_token": 3.4671039998885598,
+            "accuracy": 0.2947079967131918,
+            "unknown_tokens": 0
+        },
+        "val": {
+            "evaluated_tokens": 137535,
+            "cross_entropy": 2.5304294844266915,
+            "perplexity": 12.558898830010317,
+            "bits_per_token": 3.650638068501604,
+            "accuracy": 0.2791943868833388,
+            "unknown_tokens": 1272
+        },
+        "test": {
+            "evaluated_tokens": 86268,
+            "cross_entropy": 2.436769932706073,
+            "perplexity": 11.436041835777864,
+            "bits_per_token": 3.5155158977023846,
+            "accuracy": 0.2893077386748273,
+            "unknown_tokens": 0
+        }
+    }
+}

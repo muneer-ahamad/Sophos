@@ -40,3 +40,5 @@ data/v2/raw/
 data/v2/cleaned/
 data/v2/processed/
 data/v2/tokenized/
+data/v2/segmented/
+data/v2/cleaned_backup/

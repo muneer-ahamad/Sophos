@@ -53,9 +53,15 @@ BOILERPLATE_PATTERNS = {
     "transcriber_note": (
         r"(?im)^\s*transcriber['’]?s? notes?\s*[:.]?"
     ),
-
+   
     "production_credit": (
-        r"(?im)^\s*produced by\b"
+        r"(?im)^[ \t]*"
+        r"(?:this (?:ebook|e-book|etext) was )?"
+        r"produced by\b[^\n]{0,200}"
+        r"(?:project gutenberg|"
+        r"distributed proofreaders|"
+        r"proofreading team|"
+        r"pgdp\.net)"
     )
 }
 

@@ -1,0 +1,47 @@
+[
+    {
+        "iteration": 0,
+        "train": {
+            "loss": 4.455646753311157,
+            "perplexity": 86.1118259477307,
+            "accuracy": 0.025390625,
+            "evaluated_tokens": 512
+        },
+        "val": {
+            "loss": 4.465888261795044,
+            "perplexity": 86.99827247037176,
+            "accuracy": 0.015625,
+            "evaluated_tokens": 512
+        }
+    },
+    {
+        "iteration": 5,
+        "train": {
+            "loss": 4.029322624206543,
+            "perplexity": 56.22281437213835,
+            "accuracy": 0.169921875,
+            "evaluated_tokens": 512
+        },
+        "val": {
+            "loss": 4.014791011810303,
+            "perplexity": 55.411713798572016,
+            "accuracy": 0.171875,
+            "evaluated_tokens": 512
+        }
+    },
+    {
+        "iteration": 10,
+        "train": {
+            "loss": 3.915933609008789,
+            "perplexity": 50.19591299839687,
+            "accuracy": 0.169921875,
+            "evaluated_tokens": 512
+        },
+        "val": {
+            "loss": 3.8938043117523193,
+            "perplexity": 49.097313171851944,
+            "accuracy": 0.171875,
+            "evaluated_tokens": 512
+        }
+    }
+]

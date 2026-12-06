@@ -1,0 +1,9 @@
+{
+    "dataset_version": "0.1.0",
+    "accepted_documents": 6,
+    "rejected_documents": [],
+    "documents_with_warnings": 0,
+    "raw_characters": 3035732,
+    "clean_characters": 3032604,
+    "total_words": 563160
+}
