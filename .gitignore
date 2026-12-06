@@ -34,3 +34,9 @@ experiments/logs/
 # Original corpus backup
 data/raw_backup/
 data/tokenized/
+
+# Sophos dataset v2
+data/v2/raw/
+data/v2/cleaned/
+data/v2/processed/
+data/v2/tokenized/
