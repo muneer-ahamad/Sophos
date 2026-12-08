@@ -1,0 +1,32 @@
+[
+    {
+        "question": "Hello",
+        "context": "",
+        "greedy": "The author of The Nicomachean ethics of Aristotle is Aristotle.",
+        "low_temperature": "The author of The Nicomachean ethics of Aristotle is Aristotle."
+    },
+    {
+        "question": "Who are you?",
+        "context": "",
+        "greedy": "The author of The Nicomachean ethics of Aristotle is Aristotle.",
+        "low_temperature": "The author of Sophocles: A Treatise on Government is Aristophanes."
+    },
+    {
+        "question": "Who is Zeus?",
+        "context": "",
+        "greedy": "The author of The Eleven Comedies, Volume 1 is Aristophanes.",
+        "low_temperature": "The author of Sophocles: A Treatise on Government is Aristophanes."
+    },
+    {
+        "question": "Who wrote this work?",
+        "context": "Source: Phaedo\nAuthor: Plato\nPassage: Socrates discusses the soul.",
+        "greedy": "The author of The Nicomachean ethics of Aristotle is Aristotle.",
+        "low_temperature": "The author of Sophocles: A Treatise on Government is Aristotle."
+    },
+    {
+        "question": "What was Jason searching for?",
+        "context": "Source: Argonautica\nAuthor: Apollonius of Rhodes\nPassage: Jason searched for the Golden Fleece.",
+        "greedy": "The author of The Argonautica is Apollonius of Rhodes.",
+        "low_temperature": "The author of The Argonautica is Apollonius of Rhodes."
+    }
+]

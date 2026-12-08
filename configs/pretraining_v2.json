@@ -1,0 +1,27 @@
+
+{
+    "experiment_name": "sophos-gpt-bpe-v2",
+    "model_config": "configs/gpt_v2.json",
+    "dataset_version": "0.2.0",
+    "seed": 42,
+    "device": "cuda",
+    "micro_batch_size": 8,
+    "gradient_accumulation_steps": 4,
+    "max_iters": 4000,
+    "learning_rate": 0.0003,
+    "min_learning_rate": 0.00003,
+    "warmup_iters": 200,
+    "weight_decay": 0.1,
+    "beta1": 0.9,
+    "beta2": 0.95,
+    "grad_clip": 1.0,
+    "eval_interval": 250,
+    "eval_iters": 30,
+    "checkpoint_interval": 500,
+    "generation_interval": 500,
+    "generation_tokens": 150,
+    "generation_prompt": "Socrates",
+    "temperature": 0.8,
+    "top_k": 40,
+    "mixed_precision": true
+}

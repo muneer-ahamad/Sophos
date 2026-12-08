@@ -1,44 +1,56 @@
-# Virtual environment
+
+# Python environment
 .venv/
 venv/
-
-# Python cache
 __pycache__/
 *.pyc
 .pytest_cache/
+.ruff_cache/
+*.egg-info/
 
-# Training data
-data/raw/*
-data/processed/*
-data/instructions/*
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Frontend dependencies and build
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Training datasets
+data/
 
 # Model checkpoints
-checkpoints/*
+checkpoints/
+artifacts/models/
+artifacts/retrieval/
+
+# Large model and data files
 *.pt
 *.pth
+*.bin
 *.safetensors
+*.kv
+*.npy
+*.pkl
+*.zip
 
-# Experiment logs
-runs/
-experiments/logs/
+# Logs and temporary files
+*.log
+*.tmp
 
-# Notebook checkpoints
-.ipynb_checkpoints/
+# Local databases
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
 
-# Environment variables
-.env
-
-# IDE
+# IDE and operating system
 .vscode/
-
-# Original corpus backup
-data/raw_backup/
-data/tokenized/
-
-# Sophos dataset v2
-data/v2/raw/
-data/v2/cleaned/
-data/v2/processed/
-data/v2/tokenized/
-data/v2/segmented/
-data/v2/cleaned_backup/
+.idea/
+.DS_Store
+Thumbs.db

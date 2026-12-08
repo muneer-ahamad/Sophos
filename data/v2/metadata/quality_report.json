@@ -1,7 +1,7 @@
 {
     "dataset_version": "0.2.0",
     "validation_version": "1.0.0",
-    "corpus_sha256": "42682aa5e10c690c522378efb66c465c4397be8e5ca0d9df2116ccca522ebfdc",
+    "corpus_sha256": "764d6063d210215269ed994f8839caaa7726e2defb92ff49cc33b344d527d209",
     "documents": 30,
     "passed_documents": 18,
     "warning_documents": 12,
@@ -13,7 +13,7 @@
         "introduction_heading": 3,
         "footnote_marker": 5
     },
-    "processing_seconds": 5.637652299948968,
+    "processing_seconds": 5.59599810000509,
     "document_results": [
         {
             "id": "homer_iliad",
@@ -199,7 +199,7 @@
         },
         {
             "id": "herodotus_histories_vol1",
-            "title": "The History of Herodotus",
+            "title": "The History of Herodotus — Volume 1",
             "issues": [
                 {
                     "severity": "warning",
@@ -260,7 +260,7 @@
         },
         {
             "id": "sophocles_oedipus_trilogy",
-            "title": "Plays of Sophocles",
+            "title": "Plays of Sophocles: Oedipus the King; Oedipus at Colonus; Antigone",
             "issues": []
         },
         {
@@ -453,7 +453,7 @@
         },
         {
             "id": "herodotus_histories_vol2",
-            "title": "The History of Herodotus",
+            "title": "The History of Herodotus — Volume 2",
             "issues": [
                 {
                     "severity": "warning",
@@ -627,7 +627,7 @@
         },
         {
             "id": "aeschylus_oresteia",
-            "title": "The House of Atreus",
+            "title": "The House of Atreus; Being the Agamemnon, the Libation bearers, and the Furies",
             "issues": []
         },
         {

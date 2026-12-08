@@ -116,7 +116,7 @@ class MultiHeadAttention(nn.Module):
     ):
 
         super().__init__()
-
+        
         if min(n_embd, n_head, block_size) <= 0:
             raise ValueError(
                 "Dimensions must be positive"
@@ -154,12 +154,18 @@ class MultiHeadAttention(nn.Module):
 
         self.dropout = nn.Dropout(dropout)
 
-    def forward(
-        self,
-        x,
-        return_attention=False
-    ):
+    
+    def forward(self, x, return_attention=False):
 
+        # Preserve the original implementation when
+        # attention maps are explicitly requested.
+        B, T, C = x.shape
+
+        if T > self.block_size:
+            raise ValueError(
+                f"Sequence length {T} exceeds "
+                f"block size {self.block_size}"
+            )
         if return_attention:
 
             outputs = []
@@ -175,9 +181,10 @@ class MultiHeadAttention(nn.Module):
                 outputs.append(output)
                 attention_weights.append(weights)
 
-            combined = torch.cat(
-                outputs,
-                dim=-1
+            output = torch.cat(outputs, dim=-1)
+
+            output = self.dropout(
+                self.proj(output)
             )
 
             weights = torch.stack(
@@ -185,19 +192,49 @@ class MultiHeadAttention(nn.Module):
                 dim=1
             )
 
-            output = self.dropout(
-                self.proj(combined)
-            )
-
             return output, weights
 
-        combined = torch.cat(
-            [head(x) for head in self.heads],
-            dim=-1
+        # Combine the individual head projections.
+
+        q = torch.stack(
+            [head.query(x) for head in self.heads],
+            dim=1
         )
 
-        output = self.dropout(
-            self.proj(combined)
+        k = torch.stack(
+            [head.key(x) for head in self.heads],
+            dim=1
         )
 
-        return output
+        v = torch.stack(
+            [head.value(x) for head in self.heads],
+            dim=1
+        )
+
+        dropout_p = (
+            self.heads[0].dropout.p
+            if self.training
+            else 0.0
+        )
+
+        output = F.scaled_dot_product_attention(
+            q,
+            k,
+            v,
+            attn_mask=None,
+            dropout_p=dropout_p,
+            is_causal=True
+        )
+
+        B, H, T, D = output.shape
+
+        output = (
+            output.transpose(1, 2)
+            .contiguous()
+            .view(B, T, H * D)
+        )
+
+        return self.dropout(
+            self.proj(output)
+        )
+

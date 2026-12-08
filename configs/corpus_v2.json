@@ -8,7 +8,7 @@
             "work_id": "homer_iliad",
             "title": "The Iliad",
             "author": "Homer",
-            "translator": null,
+            "translator": "Samuel Butler",
             "category": "mythology",
             "filename": "homer_iliad.txt",
             "source": "Internet Archive",
@@ -17,7 +17,21 @@
             "copyright_status": "unverified",
             "acquisition_method": "manual",
             "previously_edited": true,
-            "verified": false
+            "verified": false,
+            "translator_evidence": "inferred_textual_match",
+            "translator_credit_found": false,
+            "language": "en",
+            "encoding": "utf-8",
+            "is_collection": false,
+            "raw_sha256": "3f3a5b683c9e8def188882ffb6f1688c15d571145d2bb4bb837b267431d4dca8",
+            "raw_bytes": 824133,
+            "raw_fingerprint_origin": "retrospective_local_registration",
+            "metadata_review_status": "reviewed_incomplete",
+            "metadata_verification_method": "local_textual_evidence",
+            "provenance_status": "unverified",
+            "copyright_verified": false,
+            "replacement_required": false,
+            "training_eligible": false
         },
         {
             "id": "homer_odyssey",
@@ -33,14 +47,28 @@
             "copyright_status": "unverified",
             "acquisition_method": "manual",
             "previously_edited": true,
-            "verified": false
+            "verified": false,
+            "translator_evidence": "inferred_textual_match",
+            "translator_credit_found": false,
+            "language": "en",
+            "encoding": "utf-8",
+            "is_collection": false,
+            "raw_sha256": "d2448972d85158756c18032472c1faaea3fba55c83b3b3fe3bb26906a6a03c2b",
+            "raw_bytes": 757890,
+            "raw_fingerprint_origin": "retrospective_local_registration",
+            "metadata_review_status": "reviewed_incomplete",
+            "metadata_verification_method": "local_textual_evidence",
+            "provenance_status": "unverified",
+            "copyright_verified": false,
+            "replacement_required": false,
+            "training_eligible": false
         },
         {
             "id": "plato_republic",
             "work_id": "plato_republic",
             "title": "The Republic",
             "author": "Plato",
-            "translator": null,
+            "translator": "Benjamin Jowett",
             "category": "philosophy",
             "filename": "plato_republic.txt",
             "source": "Internet Archive",
@@ -49,14 +77,28 @@
             "copyright_status": "unverified",
             "acquisition_method": "manual",
             "previously_edited": true,
-            "verified": false
+            "verified": false,
+            "translator_evidence": "inferred_textual_match",
+            "translator_credit_found": false,
+            "language": "en",
+            "encoding": "utf-8",
+            "is_collection": false,
+            "raw_sha256": "79e470b48c13193f3172c89e5a9c77d1ee2746f3071ccc5f7844dde64142edf4",
+            "raw_bytes": 1219169,
+            "raw_fingerprint_origin": "retrospective_local_registration",
+            "metadata_review_status": "reviewed_incomplete",
+            "metadata_verification_method": "local_textual_evidence",
+            "provenance_status": "unverified",
+            "copyright_verified": false,
+            "replacement_required": false,
+            "training_eligible": false
         },
         {
             "id": "plato_apology",
             "work_id": "plato_apology",
             "title": "Apology",
             "author": "Plato",
-            "translator": null,
+            "translator": "Benjamin Jowett",
             "category": "philosophy",
             "filename": "plato_apology.txt",
             "source": "Internet Archive",
@@ -65,14 +107,28 @@
             "copyright_status": "unverified",
             "acquisition_method": "manual",
             "previously_edited": true,
-            "verified": false
+            "verified": false,
+            "translator_evidence": "explicit_credit",
+            "translator_credit_found": true,
+            "language": "en",
+            "encoding": "utf-8",
+            "is_collection": false,
+            "raw_sha256": "f5483997cfa776a8dd749193bc06525435e7c97a3d021ef381a09f03608ddee9",
+            "raw_bytes": 87655,
+            "raw_fingerprint_origin": "retrospective_local_registration",
+            "metadata_review_status": "reviewed_incomplete",
+            "metadata_verification_method": "local_textual_evidence",
+            "provenance_status": "unverified",
+            "copyright_verified": false,
+            "replacement_required": false,
+            "training_eligible": false
         },
         {
             "id": "plato_symposium",
             "work_id": "plato_symposium",
             "title": "Symposium",
             "author": "Plato",
-            "translator": null,
+            "translator": "Seth Benardete",
             "category": "philosophy",
             "filename": "plato_symposium.txt",
             "source": "Internet Archive",
@@ -81,14 +137,29 @@
             "copyright_status": "unverified",
             "acquisition_method": "manual",
             "previously_edited": true,
-            "verified": false
+            "verified": false,
+            "translator_evidence": "explicit_credit",
+            "translator_credit_found": true,
+            "language": "en",
+            "encoding": "utf-8",
+            "is_collection": false,
+            "raw_sha256": "ebe216e02d1ca6ae3a96f3b81d80326e35312dfad84dca714157474084b8beec",
+            "raw_bytes": 145787,
+            "raw_fingerprint_origin": "retrospective_local_registration",
+            "metadata_review_status": "reviewed_incomplete",
+            "metadata_verification_method": "local_textual_evidence",
+            "provenance_status": "unverified",
+            "copyright_verified": false,
+            "replacement_required": true,
+            "training_eligible": false,
+            "replacement_reason": "Modern translation with unverified rights"
         },
         {
             "id": "aesop_fables",
             "work_id": "aesop_fables",
             "title": "Aesop's Fables",
             "author": "Aesop",
-            "translator": null,
+            "translator": "Joseph Jacobs",
             "category": "fables",
             "filename": "aesop_fables.txt",
             "source": "Internet Archive",
@@ -97,7 +168,21 @@
             "copyright_status": "unverified",
             "acquisition_method": "manual",
             "previously_edited": true,
-            "verified": false
+            "verified": false,
+            "translator_evidence": "inferred_textual_match",
+            "translator_credit_found": false,
+            "language": "en",
+            "encoding": "utf-8",
+            "is_collection": true,
+            "raw_sha256": "89a4f648172208c0cdfa342d277bbf36b2971812823f1eb5bb2587cecaa7a944",
+            "raw_bytes": 63392,
+            "raw_fingerprint_origin": "retrospective_local_registration",
+            "metadata_review_status": "reviewed_incomplete",
+            "metadata_verification_method": "local_textual_evidence",
+            "provenance_status": "unverified",
+            "copyright_verified": false,
+            "replacement_required": false,
+            "training_eligible": false
         },
         {
             "id": "hesiod_homerica_collection",
@@ -122,7 +207,25 @@
             "encoding": "utf-8",
             "raw_bytes": 547932,
             "raw_sha256": "ba394b58b5c57fd137af888a20abf3d1c3515c273b0f29da4778484bb15349f2",
-            "acquired_at": "2026-12-06T07:03:02.431056+00:00"
+            "acquired_at": "2026-12-06T07:03:02.431056+00:00",
+            "source_metadata": {
+                "title": "Hesiod, the Homeric Hymns, and Homerica",
+                "author": "Hesiod",
+                "translator": "Hugh G. Evelyn-White",
+                "release_date": "July 5, 2008 [eBook #348]",
+                "last_updated": "June 22, 2020",
+                "language": "English",
+                "credits": "Produced by Douglas B. Killings, and David Widger",
+                "gutenberg_ids": [
+                    348
+                ]
+            },
+            "header_verified": true,
+            "metadata_review_status": "reviewed_complete",
+            "metadata_verification_method": "local_header_and_review",
+            "gutenberg_release_date": "July 5, 2008 [eBook #348]",
+            "gutenberg_last_updated": "June 22, 2020",
+            "copyright_verified": false
         },
         {
             "id": "apollonius_argonautica",
@@ -147,7 +250,25 @@
             "encoding": "utf-8",
             "raw_bytes": 407814,
             "raw_sha256": "90db9cfc3e8e650f66b5e477b11e50ed4632ce961daf6c89582a6b9d82a83267",
-            "acquired_at": "2026-12-06T07:03:06.642678+00:00"
+            "acquired_at": "2026-12-06T07:03:06.642678+00:00",
+            "source_metadata": {
+                "title": "The Argonautica",
+                "author": "Rhodius Apollonius",
+                "translator": "R. C. Seaton",
+                "release_date": "November 8, 2004 [eBook #13977]",
+                "last_updated": "October 28, 2024",
+                "language": "English",
+                "credits": "Produced by Ted Garvin, Aaron A. Reed and the Online Distributed Proofreading Team at www.pgdp.net",
+                "gutenberg_ids": [
+                    13977
+                ]
+            },
+            "header_verified": true,
+            "metadata_review_status": "reviewed_complete",
+            "metadata_verification_method": "local_header_and_review",
+            "gutenberg_release_date": "November 8, 2004 [eBook #13977]",
+            "gutenberg_last_updated": "October 28, 2024",
+            "copyright_verified": false
         },
         {
             "id": "plato_phaedo",
@@ -172,7 +293,25 @@
             "encoding": "utf-8",
             "raw_bytes": 257103,
             "raw_sha256": "164533dde5628e7cd2e51442c29367a132fc470271f0d7e77a2ef06170a008ca",
-            "acquired_at": "2026-12-06T07:03:10.527007+00:00"
+            "acquired_at": "2026-12-06T07:03:10.527007+00:00",
+            "source_metadata": {
+                "title": "Phaedo",
+                "author": "Plato",
+                "translator": "Benjamin Jowett",
+                "release_date": "March 1, 1999 [eBook #1658]",
+                "last_updated": "October 29, 2008",
+                "language": "English",
+                "credits": "Produced by Sue Asscher, and David Widger",
+                "gutenberg_ids": [
+                    1658
+                ]
+            },
+            "header_verified": true,
+            "metadata_review_status": "reviewed_complete",
+            "metadata_verification_method": "local_header_and_review",
+            "gutenberg_release_date": "March 1, 1999 [eBook #1658]",
+            "gutenberg_last_updated": "October 29, 2008",
+            "copyright_verified": false
         },
         {
             "id": "plato_phaedrus",
@@ -197,7 +336,25 @@
             "encoding": "utf-8",
             "raw_bytes": 235362,
             "raw_sha256": "ce41cbe9eb5750163ef9084d253d7786d13c24968ae7f5079be3abda53114734",
-            "acquired_at": "2026-12-06T07:03:14.407523+00:00"
+            "acquired_at": "2026-12-06T07:03:14.407523+00:00",
+            "source_metadata": {
+                "title": "Phaedrus",
+                "author": "Plato",
+                "translator": "Benjamin Jowett",
+                "release_date": "February 1, 1999 [eBook #1636]",
+                "last_updated": "October 30, 2008",
+                "language": "English",
+                "credits": "Produced by Sue Asscher, and David Widger",
+                "gutenberg_ids": [
+                    1636
+                ]
+            },
+            "header_verified": true,
+            "metadata_review_status": "reviewed_complete",
+            "metadata_verification_method": "local_header_and_review",
+            "gutenberg_release_date": "February 1, 1999 [eBook #1636]",
+            "gutenberg_last_updated": "October 30, 2008",
+            "copyright_verified": false
         },
         {
             "id": "plato_crito",
@@ -222,13 +379,31 @@
             "encoding": "utf-8",
             "raw_bytes": 56139,
             "raw_sha256": "8f7e8c4cdb7ad512603f9359d5e7ce5c3aa281f7c83a07ac08c07bad90f9faae",
-            "acquired_at": "2026-12-06T07:03:18.088026+00:00"
+            "acquired_at": "2026-12-06T07:03:18.088026+00:00",
+            "source_metadata": {
+                "title": "Crito",
+                "author": "Plato",
+                "translator": "Benjamin Jowett",
+                "release_date": "March 1, 1999 [eBook #1657]",
+                "last_updated": "April 3, 2015",
+                "language": "English",
+                "credits": "This etext was prepared by Sue Asscher",
+                "gutenberg_ids": [
+                    1657
+                ]
+            },
+            "header_verified": true,
+            "metadata_review_status": "reviewed_complete",
+            "metadata_verification_method": "local_header_and_review",
+            "gutenberg_release_date": "March 1, 1999 [eBook #1657]",
+            "gutenberg_last_updated": "April 3, 2015",
+            "copyright_verified": false
         },
         {
             "id": "herodotus_histories_vol1",
             "work_id": "herodotus_histories",
             "gutenberg_id": 2707,
-            "title": "The History of Herodotus",
+            "title": "The History of Herodotus — Volume 1",
             "author": "Herodotus",
             "translator": "G. C. Macaulay",
             "category": "history",
@@ -248,7 +423,25 @@
             "encoding": "utf-8",
             "raw_bytes": 915805,
             "raw_sha256": "b4a845d38e9051690201561803d2aa83f6589a7b3f80273b97d79801981e64a3",
-            "acquired_at": "2026-12-06T07:09:01.769932+00:00"
+            "acquired_at": "2026-12-06T07:09:01.769932+00:00",
+            "source_metadata": {
+                "title": "The History of Herodotus — Volume 1",
+                "author": "Herodotus",
+                "translator": "G. C. Macaulay",
+                "release_date": "July 1, 2001 [eBook #2707]",
+                "last_updated": "May 23, 2025",
+                "language": "English",
+                "credits": "Produced by John Bickers, Dagny, and David Widger",
+                "gutenberg_ids": [
+                    2707
+                ]
+            },
+            "header_verified": true,
+            "metadata_review_status": "reviewed_complete",
+            "metadata_verification_method": "local_header_and_review",
+            "gutenberg_release_date": "July 1, 2001 [eBook #2707]",
+            "gutenberg_last_updated": "May 23, 2025",
+            "copyright_verified": false
         },
         {
             "id": "thucydides_peloponnesian_war",
@@ -273,13 +466,31 @@
             "encoding": "utf-8",
             "raw_bytes": 1217310,
             "raw_sha256": "b7df28eabde17b252e38e808c5d9c287ac69d9503e2958ba74bd316922963b14",
-            "acquired_at": "2026-12-06T07:09:07.616727+00:00"
+            "acquired_at": "2026-12-06T07:09:07.616727+00:00",
+            "source_metadata": {
+                "title": "The History of the Peloponnesian War",
+                "author": "Thucydides",
+                "translator": "Richard Crawley",
+                "release_date": "December 1, 2004 [eBook #7142]",
+                "last_updated": "April 3, 2026",
+                "language": "English",
+                "credits": "Albert Imrie and David Widger",
+                "gutenberg_ids": [
+                    7142
+                ]
+            },
+            "header_verified": true,
+            "metadata_review_status": "reviewed_complete",
+            "metadata_verification_method": "local_header_and_review",
+            "gutenberg_release_date": "December 1, 2004 [eBook #7142]",
+            "gutenberg_last_updated": "April 3, 2026",
+            "copyright_verified": false
         },
         {
             "id": "sophocles_oedipus_trilogy",
             "work_id": "sophocles_oedipus_trilogy",
             "gutenberg_id": 31,
-            "title": "Plays of Sophocles",
+            "title": "Plays of Sophocles: Oedipus the King; Oedipus at Colonus; Antigone",
             "author": "Sophocles",
             "translator": "Francis Storr",
             "category": "drama",
@@ -298,7 +509,25 @@
             "encoding": "utf-8",
             "raw_bytes": 245163,
             "raw_sha256": "2f4ec8ea09c52412660e94d5df578bfe71f6b81bcaa21226213a0c5483f402b9",
-            "acquired_at": "2026-12-06T07:09:13.129624+00:00"
+            "acquired_at": "2026-12-06T07:09:13.129624+00:00",
+            "source_metadata": {
+                "title": "Plays of Sophocles: Oedipus the King; Oedipus at Colonus; Antigone",
+                "author": "Sophocles",
+                "translator": "Francis Storr",
+                "release_date": "March 8, 2006 [eBook #31]",
+                "last_updated": "September 26, 2026",
+                "language": "English",
+                "credits": "An Anonymous Volunteer and David Widger",
+                "gutenberg_ids": [
+                    31
+                ]
+            },
+            "header_verified": true,
+            "metadata_review_status": "reviewed_complete",
+            "metadata_verification_method": "local_header_and_review",
+            "gutenberg_release_date": "March 8, 2006 [eBook #31]",
+            "gutenberg_last_updated": "September 26, 2026",
+            "copyright_verified": false
         },
         {
             "id": "plutarch_lives_vol1",
@@ -324,7 +553,25 @@
             "encoding": "utf-8",
             "raw_bytes": 1084067,
             "raw_sha256": "b769a27b58572497c6c2846efac84f8365c78b4f55135678d121aa56257ef68c",
-            "acquired_at": "2026-12-06T07:09:18.347822+00:00"
+            "acquired_at": "2026-12-06T07:09:18.347822+00:00",
+            "source_metadata": {
+                "title": "Plutarch's Lives, Volume 1 (of 4)",
+                "author": "Plutarch",
+                "translator": "George Long Aubrey Stewart",
+                "release_date": "November 12, 2004 [eBook #14033]",
+                "last_updated": "October 28, 2024",
+                "language": "English",
+                "credits": "E-text prepared by Jonathan Ingram, Linda Cantoni, and the Project Gutenberg Online Distributed Proofreading Team, with special thanks to Thundergnat",
+                "gutenberg_ids": [
+                    14033
+                ]
+            },
+            "header_verified": true,
+            "metadata_review_status": "reviewed_complete",
+            "metadata_verification_method": "local_header_and_review",
+            "gutenberg_release_date": "November 12, 2004 [eBook #14033]",
+            "gutenberg_last_updated": "October 28, 2024",
+            "copyright_verified": false
         },
         {
             "id": "plutarch_selected_essays_vol1",
@@ -350,7 +597,25 @@
             "encoding": "utf-8",
             "raw_bytes": 609206,
             "raw_sha256": "fcecb98dace31d158e9303a765d051d23860d3b2fd770afb43625358e97009d6",
-            "acquired_at": "2026-12-06T07:09:23.281914+00:00"
+            "acquired_at": "2026-12-06T07:09:23.281914+00:00",
+            "source_metadata": {
+                "title": "Selected Essays of Plutarch, Vol. I.",
+                "author": "Plutarch",
+                "translator": "T. G. Tucker",
+                "release_date": "July 11, 2020 [eBook #62618]",
+                "last_updated": "October 18, 2024",
+                "language": "English",
+                "credits": "Produced by Turgut Dincer, David King, and the Online",
+                "gutenberg_ids": [
+                    62618
+                ]
+            },
+            "header_verified": true,
+            "metadata_review_status": "reviewed_complete",
+            "metadata_verification_method": "local_header_and_review",
+            "gutenberg_release_date": "July 11, 2020 [eBook #62618]",
+            "gutenberg_last_updated": "October 18, 2024",
+            "copyright_verified": false
         },
         {
             "id": "aristotle_nicomachean_ethics",
@@ -375,7 +640,24 @@
             "encoding": "utf-8",
             "raw_bytes": 671555,
             "raw_sha256": "a68264a6537bb58b899ed68e25d1c7d8ea1bcb3e9544b4d1b464f74d99c3d059",
-            "acquired_at": "2026-12-06T13:03:58.714384+00:00"
+            "acquired_at": "2026-12-06T13:03:58.714384+00:00",
+            "source_metadata": {
+                "title": "The Nicomachean ethics of Aristotle",
+                "author": "Aristotle",
+                "release_date": "July 1, 2005 [eBook #8438]",
+                "last_updated": "March 27, 2021",
+                "language": "English",
+                "credits": "Ted Garvin, David Widger and the DP Team",
+                "gutenberg_ids": [
+                    8438
+                ]
+            },
+            "header_verified": true,
+            "metadata_review_status": "reviewed_incomplete",
+            "metadata_verification_method": "local_header_and_review",
+            "gutenberg_release_date": "July 1, 2005 [eBook #8438]",
+            "gutenberg_last_updated": "March 27, 2021",
+            "copyright_verified": false
         },
         {
             "id": "aristotle_politics",
@@ -400,7 +682,25 @@
             "encoding": "utf-8",
             "raw_bytes": 604414,
             "raw_sha256": "4b5f5d1bc2859780ba5954f5e98b5a8ebf0a0945ace77c861d5b164454155e9f",
-            "acquired_at": "2026-12-06T13:04:04.838176+00:00"
+            "acquired_at": "2026-12-06T13:04:04.838176+00:00",
+            "source_metadata": {
+                "title": "Politics: A Treatise on Government",
+                "author": "Aristotle",
+                "translator": "William Ellis",
+                "release_date": "October 1, 2004 [eBook #6762]",
+                "last_updated": "December 8, 2012",
+                "language": "English",
+                "credits": "Produced by Eric Eldred, and David Widger",
+                "gutenberg_ids": [
+                    6762
+                ]
+            },
+            "header_verified": true,
+            "metadata_review_status": "reviewed_complete",
+            "metadata_verification_method": "local_header_and_review",
+            "gutenberg_release_date": "October 1, 2004 [eBook #6762]",
+            "gutenberg_last_updated": "December 8, 2012",
+            "copyright_verified": false
         },
         {
             "id": "aristotle_poetics",
@@ -425,7 +725,25 @@
             "encoding": "utf-8",
             "raw_bytes": 108514,
             "raw_sha256": "3d0100ec20b93c814b07e0032b94582e649f4e7508b77959cb1d08a4fa6bb470",
-            "acquired_at": "2026-12-06T13:04:09.333359+00:00"
+            "acquired_at": "2026-12-06T13:04:09.333359+00:00",
+            "source_metadata": {
+                "title": "The Poetics of Aristotle",
+                "author": "Aristotle",
+                "translator": "S. H. Butcher",
+                "release_date": "November 1, 1999 [eBook #1974]",
+                "last_updated": "September 20, 2016",
+                "language": "English",
+                "credits": "Produced by An Anonymous Volunteer, and David Widger",
+                "gutenberg_ids": [
+                    1974
+                ]
+            },
+            "header_verified": true,
+            "metadata_review_status": "reviewed_complete",
+            "metadata_verification_method": "local_header_and_review",
+            "gutenberg_release_date": "November 1, 1999 [eBook #1974]",
+            "gutenberg_last_updated": "September 20, 2016",
+            "copyright_verified": false
         },
         {
             "id": "euripides_medea",
@@ -450,7 +768,25 @@
             "encoding": "utf-8",
             "raw_bytes": 146270,
             "raw_sha256": "e428f259d7b438517e01deeb05a4cac06645ff1a90e4e650a4a5cde84779264e",
-            "acquired_at": "2026-12-06T13:04:13.336737+00:00"
+            "acquired_at": "2026-12-06T13:04:13.336737+00:00",
+            "source_metadata": {
+                "title": "Medea of Euripides",
+                "author": "Euripides",
+                "translator": "Gilbert Murray",
+                "release_date": "March 2, 2011 [eBook #35451]",
+                "last_updated": "January 7, 2021",
+                "language": "English",
+                "credits": "Produced by Barbara Watson and the Online Distributed",
+                "gutenberg_ids": [
+                    35451
+                ]
+            },
+            "header_verified": true,
+            "metadata_review_status": "reviewed_complete",
+            "metadata_verification_method": "local_header_and_review",
+            "gutenberg_release_date": "March 2, 2011 [eBook #35451]",
+            "gutenberg_last_updated": "January 7, 2021",
+            "copyright_verified": false
         },
         {
             "id": "euripides_bacchae",
@@ -475,7 +811,25 @@
             "encoding": "utf-8",
             "raw_bytes": 133380,
             "raw_sha256": "0394fd09ceb66b21c00b96d68be38fbeaa1408d2e30fd8128b8db7bbd708e83f",
-            "acquired_at": "2026-12-06T13:04:17.212428+00:00"
+            "acquired_at": "2026-12-06T13:04:17.212428+00:00",
+            "source_metadata": {
+                "title": "The Bacchae of Euripides",
+                "author": "Euripides",
+                "translator": "Gilbert Murray",
+                "release_date": "February 4, 2011 [eBook #35173]",
+                "last_updated": "January 7, 2021",
+                "language": "English",
+                "credits": "Produced by Barbara Watson and the Online Distributed",
+                "gutenberg_ids": [
+                    35173
+                ]
+            },
+            "header_verified": true,
+            "metadata_review_status": "reviewed_complete",
+            "metadata_verification_method": "local_header_and_review",
+            "gutenberg_release_date": "February 4, 2011 [eBook #35173]",
+            "gutenberg_last_updated": "January 7, 2021",
+            "copyright_verified": false
         },
         {
             "id": "aristophanes_comedies_vol2",
@@ -501,13 +855,30 @@
             "encoding": "utf-8",
             "raw_bytes": 635140,
             "raw_sha256": "b61311a609a309453dc4126e5cdddce76b698ab327b51fa661bad1206d90465a",
-            "acquired_at": "2026-12-06T13:04:23.383408+00:00"
+            "acquired_at": "2026-12-06T13:04:23.383408+00:00",
+            "source_metadata": {
+                "title": "The Eleven Comedies, Volume 2",
+                "author": "Aristophanes",
+                "release_date": "August 1, 2005 [eBook #8689]",
+                "last_updated": "January 2, 2021",
+                "language": "English",
+                "credits": "Produced by Jonathan Ingram, Thomas Berger, and the Online Distributed Proofreading Team",
+                "gutenberg_ids": [
+                    8689
+                ]
+            },
+            "header_verified": true,
+            "metadata_review_status": "reviewed_incomplete",
+            "metadata_verification_method": "local_header_and_review",
+            "gutenberg_release_date": "August 1, 2005 [eBook #8689]",
+            "gutenberg_last_updated": "January 2, 2021",
+            "copyright_verified": false
         },
         {
             "id": "herodotus_histories_vol2",
             "work_id": "herodotus_histories",
             "gutenberg_id": 2456,
-            "title": "The History of Herodotus",
+            "title": "The History of Herodotus — Volume 2",
             "author": "Herodotus",
             "translator": "G. C. Macaulay",
             "category": "history",
@@ -527,7 +898,25 @@
             "encoding": "utf-8",
             "raw_bytes": 856296,
             "raw_sha256": "7b28f25dbed0064cd8f66c662eaa776cccd535cdeb6e3ff94c37dd1cc2a752db",
-            "acquired_at": "2026-12-06T13:09:20.050244+00:00"
+            "acquired_at": "2026-12-06T13:09:20.050244+00:00",
+            "source_metadata": {
+                "title": "The History of Herodotus — Volume 2",
+                "author": "Herodotus",
+                "translator": "G. C. Macaulay",
+                "release_date": "January 1, 2001 [eBook #2456]",
+                "last_updated": "August 26, 2025",
+                "language": "English",
+                "credits": "Produced by John Bickers, Dagny, and David Widger",
+                "gutenberg_ids": [
+                    2456
+                ]
+            },
+            "header_verified": true,
+            "metadata_review_status": "reviewed_complete",
+            "metadata_verification_method": "local_header_and_review",
+            "gutenberg_release_date": "January 1, 2001 [eBook #2456]",
+            "gutenberg_last_updated": "August 26, 2025",
+            "copyright_verified": false
         },
         {
             "id": "xenophon_anabasis",
@@ -535,7 +924,7 @@
             "gutenberg_id": 1170,
             "title": "Anabasis",
             "author": "Xenophon",
-            "translator": "H. G. Dakyns",
+            "translator": "Henry Graham Dakyns",
             "category": "history",
             "filename": "xenophon_anabasis.txt",
             "is_collection": false,
@@ -552,7 +941,25 @@
             "encoding": "utf-8",
             "raw_bytes": 558580,
             "raw_sha256": "48785a24a81d7aacd7a59593d2846ed2208e30242f5fe2e7f0a596282d710b87",
-            "acquired_at": "2026-12-06T13:09:25.250299+00:00"
+            "acquired_at": "2026-12-06T13:09:25.250299+00:00",
+            "source_metadata": {
+                "title": "Anabasis",
+                "author": "Xenophon",
+                "translator": "Henry Graham Dakyns",
+                "release_date": "January 1, 1998 [eBook #1170]",
+                "last_updated": "October 29, 2024",
+                "language": "English",
+                "credits": "Produced by John Bickers, and David Widger",
+                "gutenberg_ids": [
+                    1170
+                ]
+            },
+            "header_verified": true,
+            "metadata_review_status": "reviewed_complete",
+            "metadata_verification_method": "local_header_and_review",
+            "gutenberg_release_date": "January 1, 1998 [eBook #1170]",
+            "gutenberg_last_updated": "October 29, 2024",
+            "copyright_verified": false
         },
         {
             "id": "epictetus_enchiridion",
@@ -577,7 +984,25 @@
             "encoding": "utf-8",
             "raw_bytes": 91688,
             "raw_sha256": "15a09ebd7f782cb64390459a29555140d86fb07f168675d41088a717978c3e4f",
-            "acquired_at": "2026-12-06T13:09:29.960320+00:00"
+            "acquired_at": "2026-12-06T13:09:29.960320+00:00",
+            "source_metadata": {
+                "title": "The Enchiridion",
+                "author": "Epictetus",
+                "translator": "Thomas Wentworth Higginson",
+                "release_date": "March 10, 2014 [eBook #45109]",
+                "last_updated": "October 24, 2024",
+                "language": "English",
+                "credits": "Stephen Hutcheson, Chris Curnow and the Online Distributed Proofreading Team",
+                "gutenberg_ids": [
+                    45109
+                ]
+            },
+            "header_verified": true,
+            "metadata_review_status": "reviewed_complete",
+            "metadata_verification_method": "local_header_and_review",
+            "gutenberg_release_date": "March 10, 2014 [eBook #45109]",
+            "gutenberg_last_updated": "October 24, 2024",
+            "copyright_verified": false
         },
         {
             "id": "marcus_aurelius_meditations",
@@ -602,7 +1027,24 @@
             "encoding": "utf-8",
             "raw_bytes": 425304,
             "raw_sha256": "6977474f82a39dd88a4af31a59504821658174d33c177732c54357e4d680b96c",
-            "acquired_at": "2026-12-06T13:09:34.374325+00:00"
+            "acquired_at": "2026-12-06T13:09:34.374325+00:00",
+            "source_metadata": {
+                "title": "Meditations",
+                "author": "Emperor of Rome Marcus Aurelius",
+                "release_date": "June 1, 2001 [eBook #2680]",
+                "last_updated": "July 13, 2026",
+                "language": "English",
+                "credits": "J. Boulton and David Widger",
+                "gutenberg_ids": [
+                    2680
+                ]
+            },
+            "header_verified": true,
+            "metadata_review_status": "reviewed_incomplete",
+            "metadata_verification_method": "local_header_and_review",
+            "gutenberg_release_date": "June 1, 2001 [eBook #2680]",
+            "gutenberg_last_updated": "July 13, 2026",
+            "copyright_verified": false
         },
         {
             "id": "aristophanes_comedies_vol1",
@@ -628,13 +1070,30 @@
             "encoding": "utf-8",
             "raw_bytes": 544652,
             "raw_sha256": "816359018c5ee6c049c70ffaedd5c02c15f3544b02173d8b48056eacb3f415e1",
-            "acquired_at": "2026-12-06T13:09:39.587951+00:00"
+            "acquired_at": "2026-12-06T13:09:39.587951+00:00",
+            "source_metadata": {
+                "title": "The Eleven Comedies, Volume 1",
+                "author": "Aristophanes",
+                "release_date": "August 1, 2005 [eBook #8688]",
+                "last_updated": "January 2, 2021",
+                "language": "English",
+                "credits": "Produced by Jonathan Ingram, Thomas Berger, and the Online Distributed Proofreading Team",
+                "gutenberg_ids": [
+                    8688
+                ]
+            },
+            "header_verified": true,
+            "metadata_review_status": "reviewed_incomplete",
+            "metadata_verification_method": "local_header_and_review",
+            "gutenberg_release_date": "August 1, 2005 [eBook #8688]",
+            "gutenberg_last_updated": "January 2, 2021",
+            "copyright_verified": false
         },
         {
             "id": "aeschylus_oresteia",
             "work_id": "aeschylus_oresteia",
             "gutenberg_id": 8604,
-            "title": "The House of Atreus",
+            "title": "The House of Atreus; Being the Agamemnon, the Libation bearers, and the Furies",
             "author": "Aeschylus",
             "translator": "E. D. A. Morshead",
             "category": "drama",
@@ -653,7 +1112,25 @@
             "encoding": "utf-8",
             "raw_bytes": 224101,
             "raw_sha256": "45a053562a54a4cd710a045029189de7e8d785d394064ffa048c26e509a5abaf",
-            "acquired_at": "2026-12-06T13:09:43.574135+00:00"
+            "acquired_at": "2026-12-06T13:09:43.574135+00:00",
+            "source_metadata": {
+                "title": "The House of Atreus; Being the Agamemnon, the Libation bearers, and the Furies",
+                "author": "Aeschylus",
+                "translator": "E. D. A. Morshead",
+                "release_date": "August 1, 2005 [eBook #8604]",
+                "last_updated": "June 19, 2023",
+                "language": "English",
+                "credits": "Ted Garvin, Lorna Hanrahan, Charles Franks, and the Online Distributed Proofreading Team",
+                "gutenberg_ids": [
+                    8604
+                ]
+            },
+            "header_verified": true,
+            "metadata_review_status": "reviewed_complete",
+            "metadata_verification_method": "local_header_and_review",
+            "gutenberg_release_date": "August 1, 2005 [eBook #8604]",
+            "gutenberg_last_updated": "June 19, 2023",
+            "copyright_verified": false
         },
         {
             "id": "aeschylus_four_plays",
@@ -678,7 +1155,25 @@
             "encoding": "utf-8",
             "raw_bytes": 267443,
             "raw_sha256": "5ee8ab728df3f013b94f8281d436ff4f6744b10b05f1fb52ed41e60856493fa8",
-            "acquired_at": "2026-12-06T13:09:48.125468+00:00"
+            "acquired_at": "2026-12-06T13:09:48.125468+00:00",
+            "source_metadata": {
+                "title": "Four Plays of Aeschylus",
+                "author": "Aeschylus",
+                "translator": "E. D. A. Morshead",
+                "release_date": "August 1, 2005 [eBook #8714]",
+                "last_updated": "June 19, 2023",
+                "language": "English",
+                "credits": "Ted Garvin, Robert Prince, Charles Franks and the Online Distributed Proofreading Team",
+                "gutenberg_ids": [
+                    8714
+                ]
+            },
+            "header_verified": true,
+            "metadata_review_status": "reviewed_complete",
+            "metadata_verification_method": "local_header_and_review",
+            "gutenberg_release_date": "August 1, 2005 [eBook #8714]",
+            "gutenberg_last_updated": "June 19, 2023",
+            "copyright_verified": false
         },
         {
             "id": "plutarch_lives_vol2",
@@ -704,7 +1199,25 @@
             "encoding": "utf-8",
             "raw_bytes": 1160853,
             "raw_sha256": "0ed878d3796efd58800020eba9ab9fdc10f28d6b3d172899d16476eacd9d0c63",
-            "acquired_at": "2026-12-06T13:09:54.819457+00:00"
+            "acquired_at": "2026-12-06T13:09:54.819457+00:00",
+            "source_metadata": {
+                "title": "Plutarch's Lives, Volume 2 (of 4)",
+                "author": "Plutarch",
+                "translator": "George Long Aubrey Stewart",
+                "release_date": "November 22, 2004 [eBook #14114]",
+                "last_updated": "January 16, 2025",
+                "language": "English",
+                "credits": "Produced by Jonathan Ingram, Stephen Schulze and the Online Distributed Proofreading Team.",
+                "gutenberg_ids": [
+                    14114
+                ]
+            },
+            "header_verified": true,
+            "metadata_review_status": "reviewed_complete",
+            "metadata_verification_method": "local_header_and_review",
+            "gutenberg_release_date": "November 22, 2004 [eBook #14114]",
+            "gutenberg_last_updated": "January 16, 2025",
+            "copyright_verified": false
         }
     ]
 }

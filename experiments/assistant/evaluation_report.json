@@ -1,0 +1,9 @@
+{
+    "total_tests": 23,
+    "intent_accuracy": 1.0,
+    "knowledge_queries": 12,
+    "reranked_source_hit_at_5": 1.0,
+    "reranked_source_mrr_at_5": 0.8819444444444445,
+    "response_source_accuracy": 0.9166666666666666,
+    "average_latency_ms": 23.01896521416695
+}

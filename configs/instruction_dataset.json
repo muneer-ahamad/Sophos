@@ -1,0 +1,22 @@
+
+{
+    "dataset_name": "Sophos Instruction Dataset",
+    "dataset_version": "0.1.0",
+    "seed": 42,
+    "target_examples": 5000,
+    "max_sequence_length": 512,
+    "min_passage_words": 40,
+    "max_passage_words": 110,
+    "validation_ratio": 0.1,
+    "source_path": "data/v2/processed/train.jsonl",
+    "tokenizer_path": "artifacts/models/sophos-v2-base/tokenizer.json",
+    "output_directory": "data/instruction/processed",
+    "category_targets": {
+        "mythology": 1500,
+        "philosophy": 1000,
+        "history": 750,
+        "biography": 750,
+        "drama": 500
+    },
+    "behavior_examples": 500
+}

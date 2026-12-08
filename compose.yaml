@@ -1,0 +1,20 @@
+
+services:
+
+  sophos:
+
+    build: .
+
+    container_name: sophos
+
+    ports:
+      - "127.0.0.1:8000:8000"
+
+    volumes:
+      - sophos_data:/app/data
+
+    restart: unless-stopped
+
+volumes:
+
+  sophos_data:

@@ -1,0 +1,85 @@
+{
+    "dataset_version": "0.2.0",
+    "train_sha256": "6ea2c1dab06613fce1917c7f06c5cb9a75b547efa2a8f9ed887aed0292567b26",
+    "val_sha256": "89cc3a5765ba5357ac19354ecccd094610cda313749470025cfa05c8b2ab30bf",
+    "candidates": [
+        {
+            "requested_vocab_size": 2048,
+            "actual_vocab_size": 2048,
+            "training_seconds": 323.909244999988,
+            "tokenizer_sha256": "c0e6ee0c5351e00371f2ed569f40cb5d5f8ca5687f7cda1579f68ebff86162da",
+            "train": {
+                "characters": 9336607,
+                "bytes": 9353521,
+                "tokens": 3062486,
+                "characters_per_token": 3.0487019369231403,
+                "bytes_per_token": 3.054224900946486,
+                "encoding_seconds": 2.790230399928987,
+                "decoding_seconds": 0.7214827999705449,
+                "lossless": true
+            },
+            "val": {
+                "characters": 529752,
+                "bytes": 530012,
+                "tokens": 172530,
+                "characters_per_token": 3.070492088332464,
+                "bytes_per_token": 3.071999072625051,
+                "encoding_seconds": 0.11293890001252294,
+                "decoding_seconds": 0.028457900043576956,
+                "lossless": true
+            }
+        },
+        {
+            "requested_vocab_size": 4096,
+            "actual_vocab_size": 4096,
+            "training_seconds": 661.8391924999887,
+            "tokenizer_sha256": "bafcea0227fdfff744368a180f86b1e3236f184f08eae17c817137d12e27759a",
+            "train": {
+                "characters": 9336607,
+                "bytes": 9353521,
+                "tokens": 2689680,
+                "characters_per_token": 3.471270560066625,
+                "bytes_per_token": 3.477559040480652,
+                "encoding_seconds": 2.968958399957046,
+                "decoding_seconds": 0.5707819999661297,
+                "lossless": true
+            },
+            "val": {
+                "characters": 529752,
+                "bytes": 530012,
+                "tokens": 154766,
+                "characters_per_token": 3.4229223472855796,
+                "bytes_per_token": 3.4246023028313712,
+                "encoding_seconds": 0.10570329998154193,
+                "decoding_seconds": 0.02658459998201579,
+                "lossless": true
+            }
+        },
+        {
+            "requested_vocab_size": 8192,
+            "actual_vocab_size": 8192,
+            "training_seconds": 3076.9545894999756,
+            "tokenizer_sha256": "63eadaf9616002ab45738e931a4867d4e0d250751e659b9ed181ebce87ac1f6a",
+            "train": {
+                "characters": 9336607,
+                "bytes": 9353521,
+                "tokens": 2424255,
+                "characters_per_token": 3.8513304087235047,
+                "bytes_per_token": 3.858307397530375,
+                "encoding_seconds": 3.1298023000126705,
+                "decoding_seconds": 0.5086068999953568,
+                "lossless": true
+            },
+            "val": {
+                "characters": 529752,
+                "bytes": 530012,
+                "tokens": 141840,
+                "characters_per_token": 3.734856175972927,
+                "bytes_per_token": 3.7366892272983643,
+                "encoding_seconds": 0.12373300001490861,
+                "decoding_seconds": 0.026254600030370057,
+                "lossless": true
+            }
+        }
+    ]
+}

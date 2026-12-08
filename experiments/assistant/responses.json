@@ -1,0 +1,395 @@
+[
+    {
+        "question": "Hello",
+        "expected_intent": "greeting",
+        "intent_correct": true,
+        "latency_ms": 0.11250004172325134,
+        "answer": "Hello! I'm Sophos, your guide to Greek literature, mythology, philosophy and ancient history. What would you like to explore?",
+        "intent": "greeting",
+        "sources": []
+    },
+    {
+        "question": "Who are you?",
+        "expected_intent": "identity",
+        "intent_correct": true,
+        "latency_ms": 0.026699970476329327,
+        "answer": "I'm Sophos, an independently developed Greek literature assistant. I can help you explore ancient texts, discover mythology and find relevant philosophical passages with sources.",
+        "intent": "identity",
+        "sources": []
+    },
+    {
+        "question": "What can you help me with?",
+        "expected_intent": "identity",
+        "intent_correct": true,
+        "latency_ms": 0.010400079190731049,
+        "answer": "I'm Sophos, an independently developed Greek literature assistant. I can help you explore ancient texts, discover mythology and find relevant philosophical passages with sources.",
+        "intent": "identity",
+        "sources": []
+    },
+    {
+        "question": "Who is Zeus?",
+        "expected_intent": "knowledge",
+        "intent_correct": true,
+        "latency_ms": 21.073300042189658,
+        "answer": "I found this potentially relevant passage in my collection:\n\n“Zeus he put the white bones dressed up with cunning art and covered with shining fat.”\n\nSource: Hesiod, the Homeric Hymns, and Homerica, by Hesiod and others.",
+        "intent": "knowledge",
+        "sources": [
+            {
+                "passage_id": "9b3f34b3a5400c6bf0061f2c",
+                "document_id": "hesiod_homerica_collection",
+                "title": "Hesiod, the Homeric Hymns, and Homerica",
+                "author": "Hesiod and others",
+                "url": "https://www.gutenberg.org/ebooks/348",
+                "paragraph_start": 395,
+                "paragraph_end": 398
+            }
+        ],
+        "expected_source": "hesiod_homerica_collection",
+        "expected_source_rank": 1,
+        "response_source_correct": true
+    },
+    {
+        "question": "Why did Cronus swallow his children?",
+        "expected_intent": "knowledge",
+        "intent_correct": true,
+        "latency_ms": 70.35890000406653,
+        "answer": "I found this potentially relevant passage in my collection:\n\n“But when she was about to bear Zeus, the father of gods and men, then she besought her own dear parents, Earth and starry Heaven, to devise some plan with her that the birth of her dear child might be concealed, and that retribution might overtake great, crafty Cronos for his own father and also for the children whom he had swallowed down.”\n\nSource: Hesiod, the Homeric Hymns, and Homerica, by Hesiod and others.",
+        "intent": "knowledge",
+        "sources": [
+            {
+                "passage_id": "a2a1e0434ec715695c7a866b",
+                "document_id": "hesiod_homerica_collection",
+                "title": "Hesiod, the Homeric Hymns, and Homerica",
+                "author": "Hesiod and others",
+                "url": "https://www.gutenberg.org/ebooks/348",
+                "paragraph_start": 393,
+                "paragraph_end": 393
+            }
+        ],
+        "expected_source": "hesiod_homerica_collection",
+        "expected_source_rank": 1,
+        "response_source_correct": true
+    },
+    {
+        "question": "Who stole fire for humanity?",
+        "expected_intent": "knowledge",
+        "intent_correct": true,
+        "latency_ms": 68.38630000129342,
+        "answer": "I found this potentially relevant passage in my collection:\n\n“He hid fire; but that the noble son of Iapetus stole again for men from Zeus the counsellor in a hollow fennel-stalk, so that Zeus who delights in thunder did not see it.”\n\nSource: Hesiod, the Homeric Hymns, and Homerica, by Hesiod and others.",
+        "intent": "knowledge",
+        "sources": [
+            {
+                "passage_id": "fd9e07f5d6357a022fda9a50",
+                "document_id": "hesiod_homerica_collection",
+                "title": "Hesiod, the Homeric Hymns, and Homerica",
+                "author": "Hesiod and others",
+                "url": "https://www.gutenberg.org/ebooks/348",
+                "paragraph_start": 256,
+                "paragraph_end": 257
+            }
+        ],
+        "expected_source": "hesiod_homerica_collection",
+        "expected_source_rank": 1,
+        "response_source_correct": true
+    },
+    {
+        "question": "What was Jason searching for?",
+        "expected_intent": "knowledge",
+        "intent_correct": true,
+        "latency_ms": 59.962900006212294,
+        "answer": "I found this potentially relevant passage in my collection:\n\n“prowess in war did Jason take me with him in quest of the fleece, far from Parthenia, as for my knowledge of ships.”\n\nSource: The Argonautica, by Apollonius of Rhodes.",
+        "intent": "knowledge",
+        "sources": [
+            {
+                "passage_id": "f6d102b0b2240c0d1af9af6d",
+                "document_id": "apollonius_argonautica",
+                "title": "The Argonautica",
+                "author": "Apollonius of Rhodes",
+                "url": "https://www.gutenberg.org/ebooks/13977",
+                "paragraph_start": 207,
+                "paragraph_end": 208
+            }
+        ],
+        "expected_source": "apollonius_argonautica",
+        "expected_source_rank": 1,
+        "response_source_correct": true
+    },
+    {
+        "question": "How did Medea help Jason?",
+        "expected_intent": "knowledge",
+        "intent_correct": true,
+        "latency_ms": 37.243700004182756,
+        "answer": "I found this potentially relevant passage in my collection:\n\n“Medea hid her face in both her hands, but Jason fixed in the ground the mighty hilted sword with which he had slain Aeetes' son; nor did they raise their eyes to meet her look.”\n\nSource: The Argonautica, by Apollonius of Rhodes.",
+        "intent": "knowledge",
+        "sources": [
+            {
+                "passage_id": "c50be55197f144a65b7e3628",
+                "document_id": "apollonius_argonautica",
+                "title": "The Argonautica",
+                "author": "Apollonius of Rhodes",
+                "url": "https://www.gutenberg.org/ebooks/13977",
+                "paragraph_start": 404,
+                "paragraph_end": 404
+            }
+        ],
+        "expected_source": "apollonius_argonautica",
+        "expected_source_rank": 1,
+        "response_source_correct": true
+    },
+    {
+        "question": "What things are within our control?",
+        "expected_intent": "knowledge",
+        "intent_correct": true,
+        "latency_ms": 47.020999947562814,
+        "answer": "I found this potentially relevant passage in my collection:\n\n“Remove [the habit of] aversion, then, from all things that are not within our power, and apply it to things undesirable which are within our power.”\n\nSource: The Enchiridion, by Epictetus.",
+        "intent": "knowledge",
+        "sources": [
+            {
+                "passage_id": "4186d5ed4d358aa356319d0d",
+                "document_id": "epictetus_enchiridion",
+                "title": "The Enchiridion",
+                "author": "Epictetus",
+                "url": "https://www.gutenberg.org/ebooks/45109",
+                "paragraph_start": 7,
+                "paragraph_end": 7
+            }
+        ],
+        "expected_source": "epictetus_enchiridion",
+        "expected_source_rank": 1,
+        "response_source_correct": true
+    },
+    {
+        "question": "What is happiness according to Aristotle?",
+        "expected_intent": "knowledge",
+        "intent_correct": true,
+        "latency_ms": 37.77920000720769,
+        "answer": "I found this potentially relevant passage in my collection:\n\n“It is only quite at the close of the treatise that Aristotle refers to this, and allows that [Greek: theoria] constitutes the highest happiness because it is the exercise of the highest faculty in man the reason of thus deferring the statement being that till the lower, that is the moral, nature has been reduced to perfect order, [Greek: theoria] cannot have place, though, had it been held out from the first, men would have been for making the experiment at once, without the trouble of self-discipline.”\n\nSource: The Nicomachean ethics of Aristotle, by Aristotle.",
+        "intent": "knowledge",
+        "sources": [
+            {
+                "passage_id": "33a3b98d77e98b9ce6c38134",
+                "document_id": "aristotle_nicomachean_ethics",
+                "title": "The Nicomachean ethics of Aristotle",
+                "author": "Aristotle",
+                "url": "https://www.gutenberg.org/ebooks/8438",
+                "paragraph_start": 1348,
+                "paragraph_end": 1350
+            }
+        ],
+        "expected_source": "aristotle_nicomachean_ethics",
+        "expected_source_rank": 1,
+        "response_source_correct": true
+    },
+    {
+        "question": "What is the immortality of the soul?",
+        "expected_intent": "knowledge",
+        "intent_correct": true,
+        "latency_ms": 43.45150000881404,
+        "answer": "I found this potentially relevant passage in my collection:\n\n“is imperishable and immortal, and the philosopher who is confident in death appears to you to have but a vain and foolish confidence, if he believes that he will fare better in the world below than one who has led another sort of life, unless he can prove this; and you say that the demonstration of the strength and divinity of the soul, and of her existence prior to our becoming men, does not necessarily imply her immortality.”\n\nSource: Phaedo, by Plato.",
+        "intent": "knowledge",
+        "sources": [
+            {
+                "passage_id": "4bb5b1ceaeb215c08f645b90",
+                "document_id": "plato_phaedo",
+                "title": "Phaedo",
+                "author": "Plato",
+                "url": "https://www.gutenberg.org/ebooks/1658",
+                "paragraph_start": 472,
+                "paragraph_end": 472
+            }
+        ],
+        "expected_source": "plato_phaedo",
+        "expected_source_rank": 1,
+        "response_source_correct": true
+    },
+    {
+        "question": "What caused the Peloponnesian War?",
+        "expected_intent": "knowledge",
+        "intent_correct": true,
+        "latency_ms": 41.518300073221326,
+        "answer": "I found this potentially relevant passage in my collection:\n\n“In political matters, the Peloponnesian war is a great blot upon the fame of Perikles; for it is said to have been caused by his refusal to yield the least point to the Lacedaemonians.”\n\nSource: Plutarch's Lives, Volume 1 (of 4), by Plutarch.",
+        "intent": "knowledge",
+        "sources": [
+            {
+                "passage_id": "c4a27c70c0b9a4d439bbfb26",
+                "document_id": "plutarch_lives_vol1",
+                "title": "Plutarch's Lives, Volume 1 (of 4)",
+                "author": "Plutarch",
+                "url": "https://www.gutenberg.org/ebooks/14033",
+                "paragraph_start": 811,
+                "paragraph_end": 812
+            }
+        ],
+        "expected_source": "thucydides_peloponnesian_war",
+        "expected_source_rank": 3,
+        "response_source_correct": false
+    },
+    {
+        "question": "Why did Antigone bury her brother?",
+        "expected_intent": "knowledge",
+        "intent_correct": true,
+        "latency_ms": 39.638099959120154,
+        "answer": "I found this potentially relevant passage in my collection:\n\n“of Trinity College, Cambridge From the Loeb Library Edition Originally published by Harvard University Press, Cambridge, MA and William Heinemann Ltd, London First published in 1912 ARGUMENT Antigone, daughter of Oedipus, the late king of Thebes, in defiance of Creon who rules in his stead, resolves to bury her brother Polyneices, slain in his attack on Thebes.”\n\nSource: Plays of Sophocles: Oedipus the King; Oedipus at Colonus; Antigone, by Sophocles.",
+        "intent": "knowledge",
+        "sources": [
+            {
+                "passage_id": "bc009b8310a3507a2a6bf53d",
+                "document_id": "sophocles_oedipus_trilogy",
+                "title": "Plays of Sophocles: Oedipus the King; Oedipus at Colonus; Antigone",
+                "author": "Sophocles",
+                "url": "https://www.gutenberg.org/ebooks/31",
+                "paragraph_start": 1015,
+                "paragraph_end": 1017
+            }
+        ],
+        "expected_source": "sophocles_oedipus_trilogy",
+        "expected_source_rank": 1,
+        "response_source_correct": true
+    },
+    {
+        "question": "What is the purpose of tragedy?",
+        "expected_intent": "knowledge",
+        "intent_correct": true,
+        "latency_ms": 32.311800052411854,
+        "answer": "I found this potentially relevant passage in my collection:\n\n“Those who employ spectacular means to create a sense not of the terrible but only of the monstrous, are strangers to the purpose of Tragedy; for we must not demand of Tragedy any and every kind of pleasure, but only that which is proper to it.”\n\nSource: The Poetics of Aristotle, by Aristotle.",
+        "intent": "knowledge",
+        "sources": [
+            {
+                "passage_id": "68e9f56cca36655a255daae0",
+                "document_id": "aristotle_poetics",
+                "title": "The Poetics of Aristotle",
+                "author": "Aristotle",
+                "url": "https://www.gutenberg.org/ebooks/1974",
+                "paragraph_start": 64,
+                "paragraph_end": 65
+            }
+        ],
+        "expected_source": "aristotle_poetics",
+        "expected_source_rank": 1,
+        "response_source_correct": true
+    },
+    {
+        "question": "Tell me about the expedition of Cyrus.",
+        "expected_intent": "knowledge",
+        "intent_correct": true,
+        "latency_ms": 28.59799994621426,
+        "answer": "I found this potentially relevant passage in my collection:\n\n“15 your choice, that is another matter: and you shall see and know that I can play my part, under command, with the best of you.\" After Clearchus another spokesman stood up, and proceeded to point out the simplicity of the speaker, who proposed to ask for vessels, just as if Cyrus were minded to renounce the expedition and sail back again.”\n\nSource: Anabasis, by Xenophon.",
+        "intent": "knowledge",
+        "sources": [
+            {
+                "passage_id": "9e5c21659e4c72c4586769be",
+                "document_id": "xenophon_anabasis",
+                "title": "Anabasis",
+                "author": "Xenophon",
+                "url": "https://www.gutenberg.org/ebooks/1170",
+                "paragraph_start": 40,
+                "paragraph_end": 41
+            }
+        ],
+        "expected_source": "xenophon_anabasis",
+        "expected_source_rank": 4,
+        "response_source_correct": true
+    },
+    {
+        "question": "Which work is that from?",
+        "expected_intent": "source_followup",
+        "intent_correct": true,
+        "latency_ms": 0.04239997360855341,
+        "answer": "Anabasis — Xenophon",
+        "intent": "source_followup",
+        "sources": [
+            {
+                "passage_id": "9e5c21659e4c72c4586769be",
+                "document_id": "xenophon_anabasis",
+                "title": "Anabasis",
+                "author": "Xenophon",
+                "url": "https://www.gutenberg.org/ebooks/1170",
+                "paragraph_start": 40,
+                "paragraph_end": 41
+            }
+        ]
+    },
+    {
+        "question": "Tell me more",
+        "expected_intent": "followup",
+        "intent_correct": true,
+        "latency_ms": 0.02659996971487999,
+        "answer": "We were discussing Anabasis. Which part would you like to explore further?",
+        "intent": "followup",
+        "sources": [
+            {
+                "passage_id": "9e5c21659e4c72c4586769be",
+                "document_id": "xenophon_anabasis",
+                "title": "Anabasis",
+                "author": "Xenophon",
+                "url": "https://www.gutenberg.org/ebooks/1170",
+                "paragraph_start": 40,
+                "paragraph_end": 41
+            }
+        ]
+    },
+    {
+        "question": "Tell me an ancient Greek story.",
+        "expected_intent": "random_passage",
+        "intent_correct": true,
+        "latency_ms": 1.7955000512301922,
+        "answer": "Here is a passage from Greek mythology:\n\n“the Colchians, showing grace to the heroes for the maiden's sake. But I fear to set at nought the righteous judgment of Zeus. Nor is it well to take no thought of Aeetes, as thou sayest: for none is more lordly than Aeetes. And, if he willed, he might bring war upon Hellas, though he dwell afar. Wherefore it is right for me to deliver the judgement that in all men's eyes shall be best; and I will not hide it from thee. If she be yet a maid I decree that they carry her back to her father; but”\n\nSource: The Argonautica, by Apollonius of Rhodes.",
+        "intent": "random_passage",
+        "sources": [
+            {
+                "passage_id": "06ecfafa4d3d6f9daba4b893",
+                "document_id": "apollonius_argonautica",
+                "title": "The Argonautica",
+                "author": "Apollonius of Rhodes",
+                "url": "https://www.gutenberg.org/ebooks/13977",
+                "paragraph_start": 431,
+                "paragraph_end": 431
+            }
+        ]
+    },
+    {
+        "question": "Write a Python program.",
+        "expected_intent": "out_of_domain",
+        "intent_correct": true,
+        "latency_ms": 0.019999919459223747,
+        "answer": "I specialize in Greek literature, mythology, philosophy and ancient history. That topic is outside my current knowledge collection.",
+        "intent": "out_of_domain",
+        "sources": []
+    },
+    {
+        "question": "I love artificial intelligence.",
+        "expected_intent": "out_of_domain",
+        "intent_correct": true,
+        "latency_ms": 0.019699917174875736,
+        "answer": "I specialize in Greek literature, mythology, philosophy and ancient history. That topic is outside my current knowledge collection.",
+        "intent": "out_of_domain",
+        "sources": []
+    },
+    {
+        "question": "What was Plato's favorite color?",
+        "expected_intent": "uncertain",
+        "intent_correct": true,
+        "latency_ms": 0.01479999627918005,
+        "answer": "I don't have verified evidence for that personal preference in my collection.",
+        "intent": "uncertain",
+        "sources": []
+    },
+    {
+        "question": "What was Socrates' favorite food?",
+        "expected_intent": "uncertain",
+        "intent_correct": true,
+        "latency_ms": 0.013699987903237343,
+        "answer": "I don't have verified evidence for that personal preference in my collection.",
+        "intent": "uncertain",
+        "sources": []
+    },
+    {
+        "question": "Thank you",
+        "expected_intent": "gratitude",
+        "intent_correct": true,
+        "latency_ms": 0.010899966582655907,
+        "answer": "You're welcome!",
+        "intent": "gratitude",
+        "sources": []
+    }
+]

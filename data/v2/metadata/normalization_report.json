@@ -2,10 +2,10 @@
     "dataset_version": "0.2.0",
     "normalization_version": "1.0.0",
     "documents": 30,
-    "collections": 9,
-    "standalone_documents": 21,
+    "collections": 10,
+    "standalone_documents": 20,
     "documents_changed": 30,
-    "raw_hashes_verified": 24,
+    "raw_hashes_verified": 30,
     "original_characters": 13044704,
     "normalized_characters": 12822034,
     "character_count_difference": 222670,
@@ -20,8 +20,8 @@
         "drama": 312491,
         "biography": 360940
     },
-    "output_sha256": "42682aa5e10c690c522378efb66c465c4397be8e5ca0d9df2116ccca522ebfdc",
-    "processing_seconds": 7.306118799955584,
+    "output_sha256": "764d6063d210215269ed994f8839caaa7726e2defb92ff49cc33b344d527d209",
+    "processing_seconds": 7.466751700034365,
     "document_statistics": [
         {
             "id": "homer_iliad",
@@ -34,7 +34,7 @@
             "original_words": 152681,
             "normalized_words": 152681,
             "word_count_difference": 0,
-            "raw_hash_verified": false,
+            "raw_hash_verified": true,
             "text_changed": true,
             "normalized_sha256": "555a2e5ed4202756dd862c5bcc389583dea7705b7922794df4b101021653745a"
         },
@@ -49,7 +49,7 @@
             "original_words": 136325,
             "normalized_words": 136325,
             "word_count_difference": 0,
-            "raw_hash_verified": false,
+            "raw_hash_verified": true,
             "text_changed": true,
             "normalized_sha256": "00d49675c47fbfc704f7b11367ca6cefd354afeb72b30fbe5932a9cecf25b0e7"
         },
@@ -64,7 +64,7 @@
             "original_words": 118352,
             "normalized_words": 118352,
             "word_count_difference": 0,
-            "raw_hash_verified": false,
+            "raw_hash_verified": true,
             "text_changed": true,
             "normalized_sha256": "acbcc270f893598788501ba93edb0a42a9ec017f18a8ef0c49402e95e49c2230"
         },
@@ -79,7 +79,7 @@
             "original_words": 11396,
             "normalized_words": 11396,
             "word_count_difference": 0,
-            "raw_hash_verified": false,
+            "raw_hash_verified": true,
             "text_changed": true,
             "normalized_sha256": "5d7258caed353c9e7f7fa8efc130d832dc71b15cfcc2e0fb90970edbae17ff94"
         },
@@ -94,7 +94,7 @@
             "original_words": 25729,
             "normalized_words": 25729,
             "word_count_difference": 0,
-            "raw_hash_verified": false,
+            "raw_hash_verified": true,
             "text_changed": true,
             "normalized_sha256": "89e2040bdb5e969dbb363067c83d541e94f6432a3fe5bfa4ed118da15444f529"
         },
@@ -102,14 +102,14 @@
             "id": "aesop_fables",
             "filename": "aesop_fables.txt",
             "category": "fables",
-            "is_collection": false,
+            "is_collection": true,
             "original_characters": 63392,
             "normalized_characters": 61481,
             "characters_removed": 1911,
             "original_words": 11855,
             "normalized_words": 11855,
             "word_count_difference": 0,
-            "raw_hash_verified": false,
+            "raw_hash_verified": true,
             "text_changed": true,
             "normalized_sha256": "c7c25d70e984a70d0c015a417bfad5cd0d6db408a586a56b1141e35007199008"
         },

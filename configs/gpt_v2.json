@@ -1,0 +1,14 @@
+
+{
+    "model_name": "Sophos-GPT-v2",
+    "model_version": "0.2.0",
+    "vocab_size": 4096,
+    "block_size": 512,
+    "n_embd": 256,
+    "n_head": 8,
+    "n_layer": 6,
+    "dropout": 0.1,
+    "expansion_factor": 4,
+    "weight_tying": true,
+    "seed": 42
+}
